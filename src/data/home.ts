@@ -32,7 +32,7 @@ export const FEATURED_PRODUCTS = {
     image: getImage('product-powder-orange-brush', 'product'),
     hoverImage: getImage('texture-orange-ink-cloud', 'square'),
     shades: [
-      { id: 'burn', code: '01', name: 'Burn', hex: '#FF5B35', finish: 'matte' },
+      { id: 'burn', code: '01', name: 'Burn', hex: '#FF6A3D', finish: 'matte' },
       { id: 'flare', code: '02', name: 'Flare', hex: '#FF8E6B', finish: 'matte' },
       { id: 'ember', code: '03', name: 'Ember', hex: '#D9481F', finish: 'shimmer' },
     ],
@@ -113,13 +113,13 @@ export const TRENDS: Trend[] = [
 ]
 
 export type LabShade = { id: string; name: string; hex: string }
-// 메인 컬러(핑크·오렌지) 계열 + 크롬 실버
+// 팔레트는 고르는 재미를 위해 사진 톤 기준과 별개로 여러 색을 사용
 export const LAB_SHADES: LabShade[] = [
   { id: 'mirror-pink', name: 'Mirror Pink', hex: '#FF2D8D' },
-  { id: 'hot-wire', name: 'Hot Wire', hex: '#D4006A' },
-  { id: 'soft-focus', name: 'Soft Focus', hex: '#FF9DB5' },
-  { id: 'flare', name: 'Flare', hex: '#FF8E6B' },
-  { id: 'burn', name: 'Burn', hex: '#FF5B35' },
+  { id: 'burn', name: 'Burn', hex: '#FF6A3D' },
+  { id: 'static-gold', name: 'Static Gold', hex: '#E0B04C' },
+  { id: 'teal-flood', name: 'Teal Flood', hex: '#19A7A8' },
+  { id: 'ultraviolet', name: 'Ultraviolet', hex: '#7B3FF2' },
   { id: 'mercury', name: 'Mercury', hex: '#C8C8D0' },
 ]
 
