@@ -5,6 +5,7 @@ import manifest from '@/data/images.client.json'
 const RATIOS = {
   'hero-desktop': [16, 9],
   'hero-mobile': [4, 5],
+  'hero-split': [4, 5],
   portrait: [4, 5],
   product: [3, 4],
   tall: [2, 3],

@@ -6,12 +6,12 @@ import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-home-floral-coral', 'hero-desktop', { focal: '66% 0%', mobile: 'hero-mobile' })
+const CAMPAIGN = getImage('hero-home-glossy-glow', 'hero-split', { focal: '50% 30%' })
 
 /**
  * 캠페인 히어로
- * - Laptop+: 풀스크린 이미지. 왼쪽 연핑크 여백에 카피, 하단에 화면 폭 GLOSSY
- * - 그 이하: 세로 크롭 이미지 → 경계에 걸친 GLOSSY → 오렌지 카피 블록
+ * - Laptop+: 좌우 분할. 왼쪽 오렌지→핑크 배경에 카피, 오른쪽에 사진, GLOSSY가 경계에 걸침
+ * - 그 이하: 사진 → 경계에 걸친 GLOSSY → 같은 배경의 카피 블록
  */
 export function HeroSection() {
   const ref = useRef<HTMLElement>(null)
@@ -73,25 +73,24 @@ export function HeroSection() {
   }
 
   return (
-    <section ref={ref} data-surface="orange" className="relative overflow-hidden lg:h-svh lg:min-h-[36rem]">
-      <div data-hero-mask className="relative h-[62svh] min-h-[22rem] overflow-hidden md:h-[74svh] lg:absolute lg:inset-0 lg:h-auto">
+    <section ref={ref} data-surface="orange" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] lg:h-svh lg:min-h-[36rem]">
+      {/* 왼쪽 최소 폭 42.5rem: 내비게이션이 사진 위로 넘어가지 않는 너비 */}
+      <div
+        data-hero-mask
+        className="relative h-[62svh] min-h-[22rem] overflow-hidden md:h-[74svh] lg:absolute lg:inset-y-0 lg:left-[max(53%,42.5rem)] lg:right-0 lg:h-auto"
+      >
         <div data-hero-mouse className="absolute -inset-[3%]">
           <div data-hero-zoom className="size-full">
             <div data-hero-img className="size-full">
-              <SmartImage image={CAMPAIGN} priority sizes="(max-width: 1023px) 110vw, 106vw" />
+              <SmartImage image={CAMPAIGN} priority sizes="(max-width: 1023px) 110vw, max(50vw, 85svh)" />
             </div>
           </div>
         </div>
-        {/* 흰 의상 위에서도 흰 GLOSSY가 읽히도록 아래쪽을 오렌지로 물들임 */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-[38%] bg-gradient-to-t from-orange via-orange/65 to-transparent lg:h-[54%]"
-        />
       </div>
 
       <h1
         data-hero-title
-        className="relative z-[1] -mt-[0.43em] overflow-clip text-center font-display text-[42vw] leading-[0.86] text-paper lg:absolute lg:inset-x-0 lg:-bottom-[0.08em] lg:mt-0 lg:text-[min(43vw,60svh)]"
+        className="relative z-[1] -mt-[0.43em] overflow-clip text-center font-display text-[42vw] leading-[0.86] text-paper lg:absolute lg:inset-x-0 lg:-bottom-[0.08em] lg:mt-0 lg:pl-[max(var(--gutter-x),calc((100%-var(--content-max))/2))] lg:text-left lg:text-[min(43svh,29vw)]"
       >
         <span className="sr-only">GLOSSY</span>
         <span aria-hidden="true" className="inline-flex">

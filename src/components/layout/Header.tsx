@@ -54,7 +54,7 @@ export function Header({ tone = 'light' }: HeaderProps) {
       >
         <div className="container-gl flex h-[var(--header-h)] items-center justify-between gap-6">
           <Logo />
-          <Navigation className="hidden lg:block" />
+          <Navigation className="mr-auto hidden lg:ml-3 lg:block" />
           <div className="-mr-2 flex items-center gap-1">
             <button
               type="button"

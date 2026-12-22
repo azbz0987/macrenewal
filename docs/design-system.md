@@ -52,6 +52,7 @@ src/
 | `--gl-pink-ink` | #D4006A | 흰 배경 위 작은 핑크 텍스트 (5.2:1) |
 | `--gl-gray-ink` | #26262B | 흰 배경 위 보조 텍스트 (15:1) |
 | `--gl-pink-button` | #E0107A | 흰 글자를 올리는 버튼 전용 핑크 (4.6:1) |
+| `--campaign-gradient` | #FF9A62 → #FF7F9A → #FF62B0 | 홈 히어로 배경 (검정 글자, 큰 흰색 GLOSSY 전용) |
 
 ### 시맨틱 토큰 (Light 기준)
 | 이름 | 변수 | Tailwind | 값 |

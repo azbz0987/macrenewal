@@ -1,73 +1,56 @@
 {
-  "hero-home-floral-coral": {
-    "name": "hero-home-floral-coral",
+  "hero-home-glossy-glow": {
+    "name": "hero-home-glossy-glow",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 캠페인 메인",
-    "alt": "연핑크 배경, 눈가에 꽃을 장식하고 코랄 블러셔와 립글로스를 바른 채 눈을 감은 모델",
+    "alt": "젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업",
     "decorative": false,
     "caution": null,
-    "placeholder": "#f8b8d8",
+    "placeholder": "#080808",
     "original": {
-      "width": 5146,
-      "height": 2914
+      "width": 3840,
+      "height": 4800
     },
     "variants": {
-      "hero-desktop": {
-        "ratio": "16/9",
-        "files": [
-          {
-            "w": 960,
-            "h": 540,
-            "avif": "/assets/images/hero/hero-home-floral-coral-hero-desktop-960.avif",
-            "webp": "/assets/images/hero/hero-home-floral-coral-hero-desktop-960.webp"
-          },
-          {
-            "w": 1600,
-            "h": 900,
-            "avif": "/assets/images/hero/hero-home-floral-coral-hero-desktop-1600.avif",
-            "webp": "/assets/images/hero/hero-home-floral-coral-hero-desktop-1600.webp"
-          },
-          {
-            "w": 2400,
-            "h": 1350,
-            "avif": "/assets/images/hero/hero-home-floral-coral-hero-desktop-2400.avif",
-            "webp": "/assets/images/hero/hero-home-floral-coral-hero-desktop-2400.webp"
-          }
-        ]
-      },
-      "hero-mobile": {
+      "hero-split": {
         "ratio": "4/5",
         "files": [
           {
             "w": 480,
             "h": 600,
-            "avif": "/assets/images/hero/hero-home-floral-coral-hero-mobile-480.avif",
-            "webp": "/assets/images/hero/hero-home-floral-coral-hero-mobile-480.webp"
+            "avif": "/assets/images/hero/hero-home-glossy-glow-hero-split-480.avif",
+            "webp": "/assets/images/hero/hero-home-glossy-glow-hero-split-480.webp"
           },
           {
             "w": 828,
             "h": 1035,
-            "avif": "/assets/images/hero/hero-home-floral-coral-hero-mobile-828.avif",
-            "webp": "/assets/images/hero/hero-home-floral-coral-hero-mobile-828.webp"
+            "avif": "/assets/images/hero/hero-home-glossy-glow-hero-split-828.avif",
+            "webp": "/assets/images/hero/hero-home-glossy-glow-hero-split-828.webp"
           },
           {
-            "w": 1080,
-            "h": 1350,
-            "avif": "/assets/images/hero/hero-home-floral-coral-hero-mobile-1080.avif",
-            "webp": "/assets/images/hero/hero-home-floral-coral-hero-mobile-1080.webp"
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/hero/hero-home-glossy-glow-hero-split-1200.avif",
+            "webp": "/assets/images/hero/hero-home-glossy-glow-hero-split-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 2250,
+            "avif": "/assets/images/hero/hero-home-glossy-glow-hero-split-1800.avif",
+            "webp": "/assets/images/hero/hero-home-glossy-glow-hero-split-1800.webp"
           }
         ]
       }
     },
     "source": {
       "provider": "Pexels",
-      "page": "https://www.pexels.com/photo/13720024/",
-      "author": "Đặng Nhật",
-      "profile": "https://www.pexels.com/@d-ng-nh-t-262758705",
+      "page": "https://www.pexels.com/photo/4691454/",
+      "author": "Amir SeilSepour",
+      "profile": "https://www.pexels.com/@amiresel",
       "license": "Pexels License",
       "licenseUrl": "https://www.pexels.com/license/"
     }
