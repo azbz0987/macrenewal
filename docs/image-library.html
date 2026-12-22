@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLOSSY — Image Library (STEP 03)</title>
+<style>
+  :root { --pink:#FF2D8D; --ink:#0A0A0A; --g:#6B6B73; --line:#E4E4E7; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.5 system-ui, 'Pretendard', sans-serif; color:var(--ink); background:#fff; }
+  header { padding:40px 32px 24px; border-bottom:1px solid var(--line); }
+  h1 { font:800 40px/1 system-ui; letter-spacing:-.02em; margin:0 0 8px; }
+  .sub { color:var(--g); margin:0; }
+  nav { position:sticky; top:0; z-index:2; background:#fff; border-bottom:1px solid var(--line); padding:10px 32px; display:flex; flex-wrap:wrap; gap:6px; }
+  nav button { font:600 12px system-ui; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--ink); background:#fff; padding:8px 12px; cursor:pointer; min-height:36px; }
+  nav button[aria-pressed="true"] { background:var(--ink); color:#fff; }
+  main { padding:24px 32px 80px; }
+  h2 { font:700 13px system-ui; letter-spacing:.14em; text-transform:uppercase; margin:40px 0 12px; display:flex; gap:10px; align-items:baseline; }
+  h2 small { color:var(--g); font-weight:500; letter-spacing:0; text-transform:none; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:20px; }
+  figure { margin:0; }
+  .frame { position:relative; background:var(--ph); overflow:hidden; }
+  .frame img { display:block; width:100%; height:100%; object-fit:cover; }
+  .tag { position:absolute; left:8px; top:8px; background:var(--ink); color:#fff; font:600 10px system-ui; letter-spacing:.08em; padding:3px 6px; text-transform:uppercase; }
+  figcaption { padding-top:8px; font-size:12px; }
+  .name { font:600 12px ui-monospace, monospace; word-break:break-all; }
+  .meta { color:var(--g); }
+  .alt { margin-top:4px; }
+  .crops { display:flex; gap:4px; margin-top:6px; flex-wrap:wrap; }
+  .crops span { border:1px solid var(--line); padding:1px 6px; font-size:11px; }
+  .ok { color:#0F8A4B; font-weight:600; }
+  .warn { margin-top:4px; color:#B42318; font-weight:600; }
+  a { color:inherit; }
+  @media (max-width:600px){ header,main,nav{padding-left:16px;padding-right:16px} .grid{grid-template-columns:repeat(2,1fr);gap:12px} }
+</style>
+</head>
+<body>
+<header>
+  <h1>GLOSSY · IMAGE LIBRARY</h1>
+  <p class="sub" id="summary">불러오는 중…</p>
+</header>
+<nav id="filters" aria-label="카테고리 필터"></nav>
+<main id="list"></main>
+<script type="module">
+  // 이 페이지는 glossy 폴더를 루트로 띄운 정적 서버에서 열어야 함 (예: python -m http.server)
+  const data = await (await fetch('../src/data/images.generated.json')).json()
+  const items = Object.values(data)
+  const fix = (p) => '../public' + p
+  const cats = [...new Set(items.map((i) => i.category))]
+  const total = items.reduce((n, i) => n + Object.values(i.variants).reduce((m, v) => m + v.files.length * 2, 0), 0)
+  document.getElementById('summary').textContent =
+    `${items.length}장 · 출력 파일 ${total}개 (AVIF+WebP) · Unsplash ${items.filter((i) => i.source.provider === 'Unsplash').length} / Pexels ${items.filter((i) => i.source.provider === 'Pexels').length}`
+
+  const nav = document.getElementById('filters')
+  let active = 'ALL'
+  const render = () => {
+    nav.innerHTML = ['ALL', ...cats].map((c) => `<button type="button" aria-pressed="${c === active}" data-c="${c}">${c}</button>`).join('')
+    const list = document.getElementById('list')
+    list.innerHTML = cats.filter((c) => active === 'ALL' || c === active).map((c) => {
+      const group = items.filter((i) => i.category === c)
+      return `<section><h2>${c} <small>${group.length}장</small></h2><div class="grid">${group.map(card).join('')}</div></section>`
+    }).join('')
+  }
+  const card = (i) => {
+    const [key, v] = Object.entries(i.variants)[0]
+    const f = v.files.at(-1)
+    const small = v.files[0]
+    return `<figure>
+      <div class="frame" style="aspect-ratio:${v.ratio};--ph:${i.placeholder}">
+        <picture>
+          <source type="image/avif" srcset="${v.files.map((x) => `${fix(x.avif)} ${x.w}w`).join(', ')}" sizes="240px">
+          <img src="${fix(small.webp)}" alt="${i.alt}" width="${f.w}" height="${f.h}" loading="lazy" decoding="async">
+        </picture>
+        <span class="tag">${i.folder}</span>
+      </div>
+      <figcaption>
+        <div class="name">${i.name}</div>
+        <div class="meta">${i.pages.join(' · ')} — ${i.slot}</div>
+        <div class="alt">${i.decorative ? '<em>장식 이미지 (alt="")</em>' : 'alt: ' + i.alt}</div>
+        ${i.caution ? `<div class="warn">⚠ ${i.caution}</div>` : ''}
+        <div class="crops">${Object.entries(i.variants).map(([k, x]) => `<span>${k} ${x.ratio} · ${x.files.map((y) => y.w).join('/')}</span>`).join('')}</div>
+        <div class="meta">원본 ${i.original.width}×${i.original.height} · <a href="${i.source.page}" target="_blank" rel="noopener">${i.source.provider}</a> · ${i.source.author} · <span class="ok">${i.source.license}</span></div>
+      </figcaption>
+    </figure>`
+  }
+  nav.addEventListener('click', (e) => { const c = e.target.closest('button')?.dataset.c; if (c) { active = c; render() } })
+  render()
+</script>
+</body>
+</html>

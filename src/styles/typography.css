@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Typography scale
+   Bebas Neue   → Display · H1 · H2  (영문 대문자 전용)
+   Space Grotesk→ H3 · H4 · Label · 버튼 · 내비
+   Inter        → 영문 본문 · 숫자/데이터 (tabular-nums)
+   Pretendard   → 한글 본문 (Inter 폴백으로 자동 적용) · 한글 제목
+   ========================================================================== */
+@layer components {
+  .t-display {
+    font-family: var(--ff-display); font-weight: 400;
+    font-size: clamp(5.5rem, 16vw, 17.5rem); line-height: 0.85; letter-spacing: 0;
+    text-transform: uppercase;
+  }
+  .t-h1 {
+    font-family: var(--ff-display); font-weight: 400;
+    font-size: clamp(3.5rem, 9vw, 10rem); line-height: 0.88; letter-spacing: 0.005em;
+    text-transform: uppercase;
+  }
+  .t-h2 {
+    font-family: var(--ff-display); font-weight: 400;
+    font-size: clamp(2.75rem, 5.6vw, 6rem); line-height: 0.92; letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
+  .t-h3 {
+    font-family: var(--ff-heading); font-weight: 700;
+    font-size: clamp(1.625rem, 1.1rem + 1.6vw, 2.5rem); line-height: 1.1; letter-spacing: -0.02em;
+  }
+  .t-h4 {
+    font-family: var(--ff-heading); font-weight: 600;
+    font-size: clamp(1.25rem, 1.05rem + 0.5vw, 1.5rem); line-height: 1.25; letter-spacing: -0.01em;
+  }
+  .t-body-lg {
+    font-family: var(--ff-body); font-weight: 400;
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem); line-height: 1.6; letter-spacing: -0.005em;
+  }
+  .t-body {
+    font-family: var(--ff-body); font-weight: 400;
+    font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem); line-height: 1.7; letter-spacing: -0.003em;
+  }
+  .t-caption {
+    font-family: var(--ff-body); font-weight: 400;
+    font-size: 0.8125rem; line-height: 1.45; letter-spacing: 0.01em; color: var(--fg-muted);
+  }
+  .t-label {
+    font-family: var(--ff-heading); font-weight: 600;
+    font-size: 0.75rem; line-height: 1.2; letter-spacing: 0.14em; text-transform: uppercase;
+  }
+  /* 한글 제목: Bebas는 한글 미지원 → Pretendard 800 */
+  .t-ko-heading {
+    font-family: var(--ff-ko); font-weight: 800;
+    font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem); line-height: 1.2; letter-spacing: -0.03em;
+    word-break: keep-all;
+  }
+  /* 숫자·데이터: 가격, 개수, 날짜 — 자릿수 정렬 */
+  .t-num { font-family: var(--ff-body); font-variant-numeric: tabular-nums lining-nums; letter-spacing: 0; }
+  :lang(ko) .t-body, :lang(ko) .t-body-lg { letter-spacing: -0.01em; }
+}

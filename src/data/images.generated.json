@@ -1,0 +1,6228 @@
+{
+  "hero-home-split-pink-eye": {
+    "name": "hero-home-split-pink-eye",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [
+      "Home"
+    ],
+    "slot": "Hero 캠페인 메인",
+    "alt": "빨간 패널 뒤로 얼굴 반쪽만 드러낸, 핑크 아이 메이크업의 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b82838",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "hero-desktop": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-960.avif",
+            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-1600.avif",
+            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-2400.avif",
+            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-2400.webp"
+          }
+        ]
+      },
+      "hero-mobile": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-480.avif",
+            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-480.webp"
+          },
+          {
+            "w": 828,
+            "h": 1035,
+            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-828.avif",
+            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-828.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-1080.avif",
+            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/H_bc6P0VjBQ",
+      "author": "Apostolos Vamvouras",
+      "profile": "https://unsplash.com/@apostolosv",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "hero-collection-glossy-lips": {
+    "name": "hero-collection-glossy-lips",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [
+      "Collection"
+    ],
+    "slot": "Hero 배경",
+    "alt": "윤기 나는 글로스를 바른 입술 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#181818",
+    "original": {
+      "width": 2560,
+      "height": 3199
+    },
+    "variants": {
+      "hero-desktop": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/hero/hero-collection-glossy-lips-hero-desktop-960.avif",
+            "webp": "/assets/images/hero/hero-collection-glossy-lips-hero-desktop-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/hero/hero-collection-glossy-lips-hero-desktop-1600.avif",
+            "webp": "/assets/images/hero/hero-collection-glossy-lips-hero-desktop-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-collection-glossy-lips-hero-desktop-2400.avif",
+            "webp": "/assets/images/hero/hero-collection-glossy-lips-hero-desktop-2400.webp"
+          }
+        ]
+      },
+      "hero-mobile": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/hero-collection-glossy-lips-hero-mobile-480.avif",
+            "webp": "/assets/images/hero/hero-collection-glossy-lips-hero-mobile-480.webp"
+          },
+          {
+            "w": 828,
+            "h": 1035,
+            "avif": "/assets/images/hero/hero-collection-glossy-lips-hero-mobile-828.avif",
+            "webp": "/assets/images/hero/hero-collection-glossy-lips-hero-mobile-828.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-collection-glossy-lips-hero-mobile-1080.avif",
+            "webp": "/assets/images/hero/hero-collection-glossy-lips-hero-mobile-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/LrXd_-dgwbk",
+      "author": "Michał Bińkiewicz",
+      "profile": "https://unsplash.com/@binkievitz",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "hero-editorial-pink-glitter-face": {
+    "name": "hero-editorial-pink-glitter-face",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [
+      "Editorial"
+    ],
+    "slot": "Cover story 풀스크린",
+    "alt": "어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "hero-desktop": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-desktop-960.avif",
+            "webp": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-desktop-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-desktop-1600.avif",
+            "webp": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-desktop-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-desktop-2400.avif",
+            "webp": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-desktop-2400.webp"
+          }
+        ]
+      },
+      "hero-mobile": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-mobile-480.avif",
+            "webp": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-mobile-480.webp"
+          },
+          {
+            "w": 828,
+            "h": 1035,
+            "avif": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-mobile-828.avif",
+            "webp": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-mobile-828.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-mobile-1080.avif",
+            "webp": "/assets/images/hero/hero-editorial-pink-glitter-face-hero-mobile-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/rLtI9xhA4KM",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "hero-lab-violet-ring-light": {
+    "name": "hero-lab-violet-ring-light",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Hero 배경",
+    "alt": "보라색 원형 조명 앞에 앉은 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#680888",
+    "original": {
+      "width": 2560,
+      "height": 2847
+    },
+    "variants": {
+      "hero-desktop": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/hero/hero-lab-violet-ring-light-hero-desktop-960.avif",
+            "webp": "/assets/images/hero/hero-lab-violet-ring-light-hero-desktop-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/hero/hero-lab-violet-ring-light-hero-desktop-1600.avif",
+            "webp": "/assets/images/hero/hero-lab-violet-ring-light-hero-desktop-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-lab-violet-ring-light-hero-desktop-2400.avif",
+            "webp": "/assets/images/hero/hero-lab-violet-ring-light-hero-desktop-2400.webp"
+          }
+        ]
+      },
+      "hero-mobile": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/hero-lab-violet-ring-light-hero-mobile-480.avif",
+            "webp": "/assets/images/hero/hero-lab-violet-ring-light-hero-mobile-480.webp"
+          },
+          {
+            "w": 828,
+            "h": 1035,
+            "avif": "/assets/images/hero/hero-lab-violet-ring-light-hero-mobile-828.avif",
+            "webp": "/assets/images/hero/hero-lab-violet-ring-light-hero-mobile-828.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-lab-violet-ring-light-hero-mobile-1080.avif",
+            "webp": "/assets/images/hero/hero-lab-violet-ring-light-hero-mobile-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/RXKNSPLrYFk",
+      "author": "NIKITA SHIROKOV",
+      "profile": "https://unsplash.com/@shirokov",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "hero-about-pink-eye-mesh": {
+    "name": "hero-about-pink-eye-mesh",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [
+      "About"
+    ],
+    "slot": "Hero · Campaign 풀블리드",
+    "alt": "회색 메시 천으로 얼굴 아래를 가린 채 핑크 아이 메이크업을 드러낸 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#281818",
+    "original": {
+      "width": 2560,
+      "height": 3838
+    },
+    "variants": {
+      "hero-desktop": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/hero/hero-about-pink-eye-mesh-hero-desktop-960.avif",
+            "webp": "/assets/images/hero/hero-about-pink-eye-mesh-hero-desktop-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/hero/hero-about-pink-eye-mesh-hero-desktop-1600.avif",
+            "webp": "/assets/images/hero/hero-about-pink-eye-mesh-hero-desktop-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-about-pink-eye-mesh-hero-desktop-2400.avif",
+            "webp": "/assets/images/hero/hero-about-pink-eye-mesh-hero-desktop-2400.webp"
+          }
+        ]
+      },
+      "hero-mobile": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/hero-about-pink-eye-mesh-hero-mobile-480.avif",
+            "webp": "/assets/images/hero/hero-about-pink-eye-mesh-hero-mobile-480.webp"
+          },
+          {
+            "w": 828,
+            "h": 1035,
+            "avif": "/assets/images/hero/hero-about-pink-eye-mesh-hero-mobile-828.avif",
+            "webp": "/assets/images/hero/hero-about-pink-eye-mesh-hero-mobile-828.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1350,
+            "avif": "/assets/images/hero/hero-about-pink-eye-mesh-hero-mobile-1080.avif",
+            "webp": "/assets/images/hero/hero-about-pink-eye-mesh-hero-mobile-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/QkFz4YmMpT0",
+      "author": "Yash mevawala",
+      "profile": "https://unsplash.com/@yash_mevawala",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "brand-intro-violet-portrait": {
+    "name": "brand-intro-violet-portrait",
+    "folder": "hero",
+    "category": "Brand Visual",
+    "pages": [
+      "Home"
+    ],
+    "slot": "Brand intro 겹침 이미지",
+    "alt": "보라색 배경 앞, 짧은 머리의 모델이 손으로 머리를 쓸어 올리는 모습",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2000,
+      "height": 2500
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/brand-intro-violet-portrait-portrait-480.avif",
+            "webp": "/assets/images/hero/brand-intro-violet-portrait-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/hero/brand-intro-violet-portrait-portrait-800.avif",
+            "webp": "/assets/images/hero/brand-intro-violet-portrait-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/hero/brand-intro-violet-portrait-portrait-1200.avif",
+            "webp": "/assets/images/hero/brand-intro-violet-portrait-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/1uXhZoXSRFQ",
+      "author": "Lera Kogan",
+      "profile": "https://unsplash.com/@newyork_creator",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "brand-statement-silver-eye": {
+    "name": "brand-statement-silver-eye",
+    "folder": "hero",
+    "category": "Brand Visual",
+    "pages": [
+      "Home",
+      "About"
+    ],
+    "slot": "Brand statement 배경 · About 철학",
+    "alt": "눈가에 은색 글리터를 얹고 정면을 응시하는 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#181818",
+    "original": {
+      "width": 2560,
+      "height": 1708
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/hero/brand-statement-silver-eye-wide-960.avif",
+            "webp": "/assets/images/hero/brand-statement-silver-eye-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/hero/brand-statement-silver-eye-wide-1600.avif",
+            "webp": "/assets/images/hero/brand-statement-silver-eye-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/hero/brand-statement-silver-eye-wide-2400.avif",
+            "webp": "/assets/images/hero/brand-statement-silver-eye-wide-2400.webp"
+          }
+        ]
+      },
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/brand-statement-silver-eye-portrait-480.avif",
+            "webp": "/assets/images/hero/brand-statement-silver-eye-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/hero/brand-statement-silver-eye-portrait-800.avif",
+            "webp": "/assets/images/hero/brand-statement-silver-eye-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/hero/brand-statement-silver-eye-portrait-1200.avif",
+            "webp": "/assets/images/hero/brand-statement-silver-eye-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/k6lG2844f7M",
+      "author": "DIEGO SÁNCHEZ",
+      "profile": "https://unsplash.com/@ediegosanchez",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "brand-chrome-lips": {
+    "name": "brand-chrome-lips",
+    "folder": "hero",
+    "category": "Brand Visual",
+    "pages": [
+      "About"
+    ],
+    "slot": "브랜드 무드 컷",
+    "alt": "은색 립과 반지, 진주 장식을 한 모델이 손을 입가에 댄 모습",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#687878",
+    "original": {
+      "width": 2560,
+      "height": 2048
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/hero/brand-chrome-lips-portrait-480.avif",
+            "webp": "/assets/images/hero/brand-chrome-lips-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/hero/brand-chrome-lips-portrait-800.avif",
+            "webp": "/assets/images/hero/brand-chrome-lips-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/hero/brand-chrome-lips-portrait-1200.avif",
+            "webp": "/assets/images/hero/brand-chrome-lips-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/pgtdFFcdYuE",
+      "author": "Ben Iwara",
+      "profile": "https://unsplash.com/@1hundredimages",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-lipstick-red-stage": {
+    "name": "product-lipstick-red-stage",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "빨간 배경과 받침대 위에 선 빨간 립스틱",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f83838",
+    "original": {
+      "width": 2560,
+      "height": 3200
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-red-stage-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-red-stage-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-red-stage-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-red-stage-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-red-stage-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-red-stage-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Yh9FrbN5Bts",
+      "author": "Qasim Malick",
+      "profile": "https://unsplash.com/@qasimmalick",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-lipstick-coral-trio": {
+    "name": "product-lipstick-coral-trio",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "은색 케이스에 담긴 코럴·핑크 립스틱 세 개",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c8c8c8",
+    "original": {
+      "width": 2560,
+      "height": 1651
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-coral-trio-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-coral-trio-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-coral-trio-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-coral-trio-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-coral-trio-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-coral-trio-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/mzstXkKH8DI",
+      "author": "Marek Studzinski",
+      "profile": "https://unsplash.com/@jccards",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-lipstick-blue-chrome": {
+    "name": "product-lipstick-blue-chrome",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "짙은 빨강 액체 위에 선 파란 케이스의 빨간 립스틱",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3584
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-blue-chrome-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-blue-chrome-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-blue-chrome-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-blue-chrome-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-blue-chrome-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-blue-chrome-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/LztiG1kL8GQ",
+      "author": "Nathan Powers",
+      "profile": "https://unsplash.com/@nathanspowers",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-lipstick-pink-silver": {
+    "name": "product-lipstick-pink-silver",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "회색 배경 위 은색 케이스의 코럴 립스틱",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b8b8b8",
+    "original": {
+      "width": 2560,
+      "height": 3847
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-pink-silver-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-pink-silver-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-pink-silver-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-pink-silver-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-pink-silver-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-pink-silver-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/n6952gZMtdI",
+      "author": "Jen Vazquez",
+      "profile": "https://unsplash.com/@jenvazquezmedia",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-lipstick-yellow-stage": {
+    "name": "product-lipstick-yellow-stage",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "노란 배경, 검은 큐브 위에 선 빨간 립스틱",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8d808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-yellow-stage-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-yellow-stage-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-yellow-stage-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-yellow-stage-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-yellow-stage-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-yellow-stage-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/NtqnxFhytGk",
+      "author": "Traci Milimo",
+      "profile": "https://unsplash.com/@milimo_media",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-lipstick-red-row": {
+    "name": "product-lipstick-red-row",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 호버·갤러리",
+    "alt": "반사되는 바닥 위에 늘어선 빨간 립스틱들",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#a83828",
+    "original": {
+      "width": 2560,
+      "height": 3200
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-red-row-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-red-row-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-red-row-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-red-row-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-red-row-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-red-row-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/qJTqZFjL95c",
+      "author": "Mehmet Ali Turan",
+      "profile": "https://unsplash.com/@mehmetalituran",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-gloss-wand-magenta": {
+    "name": "product-gloss-wand-magenta",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "마젠타 배경 위에 놓인 핑크 튜브",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d83898",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-gloss-wand-magenta-product-400.avif",
+            "webp": "/assets/images/products/product-gloss-wand-magenta-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-gloss-wand-magenta-product-720.avif",
+            "webp": "/assets/images/products/product-gloss-wand-magenta-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-gloss-wand-magenta-product-1080.avif",
+            "webp": "/assets/images/products/product-gloss-wand-magenta-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/3373717/",
+      "author": "Shiny Diamond",
+      "profile": "https://www.pexels.com/@shiny-diamond",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-serum-pink-bottle": {
+    "name": "product-serum-pink-bottle",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "연핑크 배경, 스포이트가 달린 투명 핑크 세럼 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#a87878",
+    "original": {
+      "width": 2560,
+      "height": 4248
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-serum-pink-bottle-product-400.avif",
+            "webp": "/assets/images/products/product-serum-pink-bottle-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-serum-pink-bottle-product-720.avif",
+            "webp": "/assets/images/products/product-serum-pink-bottle-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-serum-pink-bottle-product-1080.avif",
+            "webp": "/assets/images/products/product-serum-pink-bottle-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/87UiYDcK3_I",
+      "author": "Marina Zaharkina",
+      "profile": "https://unsplash.com/@minton",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-cream-tube-white": {
+    "name": "product-cream-tube-white",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "연분홍 벽 앞 선반에 세워진 흰색 무지 튜브",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8d8c8",
+    "original": {
+      "width": 2560,
+      "height": 1829
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-cream-tube-white-product-400.avif",
+            "webp": "/assets/images/products/product-cream-tube-white-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-cream-tube-white-product-720.avif",
+            "webp": "/assets/images/products/product-cream-tube-white-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-cream-tube-white-product-1080.avif",
+            "webp": "/assets/images/products/product-cream-tube-white-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/GxJ2vyVZZGI",
+      "author": "Point Normal",
+      "profile": "https://unsplash.com/@normals",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-powder-orange-brush": {
+    "name": "product-powder-orange-brush",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "흩뿌려진 코럴 파우더 위의 메이크업 브러시",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8e8d8",
+    "original": {
+      "width": 2249,
+      "height": 3648
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-powder-orange-brush-product-400.avif",
+            "webp": "/assets/images/products/product-powder-orange-brush-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-powder-orange-brush-product-720.avif",
+            "webp": "/assets/images/products/product-powder-orange-brush-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-powder-orange-brush-product-1080.avif",
+            "webp": "/assets/images/products/product-powder-orange-brush-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/BuPHrr4rbR0",
+      "author": "Denisa Rama",
+      "profile": "https://unsplash.com/@denirama",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-powder-pink-brush": {
+    "name": "product-powder-pink-brush",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "흰 배경, 핑크 파우더 용기와 브러시",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8f8f8",
+    "original": {
+      "width": 2560,
+      "height": 1709
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-powder-pink-brush-product-400.avif",
+            "webp": "/assets/images/products/product-powder-pink-brush-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-powder-pink-brush-product-720.avif",
+            "webp": "/assets/images/products/product-powder-pink-brush-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-powder-pink-brush-product-1080.avif",
+            "webp": "/assets/images/products/product-powder-pink-brush-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/mVdzV_HTyH4",
+      "author": "Joanna Kosinska",
+      "profile": "https://unsplash.com/@joannakosinska",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-blush-pressed-broken": {
+    "name": "product-blush-pressed-broken",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 호버·갤러리",
+    "alt": "깨진 로즈 블러셔 팬 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8d8e8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-blush-pressed-broken-product-400.avif",
+            "webp": "/assets/images/products/product-blush-pressed-broken-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-blush-pressed-broken-product-720.avif",
+            "webp": "/assets/images/products/product-blush-pressed-broken-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-blush-pressed-broken-product-1080.avif",
+            "webp": "/assets/images/products/product-blush-pressed-broken-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/o1AnxGd6QHI",
+      "author": "melanfolia",
+      "profile": "https://unsplash.com/@melanfolia",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-palette-neon": {
+    "name": "product-palette-neon",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 메인",
+    "alt": "빨강·노랑·파랑 네온 아이섀도 팔레트",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 1629
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-palette-neon-product-400.avif",
+            "webp": "/assets/images/products/product-palette-neon-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-palette-neon-product-720.avif",
+            "webp": "/assets/images/products/product-palette-neon-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-palette-neon-product-1080.avif",
+            "webp": "/assets/images/products/product-palette-neon-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/_Y3IuVbPpmU",
+      "author": "Alexander Grey",
+      "profile": "https://unsplash.com/@sharonmccutcheon",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-pigment-shimmer": {
+    "name": "product-pigment-shimmer",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 호버·갤러리",
+    "alt": "쉬머 아이섀도 팬 매크로",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-pigment-shimmer-product-400.avif",
+            "webp": "/assets/images/products/product-pigment-shimmer-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-pigment-shimmer-product-720.avif",
+            "webp": "/assets/images/products/product-pigment-shimmer-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-pigment-shimmer-product-1080.avif",
+            "webp": "/assets/images/products/product-pigment-shimmer-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/l3fh8RDxCvA",
+      "author": "Siora Photography",
+      "profile": "https://unsplash.com/@siora18",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-mascara-magenta": {
+    "name": "product-mascara-magenta",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 메인",
+    "alt": "마젠타 배경 위에 놓인 핑크 마스카라와 브러시",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d83898",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-mascara-magenta-product-400.avif",
+            "webp": "/assets/images/products/product-mascara-magenta-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-mascara-magenta-product-720.avif",
+            "webp": "/assets/images/products/product-mascara-magenta-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-mascara-magenta-product-1080.avif",
+            "webp": "/assets/images/products/product-mascara-magenta-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/3373728/",
+      "author": "Shiny Diamond",
+      "profile": "https://www.pexels.com/@shiny-diamond",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-mascara-yellow": {
+    "name": "product-mascara-yellow",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 메인",
+    "alt": "노란 배경 위 노란 마스카라",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8d838",
+    "original": {
+      "width": 2560,
+      "height": 2560
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-mascara-yellow-product-400.avif",
+            "webp": "/assets/images/products/product-mascara-yellow-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-mascara-yellow-product-720.avif",
+            "webp": "/assets/images/products/product-mascara-yellow-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-mascara-yellow-product-1080.avif",
+            "webp": "/assets/images/products/product-mascara-yellow-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/3373722/",
+      "author": "Shiny Diamond",
+      "profile": "https://www.pexels.com/@shiny-diamond",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-mascara-cyan": {
+    "name": "product-mascara-cyan",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 메인",
+    "alt": "하늘색 배경 위 파란 마스카라",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#08a8d8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-mascara-cyan-product-400.avif",
+            "webp": "/assets/images/products/product-mascara-cyan-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-mascara-cyan-product-720.avif",
+            "webp": "/assets/images/products/product-mascara-cyan-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-mascara-cyan-product-1080.avif",
+            "webp": "/assets/images/products/product-mascara-cyan-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/3373731/",
+      "author": "Shiny Diamond",
+      "profile": "https://www.pexels.com/@shiny-diamond",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-mascara-pink-tube": {
+    "name": "product-mascara-pink-tube",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 호버·갤러리",
+    "alt": "진분홍 배경 위에 비스듬히 놓인 핑크 마스카라",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d82888",
+    "original": {
+      "width": 2560,
+      "height": 2560
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-mascara-pink-tube-product-400.avif",
+            "webp": "/assets/images/products/product-mascara-pink-tube-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-mascara-pink-tube-product-720.avif",
+            "webp": "/assets/images/products/product-mascara-pink-tube-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-mascara-pink-tube-product-1080.avif",
+            "webp": "/assets/images/products/product-mascara-pink-tube-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/3373725/",
+      "author": "Shiny Diamond",
+      "profile": "https://www.pexels.com/@shiny-diamond",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-liner-color-trio": {
+    "name": "product-liner-color-trio",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 메인",
+    "alt": "노란 배경 위 컬러 아이라이너 세 자루와 파우치",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8e848",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-liner-color-trio-product-400.avif",
+            "webp": "/assets/images/products/product-liner-color-trio-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-liner-color-trio-product-720.avif",
+            "webp": "/assets/images/products/product-liner-color-trio-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-liner-color-trio-product-1080.avif",
+            "webp": "/assets/images/products/product-liner-color-trio-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/3373742/",
+      "author": "Shiny Diamond",
+      "profile": "https://www.pexels.com/@shiny-diamond",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-palette-pastel": {
+    "name": "product-palette-pastel",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 메인",
+    "alt": "파스텔 컬러 아이섀도 팔레트",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8d8d8",
+    "original": {
+      "width": 2560,
+      "height": 3413
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-palette-pastel-product-400.avif",
+            "webp": "/assets/images/products/product-palette-pastel-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-palette-pastel-product-720.avif",
+            "webp": "/assets/images/products/product-palette-pastel-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-palette-pastel-product-1080.avif",
+            "webp": "/assets/images/products/product-palette-pastel-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/13534390/",
+      "author": "Lisa Fotios",
+      "profile": "https://www.pexels.com/@fotios-photos",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-shadow-pans": {
+    "name": "product-shadow-pans",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 호버·갤러리",
+    "alt": "흰 바탕 위 로즈 브라운 섀도 팬",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8e8e8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-shadow-pans-product-400.avif",
+            "webp": "/assets/images/products/product-shadow-pans-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-shadow-pans-product-720.avif",
+            "webp": "/assets/images/products/product-shadow-pans-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-shadow-pans-product-1080.avif",
+            "webp": "/assets/images/products/product-shadow-pans-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/8776806/",
+      "author": "Ron Lach",
+      "profile": "https://www.pexels.com/@ron-lach",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-nail-orange-trio": {
+    "name": "product-nail-orange-trio",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 메인",
+    "alt": "흰 배경 위 핑크·오렌지·레드 매니큐어 세 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8e8e8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-orange-trio-product-400.avif",
+            "webp": "/assets/images/products/product-nail-orange-trio-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-orange-trio-product-720.avif",
+            "webp": "/assets/images/products/product-nail-orange-trio-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-orange-trio-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-orange-trio-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/LiUUlnsqwxY",
+      "author": "Maria Lupan",
+      "profile": "https://unsplash.com/@luandmario",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-nail-pink-bottle": {
+    "name": "product-nail-pink-bottle",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 메인",
+    "alt": "흰 바탕에 놓인 연핑크 매니큐어 한 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8d8d8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-pink-bottle-product-400.avif",
+            "webp": "/assets/images/products/product-nail-pink-bottle-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-pink-bottle-product-720.avif",
+            "webp": "/assets/images/products/product-nail-pink-bottle-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-pink-bottle-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-pink-bottle-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/sggvubXCOQ0",
+      "author": "Kelly Sikkema",
+      "profile": "https://unsplash.com/@kellysikkema",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-nail-violet-spill": {
+    "name": "product-nail-violet-spill",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 메인",
+    "alt": "쏟아진 보라·올리브 에나멜과 매니큐어 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8f8f8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-violet-spill-product-400.avif",
+            "webp": "/assets/images/products/product-nail-violet-spill-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-violet-spill-product-720.avif",
+            "webp": "/assets/images/products/product-nail-violet-spill-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-violet-spill-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-violet-spill-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/2O0TgnpH6_4",
+      "author": "Maria Lupan",
+      "profile": "https://unsplash.com/@luandmario",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "product-gloss-pink-wave": {
+    "name": "product-gloss-pink-wave",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "핑크 곡면 배경 앞에 세운 누드 립글로스",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8c8c8",
+    "original": {
+      "width": 2560,
+      "height": 1717
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-gloss-pink-wave-product-400.avif",
+            "webp": "/assets/images/products/product-gloss-pink-wave-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-gloss-pink-wave-product-720.avif",
+            "webp": "/assets/images/products/product-gloss-pink-wave-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-gloss-pink-wave-product-1080.avif",
+            "webp": "/assets/images/products/product-gloss-pink-wave-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/17806623/",
+      "author": "Neneqo Fotógrafo",
+      "profile": "https://www.pexels.com/@neneqo-fotografo-574087123",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-lipstick-scatter-pink": {
+    "name": "product-lipstick-scatter-pink",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "연핑크 바탕 위에 흩어 놓은 립스틱과 투명 캡",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8c8d8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-scatter-pink-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-scatter-pink-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-scatter-pink-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-scatter-pink-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-scatter-pink-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-scatter-pink-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256139/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-lipstick-nude-trio": {
+    "name": "product-lipstick-nude-trio",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "흰 배경 위 브라운·코럴·핑크 립스틱 세 개",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8e8e8",
+    "original": {
+      "width": 2521,
+      "height": 3782
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lipstick-nude-trio-product-400.avif",
+            "webp": "/assets/images/products/product-lipstick-nude-trio-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lipstick-nude-trio-product-720.avif",
+            "webp": "/assets/images/products/product-lipstick-nude-trio-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lipstick-nude-trio-product-1080.avif",
+            "webp": "/assets/images/products/product-lipstick-nude-trio-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256093/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-lip-liner-set": {
+    "name": "product-lip-liner-set",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 호버·갤러리",
+    "alt": "연핑크 바탕 위 립 라이너와 립스틱 두 개",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8c8d8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-lip-liner-set-product-400.avif",
+            "webp": "/assets/images/products/product-lip-liner-set-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-lip-liner-set-product-720.avif",
+            "webp": "/assets/images/products/product-lip-liner-set-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-lip-liner-set-product-1080.avif",
+            "webp": "/assets/images/products/product-lip-liner-set-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256136/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-liquid-liner-violet": {
+    "name": "product-liquid-liner-violet",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "EYE 제품 메인",
+    "alt": "보라 배경에 세운 코럴 컬러 리퀴드 라이너",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c868b8",
+    "original": {
+      "width": 2560,
+      "height": 3200
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-liquid-liner-violet-product-400.avif",
+            "webp": "/assets/images/products/product-liquid-liner-violet-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-liquid-liner-violet-product-720.avif",
+            "webp": "/assets/images/products/product-liquid-liner-violet-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-liquid-liner-violet-product-1080.avif",
+            "webp": "/assets/images/products/product-liquid-liner-violet-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/16695682/",
+      "author": "Noemí Jiménez",
+      "profile": "https://www.pexels.com/@noemiji",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-face-powder-crushed": {
+    "name": "product-face-powder-crushed",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 호버·갤러리",
+    "alt": "살구색 바탕 위로 부서진 핑크 파우더",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8c8a8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-face-powder-crushed-product-400.avif",
+            "webp": "/assets/images/products/product-face-powder-crushed-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-face-powder-crushed-product-720.avif",
+            "webp": "/assets/images/products/product-face-powder-crushed-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-face-powder-crushed-product-1080.avif",
+            "webp": "/assets/images/products/product-face-powder-crushed-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256074/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-blush-jar-red": {
+    "name": "product-blush-jar-red",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "크림색 바탕 모서리의 붉은 블러셔 용기",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8d8d8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-blush-jar-red-product-400.avif",
+            "webp": "/assets/images/products/product-blush-jar-red-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-blush-jar-red-product-720.avif",
+            "webp": "/assets/images/products/product-blush-jar-red-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-blush-jar-red-product-1080.avif",
+            "webp": "/assets/images/products/product-blush-jar-red-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/5908363/",
+      "author": "Mike Murray",
+      "profile": "https://www.pexels.com/@content-prod-co",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-compact-pink": {
+    "name": "product-compact-pink",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "연핑크 바탕 위 쉬머 파우더 콤팩트",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8d8d8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-compact-pink-product-400.avif",
+            "webp": "/assets/images/products/product-compact-pink-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-compact-pink-product-720.avif",
+            "webp": "/assets/images/products/product-compact-pink-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-compact-pink-product-1080.avif",
+            "webp": "/assets/images/products/product-compact-pink-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256135/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-compact-duo-sponge": {
+    "name": "product-compact-duo-sponge",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "베이지 바탕 위 파우더 콤팩트 두 개와 퍼프",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8d8b8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-compact-duo-sponge-product-400.avif",
+            "webp": "/assets/images/products/product-compact-duo-sponge-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-compact-duo-sponge-product-720.avif",
+            "webp": "/assets/images/products/product-compact-duo-sponge-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-compact-duo-sponge-product-1080.avif",
+            "webp": "/assets/images/products/product-compact-duo-sponge-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256153/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-compact-orange": {
+    "name": "product-compact-orange",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "오렌지 배경 위 거울이 열린 파우더 콤팩트",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8a878",
+    "original": {
+      "width": 2560,
+      "height": 3584
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-compact-orange-product-400.avif",
+            "webp": "/assets/images/products/product-compact-orange-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-compact-orange-product-720.avif",
+            "webp": "/assets/images/products/product-compact-orange-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-compact-orange-product-1080.avif",
+            "webp": "/assets/images/products/product-compact-orange-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/16212410/",
+      "author": "Georgie Devlin",
+      "profile": "https://www.pexels.com/@gstudio",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-bottle-white-pink": {
+    "name": "product-bottle-white-pink",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "핑크 배경에 세운 흰색 무지 보틀",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8b8c8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-bottle-white-pink-product-400.avif",
+            "webp": "/assets/images/products/product-bottle-white-pink-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-bottle-white-pink-product-720.avif",
+            "webp": "/assets/images/products/product-bottle-white-pink-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-bottle-white-pink-product-1080.avif",
+            "webp": "/assets/images/products/product-bottle-white-pink-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/8533228/",
+      "author": "Hanna Pad",
+      "profile": "https://www.pexels.com/@anna-nekrashevich",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-pigment-pots": {
+    "name": "product-pigment-pots",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 호버·갤러리",
+    "alt": "크림 바탕 위 붉은 크림 블러셔 팟 세 개",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8c8b8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-pigment-pots-product-400.avif",
+            "webp": "/assets/images/products/product-pigment-pots-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-pigment-pots-product-720.avif",
+            "webp": "/assets/images/products/product-pigment-pots-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-pigment-pots-product-1080.avif",
+            "webp": "/assets/images/products/product-pigment-pots-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/8128071/",
+      "author": "Ron Lach",
+      "profile": "https://www.pexels.com/@ron-lach",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-foundation-set": {
+    "name": "product-foundation-set",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "살구색 바탕 위 파운데이션·컨실러·퍼프",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8a898",
+    "original": {
+      "width": 2560,
+      "height": 1706
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-foundation-set-product-400.avif",
+            "webp": "/assets/images/products/product-foundation-set-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-foundation-set-product-720.avif",
+            "webp": "/assets/images/products/product-foundation-set-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-foundation-set-product-1080.avif",
+            "webp": "/assets/images/products/product-foundation-set-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256108/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-nail-pastel-pour": {
+    "name": "product-nail-pastel-pour",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 메인",
+    "alt": "회색 바탕 위 민트·핑크·코럴 에나멜이 솟아오른 세 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b8b8b8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-pastel-pour-product-400.avif",
+            "webp": "/assets/images/products/product-nail-pastel-pour-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-pastel-pour-product-720.avif",
+            "webp": "/assets/images/products/product-nail-pastel-pour-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-pastel-pour-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-pastel-pour-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256116/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-nail-lilac-pour": {
+    "name": "product-nail-lilac-pour",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 호버·갤러리",
+    "alt": "라일락 에나멜이 흘러넘치는 두 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b8b8b8",
+    "original": {
+      "width": 2560,
+      "height": 1706
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-lilac-pour-product-400.avif",
+            "webp": "/assets/images/products/product-nail-lilac-pour-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-lilac-pour-product-720.avif",
+            "webp": "/assets/images/products/product-nail-lilac-pour-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-lilac-pour-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-lilac-pour-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256114/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-nail-pastel-spill": {
+    "name": "product-nail-pastel-spill",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 호버·갤러리",
+    "alt": "쓰러진 세 병에서 흘러나온 파스텔 에나멜",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b8b8b8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-pastel-spill-product-400.avif",
+            "webp": "/assets/images/products/product-nail-pastel-spill-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-pastel-spill-product-720.avif",
+            "webp": "/assets/images/products/product-nail-pastel-spill-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-pastel-spill-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-pastel-spill-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256103/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-nail-pastel-trio": {
+    "name": "product-nail-pastel-trio",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 메인",
+    "alt": "회색 바탕 위 흰 캡의 민트·핑크·코럴 매니큐어",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c8c8c8",
+    "original": {
+      "width": 2560,
+      "height": 1706
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-pastel-trio-product-400.avif",
+            "webp": "/assets/images/products/product-nail-pastel-trio-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-pastel-trio-product-720.avif",
+            "webp": "/assets/images/products/product-nail-pastel-trio-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-pastel-trio-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-pastel-trio-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/7256105/",
+      "author": "DS stories",
+      "profile": "https://www.pexels.com/@ds-stories",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-nail-black-drip": {
+    "name": "product-nail-black-drip",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 메인",
+    "alt": "받침대 아래로 빨간 에나멜이 흘러내리는 검은 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8e8e8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-black-drip-product-400.avif",
+            "webp": "/assets/images/products/product-nail-black-drip-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-black-drip-product-720.avif",
+            "webp": "/assets/images/products/product-nail-black-drip-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-black-drip-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-black-drip-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/12684691/",
+      "author": "Laurissa Booyse",
+      "profile": "https://www.pexels.com/@laurissa-booyse-253087907",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-nail-black-duo": {
+    "name": "product-nail-black-duo",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Collection",
+      "Product Detail"
+    ],
+    "slot": "NAIL 제품 메인",
+    "alt": "흰 큐브 위 브러시가 열린 검은 매니큐어 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8d8e8",
+    "original": {
+      "width": 2268,
+      "height": 4032
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-nail-black-duo-product-400.avif",
+            "webp": "/assets/images/products/product-nail-black-duo-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-nail-black-duo-product-720.avif",
+            "webp": "/assets/images/products/product-nail-black-duo-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-nail-black-duo-product-1080.avif",
+            "webp": "/assets/images/products/product-nail-black-duo-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/15850945/",
+      "author": "Iryna Velychko",
+      "profile": "https://www.pexels.com/@iryna-velychko-475057090",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "product-glass-neon-grid": {
+    "name": "product-glass-neon-grid",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Product Detail",
+      "Beauty Lab"
+    ],
+    "slot": "패키지 디테일 · Lab 결과 배경",
+    "alt": "네온 격자 앞의 투명 유리 오브제",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b878c8",
+    "original": {
+      "width": 2560,
+      "height": 1440
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/product-glass-neon-grid-product-400.avif",
+            "webp": "/assets/images/products/product-glass-neon-grid-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/product-glass-neon-grid-product-720.avif",
+            "webp": "/assets/images/products/product-glass-neon-grid-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/product-glass-neon-grid-product-1080.avif",
+            "webp": "/assets/images/products/product-glass-neon-grid-product-1080.webp"
+          }
+        ]
+      },
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/products/product-glass-neon-grid-wide-960.avif",
+            "webp": "/assets/images/products/product-glass-neon-grid-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/products/product-glass-neon-grid-wide-1600.avif",
+            "webp": "/assets/images/products/product-glass-neon-grid-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/products/product-glass-neon-grid-wide-2400.avif",
+            "webp": "/assets/images/products/product-glass-neon-grid-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/aMmQ0H6d08I",
+      "author": "Logan Voss",
+      "profile": "https://unsplash.com/@loganvoss",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-pink-eye-closeup": {
+    "name": "editorial-pink-eye-closeup",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial",
+      "Editorial Detail",
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "눈가에 핑크 섀도를 넓게 펴 바르고 손끝을 눈썹에 댄 모델의 얼굴 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#a87868",
+    "original": {
+      "width": 2560,
+      "height": 3201
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-pink-eye-closeup-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-pink-eye-closeup-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-pink-eye-closeup-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-pink-eye-closeup-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-pink-eye-closeup-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-pink-eye-closeup-portrait-1200.webp"
+          }
+        ]
+      },
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-pink-eye-closeup-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-pink-eye-closeup-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-pink-eye-closeup-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-pink-eye-closeup-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-pink-eye-closeup-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-pink-eye-closeup-landscape-1800.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/zCKYGTSOU-s",
+      "author": "Amir Seilsepour",
+      "profile": "https://unsplash.com/@amiresel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-rainbow-eye-macro": {
+    "name": "editorial-rainbow-eye-macro",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial",
+      "Editorial Detail",
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "초록·주황·파랑 레인보우 아이섀도 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#885838",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-rainbow-eye-macro-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-rainbow-eye-macro-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-rainbow-eye-macro-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-rainbow-eye-macro-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-rainbow-eye-macro-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-rainbow-eye-macro-portrait-1200.webp"
+          }
+        ]
+      },
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-rainbow-eye-macro-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-rainbow-eye-macro-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-rainbow-eye-macro-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-rainbow-eye-macro-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-rainbow-eye-macro-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-rainbow-eye-macro-landscape-1800.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/ea1zOH3ftTE",
+      "author": "jessie koranteng",
+      "profile": "https://unsplash.com/@kojo_jessie",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-graphic-face-paint": {
+    "name": "editorial-graphic-face-paint",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial",
+      "Editorial Detail",
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "얼굴 위로 컬러 라인을 그래픽처럼 그린 옆모습",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c8c8c8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-graphic-face-paint-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-face-paint-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-graphic-face-paint-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-face-paint-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-graphic-face-paint-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-face-paint-portrait-1200.webp"
+          }
+        ]
+      },
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-graphic-face-paint-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-face-paint-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-graphic-face-paint-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-face-paint-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-graphic-face-paint-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-face-paint-landscape-1800.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/RfbWsx8nynk",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-neon-galaxy-face": {
+    "name": "editorial-neon-galaxy-face",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial",
+      "Editorial Detail",
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "보라·파랑 글리터를 얼굴에 흩뿌린 네온 조명 컷",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3200
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-neon-galaxy-face-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-neon-galaxy-face-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-neon-galaxy-face-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-neon-galaxy-face-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-neon-galaxy-face-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-neon-galaxy-face-portrait-1200.webp"
+          }
+        ]
+      },
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-neon-galaxy-face-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-neon-galaxy-face-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-neon-galaxy-face-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-neon-galaxy-face-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-neon-galaxy-face-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-neon-galaxy-face-landscape-1800.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/e4uXd7vMoxU",
+      "author": "Mukul Kumar",
+      "profile": "https://unsplash.com/@eyesofmuk",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-orange-slice-yellow": {
+    "name": "editorial-orange-slice-yellow",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial Detail"
+    ],
+    "slot": "본문 image 블록",
+    "alt": "노란 배경, 오렌지 슬라이스로 입을 가린 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b88808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-orange-slice-yellow-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-orange-slice-yellow-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-orange-slice-yellow-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-orange-slice-yellow-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-orange-slice-yellow-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-orange-slice-yellow-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/4CpD9MmCA7A",
+      "author": "Apostolos Vamvouras",
+      "profile": "https://unsplash.com/@apostolosv",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-orange-eye-macro": {
+    "name": "editorial-orange-eye-macro",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial Detail"
+    ],
+    "slot": "본문 imagePair",
+    "alt": "핑크와 골드 아이섀도를 한 눈가 매크로",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b88868",
+    "original": {
+      "width": 2560,
+      "height": 2145
+    },
+    "variants": {
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-orange-eye-macro-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-orange-eye-macro-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-orange-eye-macro-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-orange-eye-macro-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-orange-eye-macro-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-orange-eye-macro-landscape-1800.webp"
+          }
+        ]
+      },
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-orange-eye-macro-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-orange-eye-macro-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-orange-eye-macro-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-orange-eye-macro-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-orange-eye-macro-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-orange-eye-macro-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/ajM1jHa0dlg",
+      "author": "yunona uritsky",
+      "profile": "https://unsplash.com/@yunona_uritsky",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-neon-yellow-liner": {
+    "name": "editorial-neon-yellow-liner",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial",
+      "Editorial Detail"
+    ],
+    "slot": "기사 커버",
+    "alt": "청록 머리장식, 네온 옐로 아이섀도와 빨간 립",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#a8b8c8",
+    "original": {
+      "width": 2560,
+      "height": 1600
+    },
+    "variants": {
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-neon-yellow-liner-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-neon-yellow-liner-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-neon-yellow-liner-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-neon-yellow-liner-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-neon-yellow-liner-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-neon-yellow-liner-landscape-1800.webp"
+          }
+        ]
+      },
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-neon-yellow-liner-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-neon-yellow-liner-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-neon-yellow-liner-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-neon-yellow-liner-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-neon-yellow-liner-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-neon-yellow-liner-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/CubUD0CtoLs",
+      "author": "Sima Koocheki",
+      "profile": "https://unsplash.com/@sima_koocheki",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-graphic-dots": {
+    "name": "editorial-graphic-dots",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial",
+      "Editorial Detail"
+    ],
+    "slot": "기사 커버",
+    "alt": "얼굴에 검은 도트를 찍고 검은 립을 바른 그래픽 메이크업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8c8c8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-graphic-dots-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-dots-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-graphic-dots-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-dots-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-graphic-dots-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-dots-landscape-1800.webp"
+          }
+        ]
+      },
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-graphic-dots-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-dots-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-graphic-dots-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-dots-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-graphic-dots-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-graphic-dots-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/-Jcah0DKyqE",
+      "author": "Sima Koocheki",
+      "profile": "https://unsplash.com/@sima_koocheki",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-blue-glitter-eye": {
+    "name": "editorial-blue-glitter-eye",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial Detail"
+    ],
+    "slot": "본문 image 블록",
+    "alt": "하늘색 배경, 눈가에 파란 글리터를 붙인 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#98c8d8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-blue-glitter-eye-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-blue-glitter-eye-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-blue-glitter-eye-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-blue-glitter-eye-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-blue-glitter-eye-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-blue-glitter-eye-landscape-1800.webp"
+          }
+        ]
+      },
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-blue-glitter-eye-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-blue-glitter-eye-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-blue-glitter-eye-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-blue-glitter-eye-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-blue-glitter-eye-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-blue-glitter-eye-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/uBFSAiw-LB8",
+      "author": "ola szkolda",
+      "profile": "https://unsplash.com/@olaszkolda",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-pink-graphic-eye": {
+    "name": "editorial-pink-graphic-eye",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial Detail"
+    ],
+    "slot": "본문 imagePair",
+    "alt": "눈 아래 핑크 삼각형 그래픽 라인을 그린 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8f8f8",
+    "original": {
+      "width": 2560,
+      "height": 1708
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-pink-graphic-eye-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-pink-graphic-eye-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-pink-graphic-eye-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-pink-graphic-eye-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-pink-graphic-eye-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-pink-graphic-eye-portrait-1200.webp"
+          }
+        ]
+      },
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-pink-graphic-eye-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-pink-graphic-eye-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-pink-graphic-eye-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-pink-graphic-eye-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-pink-graphic-eye-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-pink-graphic-eye-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/ED6SbGHnSgI",
+      "author": "Alexa Portoraro",
+      "profile": "https://unsplash.com/@atlasalexa",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-blue-orange-eye": {
+    "name": "editorial-blue-orange-eye",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial Detail"
+    ],
+    "slot": "Next story 풀폭 푸터",
+    "alt": "검은 배경, 파랑·주황 컬러 아이 메이크업과 검은 터틀넥",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3841
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-blue-orange-eye-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-blue-orange-eye-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-blue-orange-eye-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-blue-orange-eye-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-blue-orange-eye-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-blue-orange-eye-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Xbq3WU0vwHE",
+      "author": "Good Faces",
+      "profile": "https://unsplash.com/@goodfacesagency",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-silver-jewel-eye": {
+    "name": "editorial-silver-jewel-eye",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial Detail",
+      "Beauty Lab"
+    ],
+    "slot": "본문 · Chrome Eye 룩",
+    "alt": "눈가에 은색 페인트와 주얼을 얹은 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c888a8",
+    "original": {
+      "width": 2560,
+      "height": 2866
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-silver-jewel-eye-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-silver-jewel-eye-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-silver-jewel-eye-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-silver-jewel-eye-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-silver-jewel-eye-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-silver-jewel-eye-portrait-1200.webp"
+          }
+        ]
+      },
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-silver-jewel-eye-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-silver-jewel-eye-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-silver-jewel-eye-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-silver-jewel-eye-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-silver-jewel-eye-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-silver-jewel-eye-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/kW2TCB6pkxY",
+      "author": "Shane Devlin",
+      "profile": "https://unsplash.com/@tintedprism",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-color-wash-eye": {
+    "name": "editorial-color-wash-eye",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Editorial Detail"
+    ],
+    "slot": "본문 image 블록",
+    "alt": "핑크·블루 컬러 아이 메이크업에 핑크 립, 푸른 빛이 번진 얼굴 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8e8e8",
+    "original": {
+      "width": 2560,
+      "height": 3200
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-color-wash-eye-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-color-wash-eye-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-color-wash-eye-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-color-wash-eye-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-color-wash-eye-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-color-wash-eye-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/kwoAigKnlfo",
+      "author": "Chalo Garcia",
+      "profile": "https://unsplash.com/@photosbychalo",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-glitter-crown": {
+    "name": "model-glitter-crown",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "얼굴 클로즈업 (Lab 결과)",
+    "alt": "머리와 손에 핑크 글리터를 뒤덮은 모델이 얼굴 가까이 손을 댄 모습",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#b8c8c8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-glitter-crown-tall-480.avif",
+            "webp": "/assets/images/models/model-glitter-crown-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-glitter-crown-tall-800.avif",
+            "webp": "/assets/images/models/model-glitter-crown-tall-800.webp"
+          },
+          {
+            "w": 1138,
+            "h": 1707,
+            "avif": "/assets/images/models/model-glitter-crown-tall-1138.avif",
+            "webp": "/assets/images/models/model-glitter-crown-tall-1138.webp"
+          }
+        ]
+      },
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/models/model-glitter-crown-square-400.avif",
+            "webp": "/assets/images/models/model-glitter-crown-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/models/model-glitter-crown-square-800.avif",
+            "webp": "/assets/images/models/model-glitter-crown-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/models/model-glitter-crown-square-1200.avif",
+            "webp": "/assets/images/models/model-glitter-crown-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/zhGOQj5dUcQ",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-rose-eye-studio": {
+    "name": "model-rose-eye-studio",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "얼굴 클로즈업 (Lab 결과)",
+    "alt": "로즈 핑크 아이 메이크업을 하고 턱에 손을 괸 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#a88888",
+    "original": {
+      "width": 2560,
+      "height": 2377
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-rose-eye-studio-tall-480.avif",
+            "webp": "/assets/images/models/model-rose-eye-studio-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-rose-eye-studio-tall-800.avif",
+            "webp": "/assets/images/models/model-rose-eye-studio-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-rose-eye-studio-tall-1200.avif",
+            "webp": "/assets/images/models/model-rose-eye-studio-tall-1200.webp"
+          }
+        ]
+      },
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/models/model-rose-eye-studio-square-400.avif",
+            "webp": "/assets/images/models/model-rose-eye-studio-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/models/model-rose-eye-studio-square-800.avif",
+            "webp": "/assets/images/models/model-rose-eye-studio-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/models/model-rose-eye-studio-square-1200.avif",
+            "webp": "/assets/images/models/model-rose-eye-studio-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/NNScqi_QYYU",
+      "author": "Shane Devlin",
+      "profile": "https://unsplash.com/@tintedprism",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-pink-face-glow": {
+    "name": "model-pink-face-glow",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Y2K Gloss 룩",
+    "alt": "어두운 배경, 핑크·보라 페인트와 금속 머리장식을 한 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#181818",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-pink-face-glow-tall-480.avif",
+            "webp": "/assets/images/models/model-pink-face-glow-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-pink-face-glow-tall-800.avif",
+            "webp": "/assets/images/models/model-pink-face-glow-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-pink-face-glow-tall-1200.avif",
+            "webp": "/assets/images/models/model-pink-face-glow-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/UGRX1VWu4CM",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-green-glitter-lips": {
+    "name": "model-green-glitter-lips",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Heat Flush 룩",
+    "alt": "입술에 초록 글리터를 얹은 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-green-glitter-lips-tall-480.avif",
+            "webp": "/assets/images/models/model-green-glitter-lips-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-green-glitter-lips-tall-800.avif",
+            "webp": "/assets/images/models/model-green-glitter-lips-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-green-glitter-lips-tall-1200.avif",
+            "webp": "/assets/images/models/model-green-glitter-lips-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/VjLGLijAGGE",
+      "author": "Niaz Ahmed",
+      "profile": "https://unsplash.com/@nyaaaz",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-blue-body-paint": {
+    "name": "model-blue-body-paint",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Chrome Eye 룩",
+    "alt": "짙은 파란 글리터 메이크업과 반짝이는 눈가",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#081818",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-blue-body-paint-tall-480.avif",
+            "webp": "/assets/images/models/model-blue-body-paint-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-blue-body-paint-tall-800.avif",
+            "webp": "/assets/images/models/model-blue-body-paint-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-blue-body-paint-tall-1200.avif",
+            "webp": "/assets/images/models/model-blue-body-paint-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/D7wZ5sUJrDI",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-yellow-knit": {
+    "name": "model-yellow-knit",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Clean Wet 룩",
+    "alt": "노란 니트를 입고 흰 아이라이너를 그린 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#183858",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-yellow-knit-tall-480.avif",
+            "webp": "/assets/images/models/model-yellow-knit-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-yellow-knit-tall-800.avif",
+            "webp": "/assets/images/models/model-yellow-knit-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-yellow-knit-tall-1200.avif",
+            "webp": "/assets/images/models/model-yellow-knit-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/9RFGGbPp7pk",
+      "author": "marcus pobee",
+      "profile": "https://unsplash.com/@marcuspobee",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-pink-body-paint": {
+    "name": "model-pink-body-paint",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Editorial"
+    ],
+    "slot": "룩북 가로 스크롤",
+    "alt": "핑크·보라 바디 페인트를 하고 입을 크게 벌려 외치는 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#182828",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-pink-body-paint-tall-480.avif",
+            "webp": "/assets/images/models/model-pink-body-paint-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-pink-body-paint-tall-800.avif",
+            "webp": "/assets/images/models/model-pink-body-paint-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-pink-body-paint-tall-1200.avif",
+            "webp": "/assets/images/models/model-pink-body-paint-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/5tgGWW0TvGk",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-pink-wind-hair": {
+    "name": "model-pink-wind-hair",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Editorial"
+    ],
+    "slot": "룩북 가로 스크롤",
+    "alt": "핑크 배경, 바람에 머리카락이 흩날리는 핑크 렌즈 안경을 쓴 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f87898",
+    "original": {
+      "width": 2560,
+      "height": 4115
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-pink-wind-hair-tall-480.avif",
+            "webp": "/assets/images/models/model-pink-wind-hair-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-pink-wind-hair-tall-800.avif",
+            "webp": "/assets/images/models/model-pink-wind-hair-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-pink-wind-hair-tall-1200.avif",
+            "webp": "/assets/images/models/model-pink-wind-hair-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/HEvQ8P4eqlg",
+      "author": "Ayo Ogunseinde",
+      "profile": "https://unsplash.com/@armedshutter",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-lilac-fur": {
+    "name": "model-lilac-fur",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Editorial"
+    ],
+    "slot": "룩북 가로 스크롤",
+    "alt": "라일락 인조 퍼 코트를 입은 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8a8b8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-lilac-fur-tall-480.avif",
+            "webp": "/assets/images/models/model-lilac-fur-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-lilac-fur-tall-800.avif",
+            "webp": "/assets/images/models/model-lilac-fur-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-lilac-fur-tall-1200.avif",
+            "webp": "/assets/images/models/model-lilac-fur-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/UJhsi7K59rg",
+      "author": "ola szkolda",
+      "profile": "https://unsplash.com/@olaszkolda",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-glitter-red-lips": {
+    "name": "model-glitter-red-lips",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Editorial"
+    ],
+    "slot": "룩북 가로 스크롤",
+    "alt": "눈가와 볼에 청록 글리터를 얹고 빨간 립을 바른 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2160,
+      "height": 2700
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-glitter-red-lips-tall-480.avif",
+            "webp": "/assets/images/models/model-glitter-red-lips-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-glitter-red-lips-tall-800.avif",
+            "webp": "/assets/images/models/model-glitter-red-lips-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-glitter-red-lips-tall-1200.avif",
+            "webp": "/assets/images/models/model-glitter-red-lips-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/cmaG89fZ-wE",
+      "author": "Creativefred",
+      "profile": "https://unsplash.com/@creativefred",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-hood-color-liner": {
+    "name": "model-hood-color-liner",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Editorial"
+    ],
+    "slot": "룩북 가로 스크롤",
+    "alt": "검은 비니를 쓰고 컬러 아이섀도를 한 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2511,
+      "height": 3769
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-hood-color-liner-tall-480.avif",
+            "webp": "/assets/images/models/model-hood-color-liner-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-hood-color-liner-tall-800.avif",
+            "webp": "/assets/images/models/model-hood-color-liner-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-hood-color-liner-tall-1200.avif",
+            "webp": "/assets/images/models/model-hood-color-liner-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/2MYIAURCy-A",
+      "author": "Good Faces",
+      "profile": "https://unsplash.com/@goodfacesagency",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-violet-hair": {
+    "name": "model-violet-hair",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Editorial"
+    ],
+    "slot": "룩북 가로 스크롤",
+    "alt": "보라색 머리에 하트 프린트 탑을 입은 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#182838",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-violet-hair-tall-480.avif",
+            "webp": "/assets/images/models/model-violet-hair-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-violet-hair-tall-800.avif",
+            "webp": "/assets/images/models/model-violet-hair-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-violet-hair-tall-1200.avif",
+            "webp": "/assets/images/models/model-violet-hair-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/KTPCvUr4o7M",
+      "author": "Jonnelle Yankovich",
+      "profile": "https://unsplash.com/@jey_photography",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-pink-wig-flowers": {
+    "name": "model-pink-wig-flowers",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "About"
+    ],
+    "slot": "캠페인 아카이브",
+    "alt": "꽃 장식과 핑크 가발, 밝은 옷차림으로 장난스럽게 포즈를 취한 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c89808",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-pink-wig-flowers-tall-480.avif",
+            "webp": "/assets/images/models/model-pink-wig-flowers-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-pink-wig-flowers-tall-800.avif",
+            "webp": "/assets/images/models/model-pink-wig-flowers-tall-800.webp"
+          },
+          {
+            "w": 1138,
+            "h": 1707,
+            "avif": "/assets/images/models/model-pink-wig-flowers-tall-1138.avif",
+            "webp": "/assets/images/models/model-pink-wig-flowers-tall-1138.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/K8A2x87URPI",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-red-room": {
+    "name": "model-red-room",
+    "folder": "models",
+    "category": "Campaign Gallery",
+    "pages": [
+      "About"
+    ],
+    "slot": "캠페인 아카이브",
+    "alt": "빨간 배경, 데님 차림으로 은색 풍선 사이에 앉은 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d80808",
+    "original": {
+      "width": 2560,
+      "height": 3838
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-red-room-tall-480.avif",
+            "webp": "/assets/images/models/model-red-room-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-red-room-tall-800.avif",
+            "webp": "/assets/images/models/model-red-room-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-red-room-tall-1200.avif",
+            "webp": "/assets/images/models/model-red-room-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/JGWEVM4eA10",
+      "author": "Brooke Balentine",
+      "profile": "https://unsplash.com/@brookebalentine",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-red-gloss-liquid": {
+    "name": "texture-red-gloss-liquid",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Product Detail",
+      "Beauty Lab"
+    ],
+    "slot": "Gloss 피니시 매크로",
+    "alt": "광택이 흐르는 빨간 액체 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e80828",
+    "original": {
+      "width": 2560,
+      "height": 1536
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-red-gloss-liquid-square-400.avif",
+            "webp": "/assets/images/textures/texture-red-gloss-liquid-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-red-gloss-liquid-square-800.avif",
+            "webp": "/assets/images/textures/texture-red-gloss-liquid-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-red-gloss-liquid-square-1200.avif",
+            "webp": "/assets/images/textures/texture-red-gloss-liquid-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/TVmzv9bogDk",
+      "author": "Irene Demetri",
+      "profile": "https://unsplash.com/@youandigraphics",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-red-lipstick-smear": {
+    "name": "texture-red-lipstick-smear",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Product Detail",
+      "Beauty Lab"
+    ],
+    "slot": "Matte 피니시 매크로",
+    "alt": "빨간 립스틱을 넓게 펴 바른 질감",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#a80818",
+    "original": {
+      "width": 2560,
+      "height": 4552
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-red-lipstick-smear-square-400.avif",
+            "webp": "/assets/images/textures/texture-red-lipstick-smear-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-red-lipstick-smear-square-800.avif",
+            "webp": "/assets/images/textures/texture-red-lipstick-smear-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-red-lipstick-smear-square-1200.avif",
+            "webp": "/assets/images/textures/texture-red-lipstick-smear-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/huBJSRJmuvo",
+      "author": "Madison Oren",
+      "profile": "https://unsplash.com/@artbyhybrid",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-orange-lipstick-smear": {
+    "name": "texture-orange-lipstick-smear",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Product Detail",
+      "Beauty Lab"
+    ],
+    "slot": "Cream 피니시 매크로",
+    "alt": "흰 바탕 위로 길게 문지른 오렌지 립스틱",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8f8f8",
+    "original": {
+      "width": 2560,
+      "height": 3243
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-orange-lipstick-smear-square-400.avif",
+            "webp": "/assets/images/textures/texture-orange-lipstick-smear-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-orange-lipstick-smear-square-800.avif",
+            "webp": "/assets/images/textures/texture-orange-lipstick-smear-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-orange-lipstick-smear-square-1200.avif",
+            "webp": "/assets/images/textures/texture-orange-lipstick-smear-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/dlR-BNDWz3g",
+      "author": "Igor Rand",
+      "profile": "https://unsplash.com/@igorrand",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-lip-swatch-pink": {
+    "name": "texture-lip-swatch-pink",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Product Detail"
+    ],
+    "slot": "셰이드 스와치",
+    "alt": "브라운·피치·핑크·레드 립 스와치 네 줄",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8d8d8",
+    "original": {
+      "width": 2560,
+      "height": 3584
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-lip-swatch-pink-square-400.avif",
+            "webp": "/assets/images/textures/texture-lip-swatch-pink-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-lip-swatch-pink-square-800.avif",
+            "webp": "/assets/images/textures/texture-lip-swatch-pink-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-lip-swatch-pink-square-1200.avif",
+            "webp": "/assets/images/textures/texture-lip-swatch-pink-square-1200.webp"
+          }
+        ]
+      },
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/textures/texture-lip-swatch-pink-landscape-640.avif",
+            "webp": "/assets/images/textures/texture-lip-swatch-pink-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-lip-swatch-pink-landscape-1200.avif",
+            "webp": "/assets/images/textures/texture-lip-swatch-pink-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-lip-swatch-pink-landscape-1800.avif",
+            "webp": "/assets/images/textures/texture-lip-swatch-pink-landscape-1800.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/crSkE1CKQL0",
+      "author": "Ashley Piszek",
+      "profile": "https://unsplash.com/@missswiss",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-cream-swatch-duo": {
+    "name": "texture-cream-swatch-duo",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Product Detail"
+    ],
+    "slot": "셰이드 스와치",
+    "alt": "흰 바탕 위 누드·레드 크림 스와치",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8e8e8",
+    "original": {
+      "width": 2560,
+      "height": 3200
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-cream-swatch-duo-square-400.avif",
+            "webp": "/assets/images/textures/texture-cream-swatch-duo-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-cream-swatch-duo-square-800.avif",
+            "webp": "/assets/images/textures/texture-cream-swatch-duo-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-cream-swatch-duo-square-1200.avif",
+            "webp": "/assets/images/textures/texture-cream-swatch-duo-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/ZmLnJlaAN7o",
+      "author": "Vlada Guzeva",
+      "profile": "https://unsplash.com/@vladllenka",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-red-swatch-skin": {
+    "name": "texture-red-swatch-skin",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Product Detail"
+    ],
+    "slot": "피부 위 스와치",
+    "alt": "손등에 그은 빨간 립 스와치",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-red-swatch-skin-square-400.avif",
+            "webp": "/assets/images/textures/texture-red-swatch-skin-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-red-swatch-skin-square-800.avif",
+            "webp": "/assets/images/textures/texture-red-swatch-skin-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-red-swatch-skin-square-1200.avif",
+            "webp": "/assets/images/textures/texture-red-swatch-skin-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/rktHjYyQpvU",
+      "author": "Alex Gallegos",
+      "profile": "https://unsplash.com/@alexgallegos",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-glitter-lip": {
+    "name": "texture-glitter-lip",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Product Detail",
+      "Beauty Lab"
+    ],
+    "slot": "Glitter 피니시 매크로",
+    "alt": "반짝이는 글리터 글로스를 바른 입술 매크로",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#582818",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-glitter-lip-square-400.avif",
+            "webp": "/assets/images/textures/texture-glitter-lip-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-glitter-lip-square-800.avif",
+            "webp": "/assets/images/textures/texture-glitter-lip-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-glitter-lip-square-1200.avif",
+            "webp": "/assets/images/textures/texture-glitter-lip-square-1200.webp"
+          }
+        ]
+      },
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/textures/texture-glitter-lip-portrait-480.avif",
+            "webp": "/assets/images/textures/texture-glitter-lip-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/textures/texture-glitter-lip-portrait-800.avif",
+            "webp": "/assets/images/textures/texture-glitter-lip-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/textures/texture-glitter-lip-portrait-1200.avif",
+            "webp": "/assets/images/textures/texture-glitter-lip-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/L6QQGJmHtsY",
+      "author": "Klara Kulikova",
+      "profile": "https://unsplash.com/@kkalerry",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-pink-liquid-marble": {
+    "name": "texture-pink-liquid-marble",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Home",
+      "Beauty Lab"
+    ],
+    "slot": "텍스처 갤러리",
+    "alt": "핑크와 흰색이 섞여 흐르는 리퀴드 마블",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8d8e8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-pink-liquid-marble-square-400.avif",
+            "webp": "/assets/images/textures/texture-pink-liquid-marble-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-pink-liquid-marble-square-800.avif",
+            "webp": "/assets/images/textures/texture-pink-liquid-marble-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-pink-liquid-marble-square-1200.avif",
+            "webp": "/assets/images/textures/texture-pink-liquid-marble-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/u2RlwQc1qiQ",
+      "author": "Pawel Czerwinski",
+      "profile": "https://unsplash.com/@pawel_czerwinski",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-orange-ink-cloud": {
+    "name": "texture-orange-ink-cloud",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Home",
+      "Beauty Lab"
+    ],
+    "slot": "텍스처 갤러리",
+    "alt": "물속에 번지는 코럴 잉크 구름",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8b8b8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-orange-ink-cloud-square-400.avif",
+            "webp": "/assets/images/textures/texture-orange-ink-cloud-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-orange-ink-cloud-square-800.avif",
+            "webp": "/assets/images/textures/texture-orange-ink-cloud-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-orange-ink-cloud-square-1200.avif",
+            "webp": "/assets/images/textures/texture-orange-ink-cloud-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/sXESiqE2gN0",
+      "author": "Pawel Czerwinski",
+      "profile": "https://unsplash.com/@pawel_czerwinski",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-chrome-iridescent": {
+    "name": "texture-chrome-iridescent",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Chrome 피니시 매크로",
+    "alt": "무지갯빛이 도는 크롬 표면",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#585858",
+    "original": {
+      "width": 2560,
+      "height": 1706
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-chrome-iridescent-square-400.avif",
+            "webp": "/assets/images/textures/texture-chrome-iridescent-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-chrome-iridescent-square-800.avif",
+            "webp": "/assets/images/textures/texture-chrome-iridescent-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-chrome-iridescent-square-1200.avif",
+            "webp": "/assets/images/textures/texture-chrome-iridescent-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/ZNkiEWL02mI",
+      "author": "vackground.com",
+      "profile": "https://unsplash.com/@vackground",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-chrome-flow": {
+    "name": "texture-chrome-flow",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Beauty Lab",
+      "Product Detail"
+    ],
+    "slot": "Chrome 피니시 매크로",
+    "alt": "빛을 반사하며 소용돌이치는 은색 금속 액체",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#383838",
+    "original": {
+      "width": 2560,
+      "height": 4551
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-chrome-flow-square-400.avif",
+            "webp": "/assets/images/textures/texture-chrome-flow-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-chrome-flow-square-800.avif",
+            "webp": "/assets/images/textures/texture-chrome-flow-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-chrome-flow-square-1200.avif",
+            "webp": "/assets/images/textures/texture-chrome-flow-square-1200.webp"
+          }
+        ]
+      },
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/textures/texture-chrome-flow-wide-960.avif",
+            "webp": "/assets/images/textures/texture-chrome-flow-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/textures/texture-chrome-flow-wide-1600.avif",
+            "webp": "/assets/images/textures/texture-chrome-flow-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/textures/texture-chrome-flow-wide-2400.avif",
+            "webp": "/assets/images/textures/texture-chrome-flow-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/UkBfj-Ju9Wk",
+      "author": "Logan Voss",
+      "profile": "https://unsplash.com/@loganvoss",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-silver-glitter": {
+    "name": "texture-silver-glitter",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Shimmer 피니시 매크로",
+    "alt": "미세한 은색 입자가 반짝이는 글리터 표면",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#585848",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-silver-glitter-square-400.avif",
+            "webp": "/assets/images/textures/texture-silver-glitter-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-silver-glitter-square-800.avif",
+            "webp": "/assets/images/textures/texture-silver-glitter-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-silver-glitter-square-1200.avif",
+            "webp": "/assets/images/textures/texture-silver-glitter-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/_EzTds6Fo44",
+      "author": "Pierre Bamin",
+      "profile": "https://unsplash.com/@bamin",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-pink-iridescent-glitter": {
+    "name": "texture-pink-iridescent-glitter",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Glitter 피니시 매크로",
+    "alt": "핑크·보라 빛이 번지는 홀로그램 글리터 보케",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#9888a8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-pink-iridescent-glitter-square-400.avif",
+            "webp": "/assets/images/textures/texture-pink-iridescent-glitter-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-pink-iridescent-glitter-square-800.avif",
+            "webp": "/assets/images/textures/texture-pink-iridescent-glitter-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-pink-iridescent-glitter-square-1200.avif",
+            "webp": "/assets/images/textures/texture-pink-iridescent-glitter-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/dhYpO4DVEcc",
+      "author": "Nechama Lock",
+      "profile": "https://unsplash.com/@nechamalock",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "texture-gold-glitter": {
+    "name": "texture-gold-glitter",
+    "folder": "textures",
+    "category": "Beauty Texture",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Metallic 피니시 매크로",
+    "alt": "촘촘하게 반짝이는 골드 글리터",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d89838",
+    "original": {
+      "width": 2560,
+      "height": 1702
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/textures/texture-gold-glitter-square-400.avif",
+            "webp": "/assets/images/textures/texture-gold-glitter-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/textures/texture-gold-glitter-square-800.avif",
+            "webp": "/assets/images/textures/texture-gold-glitter-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/textures/texture-gold-glitter-square-1200.avif",
+            "webp": "/assets/images/textures/texture-gold-glitter-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/aFDFo1scc-s",
+      "author": "Diseñador 2026",
+      "profile": "https://unsplash.com/@gabita34",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-chrome-black": {
+    "name": "bg-chrome-black",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Home",
+      "About"
+    ],
+    "slot": "다크 섹션 배경 · Footer 위",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 4551
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-chrome-black-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-chrome-black-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-chrome-black-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-chrome-black-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-chrome-black-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-chrome-black-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Tvl0vDC_eUg",
+      "author": "Logan Voss",
+      "profile": "https://unsplash.com/@loganvoss",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-chrome-glass-ribbon": {
+    "name": "bg-chrome-glass-ribbon",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Collection"
+    ],
+    "slot": "Liquid Metal 컬렉션 배너",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-chrome-glass-ribbon-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-chrome-glass-ribbon-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-chrome-glass-ribbon-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-chrome-glass-ribbon-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-chrome-glass-ribbon-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-chrome-glass-ribbon-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/3Zh7XStV8uc",
+      "author": "Dirty barn",
+      "profile": "https://unsplash.com/@dirtybarn",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-pink-cyan-wave": {
+    "name": "bg-pink-cyan-wave",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Beauty Lab"
+    ],
+    "slot": "Lab 패널 배경",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#080818",
+    "original": {
+      "width": 2560,
+      "height": 1706
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-pink-cyan-wave-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-cyan-wave-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-pink-cyan-wave-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-cyan-wave-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-pink-cyan-wave-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-cyan-wave-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/agUC-v_D1iI",
+      "author": "vackground.com",
+      "profile": "https://unsplash.com/@vackground",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-iridescent-petal": {
+    "name": "bg-iridescent-petal",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Editorial"
+    ],
+    "slot": "섹션 전환 배경",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#8888f8",
+    "original": {
+      "width": 2560,
+      "height": 1600
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-iridescent-petal-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-iridescent-petal-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-iridescent-petal-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-iridescent-petal-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-iridescent-petal-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-iridescent-petal-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/KtEx7LYscXM",
+      "author": "Yue Ma",
+      "profile": "https://unsplash.com/@eternalzard",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-pink-gradient": {
+    "name": "bg-pink-gradient",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Home",
+      "Collection"
+    ],
+    "slot": "소프트 핑크 섹션 배경",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#b8c8e8",
+    "original": {
+      "width": 2560,
+      "height": 1600
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-pink-gradient-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-gradient-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-pink-gradient-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-gradient-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-pink-gradient-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-gradient-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/nPpQprSfKUI",
+      "author": "Yue Ma",
+      "profile": "https://unsplash.com/@eternalzard",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-pink-silk-blur": {
+    "name": "bg-pink-silk-blur",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Product Detail"
+    ],
+    "slot": "Texture & how to wear 배경",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#e878b8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-pink-silk-blur-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-silk-blur-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-pink-silk-blur-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-silk-blur-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-pink-silk-blur-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-silk-blur-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/np9y2RMA8_U",
+      "author": "Solen Feyissa",
+      "profile": "https://unsplash.com/@solenfeyissa",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-pink-arch-stage": {
+    "name": "bg-pink-arch-stage",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Collection"
+    ],
+    "slot": "컬렉션 스토리 셀 배경",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#f86898",
+    "original": {
+      "width": 2560,
+      "height": 1792
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-pink-arch-stage-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-arch-stage-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-pink-arch-stage-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-arch-stage-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-pink-arch-stage-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-arch-stage-wide-2400.webp"
+          }
+        ]
+      },
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/backgrounds/bg-pink-arch-stage-portrait-480.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-arch-stage-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/backgrounds/bg-pink-arch-stage-portrait-800.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-arch-stage-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/backgrounds/bg-pink-arch-stage-portrait-1200.avif",
+            "webp": "/assets/images/backgrounds/bg-pink-arch-stage-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/FhKp4Y3Sh6U",
+      "author": "Allison Saeng",
+      "profile": "https://unsplash.com/@allisonsaeng",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-orange-bubbles": {
+    "name": "bg-orange-bubbles",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Collection"
+    ],
+    "slot": "Heat Wave 컬렉션 배너",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#c84808",
+    "original": {
+      "width": 2560,
+      "height": 3835
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-orange-bubbles-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-orange-bubbles-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-orange-bubbles-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-orange-bubbles-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-orange-bubbles-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-orange-bubbles-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/4_hFxTsmaO4",
+      "author": "Sharon Pittaway",
+      "profile": "https://unsplash.com/@sharonp",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-orange-liquid": {
+    "name": "bg-orange-liquid",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Home"
+    ],
+    "slot": "오렌지 섹션 배경",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#f88808",
+    "original": {
+      "width": 2560,
+      "height": 1708
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-orange-liquid-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-orange-liquid-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-orange-liquid-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-orange-liquid-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-orange-liquid-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-orange-liquid-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Hk-YgKzxYhY",
+      "author": "FlyD",
+      "profile": "https://unsplash.com/@flyd2069",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "bg-violet-gold-glass": {
+    "name": "bg-violet-gold-glass",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Collection"
+    ],
+    "slot": "Pink Noise 컬렉션 배너",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#c8b8c8",
+    "original": {
+      "width": 2560,
+      "height": 1919
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-violet-gold-glass-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-violet-gold-glass-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-violet-gold-glass-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-violet-gold-glass-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-violet-gold-glass-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-violet-gold-glass-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/JbmpWY41rLg",
+      "author": "Ferhat Deniz Fors",
+      "profile": "https://unsplash.com/@ferhat",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "collection-chrome-lacquer": {
+    "name": "collection-chrome-lacquer",
+    "folder": "collections",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Collection"
+    ],
+    "slot": "Chrome Lacquer 커버",
+    "alt": "공중에 뭉쳐 흘러내리는 푸른빛 크롬 액체",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#987898",
+    "original": {
+      "width": 2560,
+      "height": 1440
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/collections/collection-chrome-lacquer-portrait-480.avif",
+            "webp": "/assets/images/collections/collection-chrome-lacquer-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/collections/collection-chrome-lacquer-portrait-800.avif",
+            "webp": "/assets/images/collections/collection-chrome-lacquer-portrait-800.webp"
+          },
+          {
+            "w": 1152,
+            "h": 1440,
+            "avif": "/assets/images/collections/collection-chrome-lacquer-portrait-1152.avif",
+            "webp": "/assets/images/collections/collection-chrome-lacquer-portrait-1152.webp"
+          }
+        ]
+      },
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/collections/collection-chrome-lacquer-wide-960.avif",
+            "webp": "/assets/images/collections/collection-chrome-lacquer-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/collections/collection-chrome-lacquer-wide-1600.avif",
+            "webp": "/assets/images/collections/collection-chrome-lacquer-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/collections/collection-chrome-lacquer-wide-2400.avif",
+            "webp": "/assets/images/collections/collection-chrome-lacquer-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/ES-a9gkP6kM",
+      "author": "Nigel Hoare",
+      "profile": "https://unsplash.com/@dementedpixel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "collection-heat-wave": {
+    "name": "collection-heat-wave",
+    "folder": "collections",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Collection"
+    ],
+    "slot": "Heat Wave 커버",
+    "alt": "빨간 니트를 입고 오렌지 조각으로 눈을 가린 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c87838",
+    "original": {
+      "width": 2165,
+      "height": 3000
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/collections/collection-heat-wave-portrait-480.avif",
+            "webp": "/assets/images/collections/collection-heat-wave-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/collections/collection-heat-wave-portrait-800.avif",
+            "webp": "/assets/images/collections/collection-heat-wave-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/collections/collection-heat-wave-portrait-1200.avif",
+            "webp": "/assets/images/collections/collection-heat-wave-portrait-1200.webp"
+          }
+        ]
+      },
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/collections/collection-heat-wave-wide-960.avif",
+            "webp": "/assets/images/collections/collection-heat-wave-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/collections/collection-heat-wave-wide-1600.avif",
+            "webp": "/assets/images/collections/collection-heat-wave-wide-1600.webp"
+          },
+          {
+            "w": 2165,
+            "h": 1218,
+            "avif": "/assets/images/collections/collection-heat-wave-wide-2165.avif",
+            "webp": "/assets/images/collections/collection-heat-wave-wide-2165.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/8A7fD6Y5VF8",
+      "author": "Noah Buscher",
+      "profile": "https://unsplash.com/@noahbuscher",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "collection-pink-noise": {
+    "name": "collection-pink-noise",
+    "folder": "collections",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Collection"
+    ],
+    "slot": "Pink Noise 커버",
+    "alt": "꽃 머리장식과 핑크 페인트로 얼굴을 꾸민 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e848a8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/collections/collection-pink-noise-portrait-480.avif",
+            "webp": "/assets/images/collections/collection-pink-noise-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/collections/collection-pink-noise-portrait-800.avif",
+            "webp": "/assets/images/collections/collection-pink-noise-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/collections/collection-pink-noise-portrait-1200.avif",
+            "webp": "/assets/images/collections/collection-pink-noise-portrait-1200.webp"
+          }
+        ]
+      },
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/collections/collection-pink-noise-wide-960.avif",
+            "webp": "/assets/images/collections/collection-pink-noise-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/collections/collection-pink-noise-wide-1600.avif",
+            "webp": "/assets/images/collections/collection-pink-noise-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/collections/collection-pink-noise-wide-2400.avif",
+            "webp": "/assets/images/collections/collection-pink-noise-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/OI8m1KhKyJg",
+      "author": "IRIS AVI",
+      "profile": "https://unsplash.com/@irisavi",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "collection-liquid-metal": {
+    "name": "collection-liquid-metal",
+    "folder": "collections",
+    "category": "Campaign Gallery",
+    "pages": [
+      "Home",
+      "Collection"
+    ],
+    "slot": "Liquid Metal 커버",
+    "alt": "물결치는 크롬 금속 패턴",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 2560
+    },
+    "variants": {
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/collections/collection-liquid-metal-portrait-480.avif",
+            "webp": "/assets/images/collections/collection-liquid-metal-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/collections/collection-liquid-metal-portrait-800.avif",
+            "webp": "/assets/images/collections/collection-liquid-metal-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/collections/collection-liquid-metal-portrait-1200.avif",
+            "webp": "/assets/images/collections/collection-liquid-metal-portrait-1200.webp"
+          }
+        ]
+      },
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/collections/collection-liquid-metal-wide-960.avif",
+            "webp": "/assets/images/collections/collection-liquid-metal-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/collections/collection-liquid-metal-wide-1600.avif",
+            "webp": "/assets/images/collections/collection-liquid-metal-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/collections/collection-liquid-metal-wide-2400.avif",
+            "webp": "/assets/images/collections/collection-liquid-metal-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/SNzm6GXVdz0",
+      "author": "Rick Rothenberg",
+      "profile": "https://unsplash.com/@rick_rothenberg",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "category-lip": {
+    "name": "category-lip",
+    "folder": "collections",
+    "category": "Category Thumbnail",
+    "pages": [
+      "Collection",
+      "Home"
+    ],
+    "slot": "LIP 카테고리 버튼",
+    "alt": "핑크 립을 바른 입술 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#e8d8d8",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "thumb": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 240,
+            "h": 240,
+            "avif": "/assets/images/collections/category-lip-thumb-240.avif",
+            "webp": "/assets/images/collections/category-lip-thumb-240.webp"
+          },
+          {
+            "w": 480,
+            "h": 480,
+            "avif": "/assets/images/collections/category-lip-thumb-480.avif",
+            "webp": "/assets/images/collections/category-lip-thumb-480.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/9pzoT_1nIZU",
+      "author": "ian dooley",
+      "profile": "https://unsplash.com/@sadswim",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "category-eye": {
+    "name": "category-eye",
+    "folder": "collections",
+    "category": "Category Thumbnail",
+    "pages": [
+      "Collection",
+      "Home"
+    ],
+    "slot": "EYE 카테고리 버튼",
+    "alt": "파랑·초록·보라 원형 아이섀도 팔레트",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#180808",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "thumb": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 240,
+            "h": 240,
+            "avif": "/assets/images/collections/category-eye-thumb-240.avif",
+            "webp": "/assets/images/collections/category-eye-thumb-240.webp"
+          },
+          {
+            "w": 480,
+            "h": 480,
+            "avif": "/assets/images/collections/category-eye-thumb-480.avif",
+            "webp": "/assets/images/collections/category-eye-thumb-480.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/lc6HTOXCnIg",
+      "author": "Alexander Grey",
+      "profile": "https://unsplash.com/@sharonmccutcheon",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "category-face": {
+    "name": "category-face",
+    "folder": "collections",
+    "category": "Category Thumbnail",
+    "pages": [
+      "Collection",
+      "Home"
+    ],
+    "slot": "FACE 카테고리 버튼",
+    "alt": "흰 바탕 위 로즈 블러셔 팬들",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#d8d8d8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "thumb": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 240,
+            "h": 240,
+            "avif": "/assets/images/collections/category-face-thumb-240.avif",
+            "webp": "/assets/images/collections/category-face-thumb-240.webp"
+          },
+          {
+            "w": 480,
+            "h": 480,
+            "avif": "/assets/images/collections/category-face-thumb-480.avif",
+            "webp": "/assets/images/collections/category-face-thumb-480.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/od6LOy1ZyI4",
+      "author": "melanfolia",
+      "profile": "https://unsplash.com/@melanfolia",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "category-nail": {
+    "name": "category-nail",
+    "folder": "collections",
+    "category": "Category Thumbnail",
+    "pages": [
+      "Collection",
+      "Home"
+    ],
+    "slot": "NAIL 카테고리 버튼",
+    "alt": "여러 색의 매니큐어 병",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8f8f8",
+    "original": {
+      "width": 2560,
+      "height": 1707
+    },
+    "variants": {
+      "thumb": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 240,
+            "h": 240,
+            "avif": "/assets/images/collections/category-nail-thumb-240.avif",
+            "webp": "/assets/images/collections/category-nail-thumb-240.webp"
+          },
+          {
+            "w": 480,
+            "h": 480,
+            "avif": "/assets/images/collections/category-nail-thumb-480.avif",
+            "webp": "/assets/images/collections/category-nail-thumb-480.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/jzC0pvbXdN8",
+      "author": "Maria Lupan",
+      "profile": "https://unsplash.com/@luandmario",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  }
+}

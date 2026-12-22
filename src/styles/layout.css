@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Layout system
+   - .page-grid: 이름 붙은 라인으로 content / wide / full-bleed 를 한 그리드에서 처리
+   - .grid-12  : Mobile 4 → Tablet 8 → Laptop/Desktop 12 컬럼
+   - 비대칭 프리셋: .split-7-5 / .split-5-7 / .overlap
+   ========================================================================== */
+@layer components {
+  .page-grid {
+    display: grid;
+    grid-template-columns:
+      [full-start] minmax(var(--gutter-x), 1fr)
+      [content-start] min(100% - var(--gutter-x) * 2, var(--content-max))
+      [content-end] minmax(var(--gutter-x), 1fr) [full-end];
+  }
+  .page-grid > * { grid-column: content; min-width: 0; }
+  .page-grid > .bleed { grid-column: full; }
+  .page-grid > .bleed-left { grid-column: full-start / content-end; }
+  .page-grid > .bleed-right { grid-column: content-start / full-end; }
+
+  .container-gl {
+    width: min(100% - var(--gutter-x) * 2, var(--content-max));
+    margin-inline: auto;
+  }
+
+  .grid-12 {
+    display: grid;
+    grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .grid-12 > * { grid-column: 1 / -1; min-width: 0; }
+
+  /* 비대칭 스플릿 (Laptop 이상에서만 적용, 이하 세로 스택) */
+  @media (min-width: 1024px) {
+    .split-7-5 > :first-child { grid-column: 1 / span 7; }
+    .split-7-5 > :last-child { grid-column: 9 / span 4; }
+    .split-5-7 > :first-child { grid-column: 1 / span 4; }
+    .split-5-7 > :last-child { grid-column: 6 / span 7; }
+    /* 겹침: 두 요소가 같은 행을 공유하고 컬럼이 교차 */
+    .overlap { grid-template-rows: auto; }
+    .overlap > :first-child { grid-column: 1 / span 7; grid-row: 1; }
+    .overlap > :last-child { grid-column: 6 / span 7; grid-row: 1; align-self: center; z-index: 1; }
+  }
+  @media (min-width: 768px) and (max-width: 1023.98px) {
+    .split-7-5 > :first-child, .split-5-7 > :last-child { grid-column: 1 / span 8; }
+    .split-7-5 > :last-child { grid-column: 3 / span 6; }
+    .split-5-7 > :first-child { grid-column: 1 / span 6; }
+  }
+
+  .section { padding-block: var(--section-y); }
+  .section-sm { padding-block: var(--section-y-sm); }
+
+  .card-grid {
+    display: grid; gap: var(--card-gap);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  }
+
+  /* 이미지 비율 */
+  .ratio-portrait { aspect-ratio: 4 / 5; }
+  .ratio-product { aspect-ratio: 3 / 4; }
+  .ratio-tall { aspect-ratio: 2 / 3; }
+  .ratio-square { aspect-ratio: 1 / 1; }
+  .ratio-landscape { aspect-ratio: 3 / 2; }
+  .ratio-wide { aspect-ratio: 16 / 9; }
+  .ratio-cinema { aspect-ratio: 21 / 9; }
+}

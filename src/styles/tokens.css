@@ -1,0 +1,148 @@
+/* ==========================================================================
+   GLOSSY — Design Tokens
+   원시 토큰(--gl-*) → 시맨틱 토큰(--bg, --fg …) 2단계 구조
+   컴포넌트는 시맨틱 토큰만 사용 → data-surface로 섹션 배경을 바꾸면 자동 대응
+   ========================================================================== */
+
+:root {
+  /* ---------- Primitive: brand ---------- */
+  --gl-pink: #ff2d8d;          /* Primary · Hot Pink */
+  --gl-orange: #ff5b35;        /* Primary · Electric Orange */
+  --gl-chrome: #c8c8d0;        /* Secondary · Chrome Silver */
+  --gl-black: #111111;         /* Secondary · Deep Black */
+  --gl-white: #ffffff;         /* Secondary · Pure White */
+  --gl-soft-pink: #ffd6e7;     /* Support · 섹션 리듬용 */
+  --gl-light-gray: #f2f2f2;    /* Support · 구획 */
+  --gl-pink-ink: #d4006a;      /* A11y · 흰 배경 위 작은 핑크 텍스트 (5.2:1) */
+  --gl-gray-ink: #6b6b73;      /* A11y · 흰 배경 위 보조 텍스트 (5.3:1) */
+  --gl-orange-deep: #f04a24;   /* Active (검정 글자 5.1:1) */
+  --gl-graphite: #1c1c1f;      /* 다크 서피스 */
+  --gl-line: #d9d9df;
+  --gl-line-dark: #333338;
+
+  /* ---------- Semantic: default surface (light) ---------- */
+  --bg: var(--gl-white);
+  --surface: var(--gl-light-gray);
+  --surface-raised: var(--gl-white);
+  --fg: var(--gl-black);                 /* Text Primary */
+  --fg-muted: var(--gl-gray-ink);        /* Text Secondary */
+  --fg-inverse: var(--gl-white);
+  --accent: var(--gl-pink);              /* 면·장식·큰 제목 */
+  --accent-fg: var(--gl-pink-ink);       /* 작은 강조 텍스트 */
+  --border: var(--gl-line);
+  --border-strong: var(--gl-black);
+  --hover: var(--gl-orange);             /* 인터랙티브 요소 호버 */
+  --hover-surface: var(--gl-soft-pink);  /* 리스트·고스트 호버 면 */
+  --active: var(--gl-orange-deep);       /* 눌림 */
+  --disabled: #e4e4e8;
+  --disabled-fg: #9c9ca6;
+  --success: #007a4d;                    /* 5.3:1 on white */
+  --success-soft: #dff5ea;
+  --error: #d92d20;                      /* 4.9:1 on white */
+  --error-soft: #ffe4e0;
+  --focus: var(--gl-pink);
+  --overlay: rgb(17 17 17 / 0.72);
+
+  /* Primary button (surface별로 재정의) */
+  --btn-bg: var(--gl-pink);
+  --btn-fg: var(--gl-black);
+  --btn-hover-bg: var(--gl-orange);
+  --btn-hover-fg: var(--gl-black);
+  --btn-active-bg: var(--gl-orange-deep);
+
+  /* ---------- Chrome material ---------- */
+  --chrome-gradient: linear-gradient(135deg, #f6f6f9 0%, #a7a7b2 42%, #eeeef2 58%, #8d8d99 100%);
+  --gloss-highlight: linear-gradient(100deg, transparent 0%, rgb(255 255 255 / 0.7) 50%, transparent 100%);
+
+  /* ---------- Typography ---------- */
+  --ff-display: 'Bebas Neue', 'Arial Narrow', Impact, sans-serif;
+  --ff-heading: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --ff-body: 'Inter Variable', 'Pretendard Variable', Pretendard, system-ui, sans-serif;
+  --ff-ko: 'Pretendard Variable', Pretendard, system-ui, sans-serif;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1: 0.25rem;  /* 4 */
+  --space-2: 0.5rem;   /* 8 */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 */
+  --space-6: 1.5rem;   /* 24 */
+  --space-8: 2rem;     /* 32 */
+  --space-12: 3rem;    /* 48 */
+  --space-16: 4rem;    /* 64 */
+  --space-24: 6rem;    /* 96 */
+  --space-32: 8rem;    /* 128 */
+  --space-40: 10rem;   /* 160 */
+
+  /* ---------- Layout ---------- */
+  --content-max: 90rem;                             /* 1440 */
+  --reading-max: 42.5rem;                           /* 680 · 기사 본문 */
+  --gutter-x: clamp(1.25rem, 0.4rem + 3.8vw, 5rem); /* 20 → 80 */
+  --grid-cols: 4;
+  --grid-gap: 1rem;
+  --card-gap: 1rem;
+  --section-y: clamp(5rem, 3rem + 7vw, 10rem);       /* 80 → 160 */
+  --section-y-sm: clamp(3.5rem, 2.5rem + 3.5vw, 6rem);
+  --header-h: 4rem;
+
+  /* ---------- Shape ---------- */
+  --radius-pill: 999px;
+  --radius-sm: 4px;
+  --radius-0: 0;
+
+  /* ---------- Motion ---------- */
+  --dur-fast: 150ms;
+  --dur-base: 300ms;
+  --dur-slow: 600ms;
+  --dur-reveal: 900ms;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);      /* expo out · 기본 */
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --press-scale: 0.97;
+  --hover-zoom: 1.04;
+
+  /* ---------- Elevation ---------- */
+  --z-header: 50;
+  --z-overlay: 80;
+  --z-modal: 90;
+}
+
+@media (min-width: 768px) {
+  :root { --grid-cols: 8; --grid-gap: 1.25rem; --card-gap: 1.25rem; --header-h: 4.5rem; }
+}
+@media (min-width: 1024px) {
+  :root { --grid-cols: 12; --grid-gap: 1.25rem; --card-gap: 1.5rem; --header-h: 5rem; }
+}
+@media (min-width: 1440px) {
+  :root { --grid-gap: 1.5rem; }
+}
+
+/* ---------- Surfaces: 섹션 배경 전략 ---------- */
+[data-surface='dark'] {
+  --bg: var(--gl-black); --surface: var(--gl-graphite); --surface-raised: var(--gl-graphite);
+  --fg: var(--gl-white); --fg-muted: var(--gl-chrome); --fg-inverse: var(--gl-black);
+  --accent: var(--gl-pink); --accent-fg: var(--gl-pink);
+  --border: var(--gl-line-dark); --border-strong: var(--gl-white);
+  --hover-surface: var(--gl-graphite); --disabled: #2a2a2e; --disabled-fg: #6b6b73;
+}
+[data-surface='pink'] {
+  --bg: var(--gl-pink); --surface: var(--gl-white); --surface-raised: var(--gl-white);
+  --fg: var(--gl-black); --fg-muted: var(--gl-black); --fg-inverse: var(--gl-white);
+  --accent: var(--gl-black); --accent-fg: var(--gl-black);
+  --border: rgb(17 17 17 / 0.3); --border-strong: var(--gl-black);
+  --hover: var(--gl-black); --hover-surface: rgb(255 255 255 / 0.35); --focus: var(--gl-black);
+  --btn-bg: var(--gl-black); --btn-fg: var(--gl-white); --btn-hover-bg: var(--gl-white); --btn-hover-fg: var(--gl-black); --btn-active-bg: #2a2a2e;
+}
+[data-surface='orange'] {
+  --bg: var(--gl-orange); --surface: var(--gl-white); --surface-raised: var(--gl-white);
+  --fg: var(--gl-black); --fg-muted: var(--gl-black); --fg-inverse: var(--gl-white);
+  --accent: var(--gl-black); --accent-fg: var(--gl-black);
+  --border: rgb(17 17 17 / 0.3); --border-strong: var(--gl-black);
+  --hover: var(--gl-black); --hover-surface: rgb(255 255 255 / 0.35); --focus: var(--gl-black);
+  --btn-bg: var(--gl-black); --btn-fg: var(--gl-white); --btn-hover-bg: var(--gl-white); --btn-hover-fg: var(--gl-black); --btn-active-bg: #2a2a2e;
+}
+[data-surface='soft'] {
+  --bg: var(--gl-soft-pink); --surface: var(--gl-white); --surface-raised: var(--gl-white);
+  --fg-muted: #55555d; --accent-fg: #b0005a;
+  --border: rgb(17 17 17 / 0.16); --hover-surface: var(--gl-white);
+}
+[data-surface='gray'] { --bg: var(--gl-light-gray); --surface: var(--gl-white); }
+[data-surface] { background-color: var(--bg); color: var(--fg); }

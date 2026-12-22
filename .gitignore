@@ -1,0 +1,12 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# 이미지 원본 캐시 (scripts/build-images.mjs)
+.image-cache/
+
+# 개인 작업 자료 (저장소에 공개하지 않음)
+.claude/
+claude_prompr.txt
+docs/step01-*.html

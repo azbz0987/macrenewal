@@ -1,0 +1,50 @@
+/* ==========================================================================
+   Signature effects & interaction primitives
+   ========================================================================== */
+@layer components {
+  /* Gloss Sweep — 브랜드 시그니처: 호버 시 사선 반사광 1회 */
+  .gloss { position: relative; overflow: hidden; isolation: isolate; }
+  .gloss::after {
+    content: ''; position: absolute; inset: -30% auto -30% -60%; width: 40%;
+    background: var(--gloss-highlight); transform: skewX(-20deg) translateX(0);
+    pointer-events: none; z-index: 1;
+  }
+  @media (hover: hover) {
+    .gloss:hover::after { transform: skewX(-20deg) translateX(480%); transition: transform var(--dur-slow) var(--ease-expo); }
+  }
+  .gloss:focus-visible::after { transform: skewX(-20deg) translateX(480%); transition: transform var(--dur-slow) var(--ease-expo); }
+
+  /* Chrome — 작은 면적(배지·태그·모노그램) 전용 */
+  .chrome { background: var(--chrome-gradient); color: var(--gl-black); }
+
+  /* Text link: 밑줄이 왼쪽→오른쪽으로 그려짐 */
+  .link-draw {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 2px; background-position: 0 100%; background-repeat: no-repeat;
+    transition: background-size var(--dur-base) var(--ease-expo), color var(--dur-fast) linear;
+  }
+  @media (hover: hover) { .link-draw:hover { background-size: 100% 2px; } }
+  .link-draw:focus-visible, .link-draw[aria-current='page'] { background-size: 100% 2px; }
+
+  /* 이미지 줌: 부모 호버 시 내부 이미지 확대 */
+  .zoom-media { overflow: hidden; }
+  .zoom-media img { transition: transform var(--dur-slow) var(--ease-expo), opacity var(--dur-base) linear; }
+  @media (hover: hover) { .group:hover .zoom-media img { transform: scale(var(--hover-zoom)); } }
+
+  /* 눌림 피드백 */
+  .pressable { transition: transform var(--dur-fast) var(--ease-expo); }
+  .pressable:active:not(:disabled) { transform: scale(var(--press-scale)); }
+
+  /* 히어로 스크롤 유도 화살표 */
+  .scroll-cue { animation: gl-nudge 1.8s var(--ease-io) infinite; }
+  @keyframes gl-nudge { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(4px); } }
+
+  /* 로딩 shimmer */
+  .shimmer {
+    background: linear-gradient(100deg, var(--surface) 30%, var(--hover-surface) 50%, var(--surface) 70%);
+    background-size: 300% 100%; animation: shimmer 1.4s linear infinite;
+  }
+  @keyframes shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
+  @keyframes gl-spin { to { transform: rotate(360deg); } }
+  @keyframes gl-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(0.92); } }
+}

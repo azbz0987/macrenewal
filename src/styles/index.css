@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+@import '@fontsource/bebas-neue/400.css';
+@import '@fontsource-variable/space-grotesk/index.css';
+@import '@fontsource-variable/inter/index.css';
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+@import './tokens.css';
+@import './base.css';
+@import './typography.css';
+@import './layout.css';
+@import './effects.css';
+
+/* Tailwind 테마 = CSS 변수 참조 (단일 출처). inline → 섹션 surface 변경을 그대로 따라감 */
+@theme inline {
+  --color-pink: var(--gl-pink);
+  --color-orange: var(--gl-orange);
+  --color-chrome: var(--gl-chrome);
+  --color-ink: var(--gl-black);
+  --color-paper: var(--gl-white);
+  --color-soft: var(--gl-soft-pink);
+  --color-mist: var(--gl-light-gray);
+  --color-pink-ink: var(--gl-pink-ink);
+  --color-gray-ink: var(--gl-gray-ink);
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-inverse: var(--fg-inverse);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-hover: var(--hover);
+  --color-hover-surface: var(--hover-surface);
+  --color-active: var(--active);
+  --color-disabled: var(--disabled);
+  --color-disabled-fg: var(--disabled-fg);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-error: var(--error);
+  --color-error-soft: var(--error-soft);
+
+  --font-display: var(--ff-display);
+  --font-heading: var(--ff-heading);
+  --font-body: var(--ff-body);
+  --font-ko: var(--ff-ko);
+
+  --ease-out: var(--ease-expo);
+  --ease-in-out: var(--ease-io);
+}
+
+@theme {
+  --breakpoint-md: 48rem;   /* 768  Tablet */
+  --breakpoint-lg: 64rem;   /* 1024 Laptop */
+  --breakpoint-xl: 90rem;   /* 1440 Desktop */
+  --breakpoint-sm: initial;
+  --breakpoint-2xl: initial;
+}
