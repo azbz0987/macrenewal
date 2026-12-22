@@ -6,11 +6,11 @@ import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-home-wet-gloss', 'tall', { focal: '85% 0%' })
+const CAMPAIGN = getImage('hero-home-wet-gloss', 'hero-poster')
 
 /**
  * 캠페인 히어로
- * - Laptop+: 좌우 분할. 왼쪽 오렌지→핑크 배경에 카피, 오른쪽에 사진, GLOSSY가 경계에 걸침
+ * - Laptop+: 좌우 분할. 왼쪽 오렌지→핑크 배경에 카피와 GLOSSY, 오른쪽에 잘리지 않은 세로 사진
  * - 그 이하: 사진 → 경계에 걸친 GLOSSY → 같은 배경의 카피 블록
  */
 export function HeroSection() {
@@ -35,28 +35,22 @@ export function HeroSection() {
           .from('[data-hero-fade]', { y: 20, autoAlpha: 0, duration: 0.8, stagger: 0.1 }, 1.35)
       })
 
-      // 고정된 히어로 위로 다음 섹션이 덮임 + 이미지 확대
+      // 고정된 히어로 위로 다음 섹션이 덮임
       mm.add(MOTION_LG, () => {
         gsap
           .timeline({
             defaults: { ease: 'none' },
             scrollTrigger: { trigger: ref.current, start: 'top top', end: 'bottom top', scrub: true, pin: true, pinSpacing: false },
           })
-          .to('[data-hero-zoom]', { scale: 1.18 }, 0)
           .to('[data-hero-title]', { yPercent: -18 }, 0)
           .to('[data-hero-copy]', { y: -80 }, 0)
       })
 
       mm.add(MOTION_POINTER, () => {
         const opts = { duration: 0.9, ease: 'power3.out' }
-        const imgX = gsap.quickTo('[data-hero-mouse]', 'x', opts)
-        const imgY = gsap.quickTo('[data-hero-mouse]', 'y', opts)
         const titleX = gsap.quickTo('[data-hero-title]', 'x', opts)
         const onMove = (e: PointerEvent) => {
           const dx = e.clientX / window.innerWidth - 0.5
-          const dy = e.clientY / window.innerHeight - 0.5
-          imgX(dx * -36)
-          imgY(dy * -24)
           titleX(dx * 20)
         }
         const el = ref.current
@@ -74,18 +68,13 @@ export function HeroSection() {
 
   return (
     <section ref={ref} data-surface="orange" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] lg:h-svh lg:min-h-[36rem]">
-      {/* 1280px 미만: 로고·아이콘이 머리카락에 묻히지 않도록 헤더 아래에서 시작 */}
-      {/* 왼쪽 최소 폭 42.5rem: 내비게이션이 사진 위로 넘어가지 않는 너비 */}
+      {/* 틀 비율 = 사진 비율(9:17)이라 어느 화면에서도 사진 전체가 보임. 1280px 미만은 헤더 아래에서 시작 */}
       <div
         data-hero-mask
-        className="relative mt-[var(--header-h)] h-[57svh] min-h-[22rem] overflow-hidden md:h-[75svh] min-[1280px]:mt-0 lg:absolute lg:inset-y-0 lg:left-[max(53%,42.5rem)] lg:right-0 lg:h-auto"
+        className="relative mx-auto mt-[var(--header-h)] aspect-[9/17] overflow-hidden md:h-[76svh] lg:absolute lg:bottom-0 lg:right-0 lg:mt-0 lg:h-[calc(100%-var(--header-h))] lg:max-w-[47%] min-[80rem]:h-full"
       >
-        <div data-hero-mouse className="absolute -inset-[3%]">
-          <div data-hero-zoom className="size-full">
-            <div data-hero-img className="size-full">
-              <SmartImage image={CAMPAIGN} priority sizes="(max-width: 1023px) 110vw, max(50vw, 85svh)" />
-            </div>
-          </div>
+        <div data-hero-img className="size-full">
+          <SmartImage image={CAMPAIGN} priority sizes="(max-width: 767px) 100vw, 54svh" />
         </div>
       </div>
 

@@ -3,8 +3,8 @@ import { ParallaxImage } from '@/components/ui/ParallaxImage'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { TextLink } from '@/components/ui/TextLink'
 
-const MAIN = getImage('collection-heat-wave', 'tall')
-const SUB = getImage('model-pink-wind-hair', 'tall', { focal: '50% 70%' })
+const MAIN = getImage('model-orange-sunlight', 'tall')
+const SUB = getImage('model-hot-pink-wing', 'tall')
 
 /** 브랜드 소개: 대형 타이틀이 세로 화보를 가로질러 겹치는 에디토리얼 레이아웃 */
 export function BrandIntroSection() {
@@ -44,7 +44,7 @@ export function BrandIntroSection() {
         <ParallaxImage
           image={SUB}
           sizes="(min-width: 1024px) 24vw, 45vw"
-          className="ratio-portrait mt-10 col-span-2! md:col-span-3! md:row-start-2 md:mt-[calc(14vw+2.5rem)] lg:col-span-3! lg:col-start-1! lg:row-start-1 lg:mt-10 lg:self-start"
+          className="ratio-tall mt-10 col-span-2! md:col-span-3! md:row-start-2 md:mt-[calc(14vw+2.5rem)] lg:col-span-3! lg:col-start-1! lg:row-start-1 lg:mt-10 lg:self-start"
         />
       </div>
     </section>

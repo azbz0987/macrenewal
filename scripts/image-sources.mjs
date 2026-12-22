@@ -10,6 +10,7 @@ export const PRESETS = {
   'hero-desktop': { ratio: [16, 9], widths: [960, 1600, 2400] },
   'hero-mobile': { ratio: [4, 5], widths: [480, 828, 1080] },
   'hero-split': { ratio: [4, 5], widths: [480, 828, 1200, 1800] }, // 화면을 반으로 나눈 히어로의 사진 쪽
+  'hero-poster': { ratio: [9, 17], widths: [480, 800, 1125] }, // 사진 전체를 보여 주는 세로 히어로
   portrait: { ratio: [4, 5], widths: [480, 800, 1200] }, // .ratio-portrait
   product: { ratio: [3, 4], widths: [400, 720, 1080] }, // .ratio-product
   tall: { ratio: [2, 3], widths: [480, 800, 1200] }, // .ratio-tall
@@ -65,15 +66,16 @@ const PINTEREST = {
 
 /**
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
- * flip: 좌우 반전 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
+ * flip: 좌우 반전 · saturate: 채도 배율 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
+ * extend.smoothTop: 인물 머리 위 배경만 부드럽게 늘림 (원본 높이 대비 비율)
  * extend: { top, left, bottom } 단색에 가까운 배경을 이어 붙여(위는 가장자리 색, 나머지는 거울) 여백을 넓힘 (원본 대비 비율, 반전 후·crop 전)
  * crop: 프리셋별 (반전 후 기준) 구도 직접 지정 { x, y, w } (원본 대비 비율) · width: 내려받을 원본 폭 (기본 2560)
  * focal: sharp 크롭 기준. 없으면 'attention'(시선 집중 영역 자동 감지)
  */
 export const IMAGES = [
   // ───────── hero/ · Hero Campaign (페이지별 1장, 가로·세로 2종 크롭)
-  { folder: 'hero', name: 'hero-home-wet-gloss', category: 'Hero Campaign', presets: ['tall'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '핑크와 오렌지 조명 앞, 젖은 웨이브 헤어에 메탈릭 핑크 섀도와 글로시한 립을 한 모델', focal: 'north', ...PINTEREST },
-  { folder: 'hero', name: 'hero-home-glossy-glow', category: 'Hero Campaign', presets: ['hero-split'], pages: [], slot: 'Hero 예비 컷 (Pexels License)', alt: '젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업', width: 3840, focal: 'centre', ...P(4691454, 'amiresel', 'Amir SeilSepour') },
+  { folder: 'hero', name: 'hero-home-wet-gloss', category: 'Hero Campaign', presets: ['hero-poster'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '핑크와 오렌지 조명 앞, 젖은 웨이브 헤어에 메탈릭 핑크 섀도와 글로시한 립을 한 모델', extend: { smoothTop: 0.0625 }, ...PINTEREST },
+  { folder: 'hero', name: 'hero-home-glossy-glow', category: 'Hero Campaign', presets: ['hero-split'], pages: ['Home'], slot: '기사 커버 · Hero 예비 컷', alt: '젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업', width: 3840, focal: 'centre', ...P(4691454, 'amiresel', 'Amir SeilSepour') },
   { folder: 'hero', name: 'hero-collection-glossy-lips', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Collection'], slot: 'Hero 배경', alt: '윤기 나는 글로스를 바른 입술 클로즈업', ...U('1666594171486-858f82f5b191', 'LrXd_-dgwbk', 'Michał Bińkiewicz', 'binkievitz') },
   { folder: 'hero', name: 'hero-editorial-pink-glitter-face', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Editorial'], slot: 'Cover story 풀스크린', alt: '어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델', ...U('1792695418164-226d8f6390e1', 'rLtI9xhA4KM', 'IRIS AVI', 'irisavi') },
   { folder: 'hero', name: 'hero-lab-violet-ring-light', focal: { 'hero-desktop': 'north' }, category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Beauty Lab'], slot: 'Hero 배경', alt: '보라색 원형 조명 앞에 앉은 모델', ...U('1714409847432-fcdbe166e6ba', 'RXKNSPLrYFk', 'NIKITA SHIROKOV', 'shirokov') },
@@ -119,7 +121,7 @@ export const IMAGES = [
   { folder: 'products', name: 'product-blush-jar-red', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 메인', alt: '크림색 바탕 모서리의 붉은 블러셔 용기', ...P('5908363', 'content-prod-co', 'Mike Murray') },
   { folder: 'products', name: 'product-compact-pink', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 메인', alt: '연핑크 바탕 위 쉬머 파우더 콤팩트', ...P('7256135', 'ds-stories', 'DS stories') },
   { folder: 'products', name: 'product-compact-duo-sponge', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 메인', alt: '베이지 바탕 위 파우더 콤팩트 두 개와 퍼프', ...P('7256153', 'ds-stories', 'DS stories') },
-  { folder: 'products', name: 'product-compact-orange', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 메인', alt: '오렌지 배경 위 거울이 열린 파우더 콤팩트', ...P('16212410', 'gstudio', 'Georgie Devlin') },
+  { folder: 'products', name: 'product-compact-orange', category: 'Product Photography', presets: ['product'], saturate: 1.25, pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 메인', alt: '오렌지 배경 위 거울이 열린 파우더 콤팩트', ...P('16212410', 'gstudio', 'Georgie Devlin') },
   { folder: 'products', name: 'product-bottle-white-pink', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 메인', alt: '핑크 배경에 세운 흰색 무지 보틀', ...P('8533228', 'anna-nekrashevich', 'Hanna Pad') },
   { folder: 'products', name: 'product-pigment-pots', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 호버·갤러리', alt: '크림 바탕 위 붉은 크림 블러셔 팟 세 개', ...P('8128071', 'ron-lach', 'Ron Lach') },
   { folder: 'products', name: 'product-foundation-set', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 메인', alt: '살구색 바탕 위 파운데이션·컨실러·퍼프', ...P('7256108', 'ds-stories', 'DS stories') },
@@ -153,8 +155,7 @@ export const IMAGES = [
   { folder: 'models', name: 'model-green-glitter-lips', category: 'Model Portrait', presets: ['tall'], pages: ['Beauty Lab'], slot: 'Heat Flush 룩', alt: '입술에 초록 글리터를 얹은 모델', ...U('1676484461169-f98e9cd9681f', 'VjLGLijAGGE', 'Niaz Ahmed', 'nyaaaz') },
   { folder: 'models', name: 'model-blue-body-paint', category: 'Model Portrait', presets: ['tall'], pages: ['Beauty Lab'], slot: 'Chrome Eye 룩', alt: '짙은 파란 글리터 메이크업과 반짝이는 눈가', ...U('1766879240364-d135fe50126e', 'D7wZ5sUJrDI', 'IRIS AVI', 'irisavi') },
   { folder: 'models', name: 'model-yellow-knit', category: 'Model Portrait', presets: ['tall'], pages: ['Beauty Lab'], slot: 'Clean Wet 룩', alt: '노란 니트를 입고 흰 아이라이너를 그린 모델', ...U('1585408641691-2500a721af54', '9RFGGbPp7pk', 'marcus pobee', 'marcuspobee') },
-  { folder: 'models', name: 'model-pink-body-paint', category: 'Campaign Gallery', presets: ['tall'], pages: ['Home', 'Editorial'], slot: '룩북 가로 스크롤', alt: '핑크·보라 바디 페인트를 하고 입을 크게 벌려 외치는 모델', ...U('1792695415096-342ef2e23f72', '5tgGWW0TvGk', 'IRIS AVI', 'irisavi') },
-  { folder: 'models', name: 'model-pink-wind-hair', category: 'Campaign Gallery', presets: ['tall'], pages: ['Home', 'Editorial'], slot: '룩북 가로 스크롤', alt: '핑크 배경, 바람에 머리카락이 흩날리는 핑크 렌즈 안경을 쓴 모델', ...U('1586907835000-f692bbd4c9e0', 'HEvQ8P4eqlg', 'Ayo Ogunseinde', 'armedshutter') },
+  { folder: 'models', name: 'model-pink-wind-hair', category: 'Campaign Gallery', presets: ['tall'], pages: ['Editorial'], slot: '룩북 가로 스크롤', alt: '핑크 배경, 바람에 머리카락이 흩날리는 핑크 렌즈 안경을 쓴 모델', ...U('1586907835000-f692bbd4c9e0', 'HEvQ8P4eqlg', 'Ayo Ogunseinde', 'armedshutter') },
   { folder: 'models', name: 'model-lilac-fur', category: 'Campaign Gallery', presets: ['tall'], pages: ['Home', 'Editorial'], slot: '룩북 가로 스크롤', alt: '라일락 인조 퍼 코트를 입은 모델', ...U('1779099979994-dbea2d038df8', 'UJhsi7K59rg', 'ola szkolda', 'olaszkolda') },
   { folder: 'models', name: 'model-glitter-red-lips', category: 'Campaign Gallery', presets: ['tall'], pages: ['Home', 'Editorial'], slot: '룩북 가로 스크롤', alt: '눈가와 볼에 청록 글리터를 얹고 빨간 립을 바른 모델', ...U('1659827862024-cb529b5b2765', 'cmaG89fZ-wE', 'Creativefred', 'creativefred') },
   { folder: 'models', name: 'model-hood-color-liner', category: 'Campaign Gallery', presets: ['tall'], pages: ['Home', 'Editorial'], slot: '룩북 가로 스크롤', alt: '검은 비니를 쓰고 컬러 아이섀도를 한 모델', ...U('1765334667131-b3d17943ab36', '2MYIAURCy-A', 'Good Faces', 'goodfacesagency') },
@@ -192,11 +193,23 @@ export const IMAGES = [
 
   // ───────── collections/ · 컬렉션 커버(Campaign Gallery) + Category Thumbnail
   { folder: 'collections', name: 'collection-chrome-lacquer', category: 'Campaign Gallery', presets: ['portrait', 'wide'], pages: ['Home', 'Collection'], slot: 'Chrome Lacquer 커버', alt: '공중에 뭉쳐 흘러내리는 푸른빛 크롬 액체', ...U('1759047770373-ac478dcc2d3c', 'ES-a9gkP6kM', 'Nigel Hoare', 'dementedpixel') },
-  { folder: 'collections', name: 'collection-heat-wave', category: 'Campaign Gallery', presets: ['portrait', 'wide', 'tall'], pages: ['Home', 'Collection'], slot: 'Heat Wave 커버', alt: '빨간 니트를 입고 오렌지 조각으로 눈을 가린 모델', ...U('1540331547168-8b63109225b7', '8A7fD6Y5VF8', 'Noah Buscher', 'noahbuscher') },
+  { folder: 'collections', name: 'collection-heat-wave', category: 'Campaign Gallery', presets: ['portrait', 'wide', 'tall'], pages: ['Collection'], slot: 'Heat Wave 커버', alt: '빨간 니트를 입고 오렌지 조각으로 눈을 가린 모델', ...U('1540331547168-8b63109225b7', '8A7fD6Y5VF8', 'Noah Buscher', 'noahbuscher') },
   { folder: 'collections', name: 'collection-pink-noise', category: 'Campaign Gallery', presets: ['portrait', 'wide'], pages: ['Home', 'Collection'], slot: 'Pink Noise 커버', alt: '꽃 머리장식과 핑크 페인트로 얼굴을 꾸민 모델', ...U('1768251708485-a5225b02f698', 'OI8m1KhKyJg', 'IRIS AVI', 'irisavi') },
   { folder: 'collections', name: 'collection-liquid-metal', category: 'Campaign Gallery', presets: ['portrait', 'wide'], pages: ['Home', 'Collection'], slot: 'Liquid Metal 커버', alt: '물결치는 크롬 금속 패턴', ...U('1784784760818-a014040d9003', 'SNzm6GXVdz0', 'Rick Rothenberg', 'rick_rothenberg') },
   { folder: 'collections', name: 'category-lip', category: 'Category Thumbnail', presets: ['thumb'], pages: ['Collection', 'Home'], slot: 'LIP 카테고리 버튼', alt: '핑크 립을 바른 입술 클로즈업', ...U('1498706045548-6239e299361c', '9pzoT_1nIZU', 'ian dooley', 'sadswim') },
   { folder: 'collections', name: 'category-eye', category: 'Category Thumbnail', presets: ['thumb'], pages: ['Collection', 'Home'], slot: 'EYE 카테고리 버튼', alt: '파랑·초록·보라 원형 아이섀도 팔레트', ...U('1580561650691-6562b4787600', 'lc6HTOXCnIg', 'Alexander Grey', 'sharonmccutcheon') },
   { folder: 'collections', name: 'category-face', category: 'Category Thumbnail', presets: ['thumb'], pages: ['Collection', 'Home'], slot: 'FACE 카테고리 버튼', alt: '흰 바탕 위 로즈 블러셔 팬들', ...U('1626448636205-730cb7b39432', 'od6LOy1ZyI4', 'melanfolia', 'melanfolia') },
   { folder: 'collections', name: 'category-nail', category: 'Category Thumbnail', presets: ['thumb'], pages: ['Collection', 'Home'], slot: 'NAIL 카테고리 버튼', alt: '여러 색의 매니큐어 병', ...U('1667242197482-ffe672de74da', 'jzC0pvbXdN8', 'Maria Lupan', 'luandmario') },
+
+  // ───────── 홈 비비드 컷
+  { folder: 'editorial', name: 'editorial-hot-pink-wing-macro', category: 'Makeup Editorial', presets: ['landscape','portrait'], pages: ['Home','Editorial'], slot: '커버 스토리', alt: '눈꼬리를 날렵하게 뺀 핫핑크 섀도와 핑크 립 클로즈업', flip: true, crop: { landscape: { x: 0, y: 0.03, w: 1 } }, ...P(27521010, 'shahin-mren-92379627', 'Shahin Mren') },
+  { folder: 'models', name: 'model-hot-pink-wing', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'Brand intro 서브', alt: '핫핑크 윙 아이라인과 핑크 립을 한 단발머리 모델', ...P(27521014, 'shahin-mren-92379627', 'Shahin Mren') },
+  { folder: 'models', name: 'model-orange-sunlight', category: 'Model Portrait', presets: ['tall','portrait'], pages: ['Home'], slot: 'Brand intro 메인', alt: '오렌지 배경 앞, 볼에 동그란 햇빛이 비치는 핑크 셔츠 차림의 모델', ...P(8206820, 'shkrabaanthony', 'Antoni Shkraba') },
+  { folder: 'models', name: 'model-red-vinyl-pink-earring', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: '트렌드', alt: '오렌지 배경 앞, 핫핑크 귀걸이를 하고 레드 비닐 재킷을 입에 문 모델', ...P(31650297, 'innamykytas', 'Inna Mykytas') },
+  { folder: 'models', name: 'model-fuchsia-blazer', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: '트렌드', alt: '핑크 아이라인을 그리고 푸시아 재킷을 입은 단발머리 모델', saturate: 1.25, ...P(5775972, 'anntarazevich', 'Anna Tarazevich') },
+  { folder: 'editorial', name: 'editorial-red-gloss-apply', category: 'Makeup Editorial', presets: ['tall'], pages: ['Home'], slot: '트렌드', alt: '오렌지 배경 앞, 입술에 레드 글로스를 바르는 클로즈업', ...P(33469398, 'twinkles_photos-414046518', 'Twinkles_Photos') },
+  { folder: 'textures', name: 'texture-pink-gloss-lips', category: 'Beauty Texture', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '물기 어린 핑크 글로스를 바른 입술 매크로', ...P(12829921, 'julija-sileikaite-271243221', 'Julija Šileikaitė') },
+  { folder: 'editorial', name: 'editorial-orange-lip-tint', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '오렌지 립 틴트를 바르는 입술 옆모습', focal: 'north', saturate: 1.15, ...P(32272839, 'evilin-silva-2101620640', 'Evilin silva') },
+  { folder: 'products', name: 'product-brush-hot-pink', category: 'Product Photography', presets: ['product'], pages: ['Home'], slot: 'FACE 제품 메인', alt: '핫핑크 배경 앞에 세운 파우더 브러시', focal: 'south', ...P(7712447, 'mariacamila', 'Maria Camila Castaño') },
+  { folder: 'textures', name: 'texture-pink-red-discs', category: 'Beauty Texture', presets: ['square'], pages: ['Home'], slot: '제품 호버', alt: '빛이 비치는 핑크·레드 투명 디스크 여러 장', ...U('1791442106152-50634d8ac160', 'h97UEoe3kqc', 'Willy the Wizard', 'willythewizard') },
 ]

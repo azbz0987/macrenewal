@@ -29,8 +29,8 @@ export const FEATURED_PRODUCTS = {
     tagline: 'Buildable coral blush',
     description: '여러 번 덧발라도 뭉치지 않는 코럴 블러셔\n고운 파우더가 양 볼에 자연스럽게 퍼져요',
     texture: 'Soft-focus powder',
-    image: getImage('product-powder-orange-brush', 'product'),
-    hoverImage: getImage('texture-orange-ink-cloud', 'square'),
+    image: getImage('product-brush-hot-pink', 'product', { focal: '50% 100%' }),
+    hoverImage: getImage('product-powder-orange-brush', 'product'),
     shades: [
       { id: 'burn', code: '01', name: 'Burn', hex: '#FF6A3D', finish: 'matte' },
       { id: 'flare', code: '02', name: 'Flare', hex: '#FF8E6B', finish: 'matte' },
@@ -43,7 +43,7 @@ export const FEATURED_PRODUCTS = {
     description: '짧은 속눈썹까지 한 올씩 잡아주는 컬러 마스카라\n뿌리부터 끝까지 선명하게 올라와요',
     texture: 'Buildable color coat',
     image: getImage('product-mascara-magenta', 'product', { focal: '50% 88%' }),
-    hoverImage: getImage('texture-lip-swatch-pink', 'square'),
+    hoverImage: getImage('texture-pink-red-discs', 'square'),
     shades: [
       { id: 'feedback', code: '01', name: 'Feedback', hex: '#E0218A', finish: 'gloss' },
       { id: 'blackout', code: '02', name: 'Blackout', hex: '#17171A', finish: 'matte' },
@@ -80,7 +80,7 @@ export const COVER_STORY: ArticleSummary = {
   id: 'a-eyelid', slug: 'color-outside-the-lid', title: 'Color Outside the Lid',
   dek: '눈두덩을 넘어 눈썹뼈까지 올린 핫핑크 섀도, 경계 없이 블렌딩하는 방법',
   topic: 'lookbook', issue: 'Issue 01', readMinutes: 7, publishedAt: '2026-12-18',
-  cover: getImage('editorial-pink-eye-closeup', 'landscape', { mobile: 'portrait' }),
+  cover: getImage('editorial-hot-pink-wing-macro', 'landscape', { mobile: 'portrait' }),
 }
 
 export const LATEST_ARTICLES: ArticleSummary[] = [
@@ -88,28 +88,28 @@ export const LATEST_ARTICLES: ArticleSummary[] = [
     id: 'a-wet-look', slug: 'the-return-of-wet-look', title: 'The Return of Wet Look',
     dek: '다시 유행하는 촉촉한 글로스 립',
     topic: 'trend', issue: 'Issue 01', readMinutes: 6, publishedAt: '2026-12-01',
-    cover: getImage('texture-glitter-lip', 'square'),
+    cover: getImage('texture-pink-gloss-lips', 'square'),
   },
   {
-    id: 'a-chrome-lids', slug: 'chrome-lids-field-guide', title: 'Chrome Lids: A Field Guide',
-    dek: '메탈릭 섀도를 뭉침 없이 올리는 3단계',
+    id: 'a-glass-lids', slug: 'glass-lids-field-guide', title: 'Glass Lids: A Field Guide',
+    dek: '유리알처럼 빛나는 눈두덩, 끈적임 없이 올리는 3단계',
     topic: 'how-to', issue: 'Issue 01', readMinutes: 5, publishedAt: '2026-12-12',
-    cover: getImage('editorial-silver-jewel-eye', 'square'),
+    cover: getImage('hero-home-glossy-glow', 'hero-split', { focal: '50% 15%' }),
   },
   {
     id: 'a-orange-nude', slug: 'orange-is-the-new-nude', title: 'Orange Is the New Nude',
     dek: '웜톤도 쿨톤도 어울리는 오렌지 메이크업',
     topic: 'how-to', issue: 'Issue 01', readMinutes: 4, publishedAt: '2026-12-08',
-    cover: getImage('editorial-orange-eye-macro', 'square'),
+    cover: getImage('editorial-orange-lip-tint', 'square'),
   },
 ]
 
 export type Trend = { id: string; name: string; note: string; image: ImageAsset }
 
 export const TRENDS: Trend[] = [
-  { id: 'full-volume', name: 'Full-Volume Pink', note: '얼굴부터 어깨까지 핑크로 채운 페인팅 메이크업', image: getImage('model-pink-body-paint', 'tall') },
-  { id: 'graphic-flush', name: 'Graphic Flush', note: '눈 아래 콕 찍은 핑크 삼각형 포인트', image: getImage('editorial-pink-graphic-eye', 'portrait') },
-  { id: 'rose-smoke', name: 'Rose Smoke', note: '눈꼬리까지 부드럽게 이어지는 로즈 핑크 스모키', image: getImage('model-rose-eye-studio', 'tall') },
+  { id: 'red-orange', name: 'Red on Orange', note: '레드 립에 핫핑크 귀걸이 하나로 끝내는 컬러 매치', image: getImage('model-red-vinyl-pink-earring', 'tall') },
+  { id: 'glass-red', name: 'Glass Red', note: '입술 산까지 도톰하게 채운 레드 글로스', image: getImage('editorial-red-gloss-apply', 'tall') },
+  { id: 'fuchsia-line', name: 'Fuchsia Line', note: '눈꼬리에만 가늘게 얹은 푸시아 아이라인', image: getImage('model-fuchsia-blazer', 'tall') },
 ]
 
 export type LabShade = { id: string; name: string; hex: string }

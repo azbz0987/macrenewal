@@ -6,7 +6,6 @@ import { gsap, MOTION_LG, MOTION_OK, ScrollTrigger, useGSAP } from '@/lib/gsap'
  * - data-reveal="lines": 내부 [data-line]이 아래에서 순차 등장
  * - data-reveal="mask" : 이미지가 아래→위로 열림
  * - data-reveal="fade" : 살짝 올라오며 등장
- * - data-parallax      : 상하 여백을 가진 이미지 레이어가 스크롤과 다른 속도로 이동
  * - data-drift="-80"   : 블록 전체가 px만큼 이동 (Laptop 이상)
  * '동작 줄이기' 설정에서는 아무것도 실행하지 않아 콘텐츠가 바로 보임
  */
@@ -34,14 +33,6 @@ export function useScrollMotion(scope: RefObject<HTMLElement | null>) {
             default:
               gsap.from(el, { y: 32, autoAlpha: 0, duration: 0.9, ease: 'expo.out', scrollTrigger })
           }
-        })
-
-        gsap.utils.toArray<HTMLElement>('[data-parallax]').forEach((el) => {
-          gsap.fromTo(
-            el,
-            { yPercent: -7 },
-            { yPercent: 7, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } },
-          )
         })
       })
 

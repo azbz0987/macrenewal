@@ -203,14 +203,17 @@ Tailwind 기본 `sm`, `2xl`은 비활성화.
 ## 이미지·스크롤 모션 사용법 (STEP 04 추가)
 
 - 이미지: `getImage(이름, 크롭, { focal, mobile })` (`src/lib/images.ts`) → `SmartImage`. AVIF/WebP srcset 자동, `mobile`은 1024px 미만에서 쓰는 별도 크롭
-- 스크롤 모션: 페이지에서 `useScrollMotion(ref)`를 한 번 호출하고 마크업에 `data-reveal="lines | mask | fade"`, `data-parallax`, `data-drift="-90"` 지정
+- 스크롤 모션: 페이지에서 `useScrollMotion(ref)`를 한 번 호출하고 마크업에 `data-reveal="lines | mask | fade"`, `data-drift="-90"` 지정
 - 대형 타이틀: `RevealLines` + 조상에 `data-reveal="lines"`
-- 마스크 + 패럴랙스 이미지: `ParallaxImage` (비율은 className)
+- 마스크로 열리는 이미지: `ParallaxImage` (비율은 className)
 - '동작 줄이기' 설정에서는 GSAP 모션을 만들지 않고 콘텐츠를 바로 표시
 
 ## 사진 톤 기준
 
 - 사진의 주된 색은 핑크·오렌지·레드 계열만 사용. 받쳐 주는 색은 블랙·화이트·실버·피부톤
+- 선명한 비비드 톤을 사용. 파스텔 핑크·연한 오렌지·베이지가 넓게 보이는 사진은 피하고, 조금 흐린 사진은 `saturate`로 채도를 올림
+- 인물은 예쁘게 정돈된 뷰티 화보 위주. 바디 페인팅처럼 인상이 센 사진은 쓰지 않음
+- 사진이 잘리지 않도록 원본 비율과 가까운 틀을 씀 (세로 인물은 2:3 `ratio-tall`)
 - 파랑·보라·청록·노랑·무지개색이 눈에 띄는 사진은 쓰지 않음
 - 배경 핑크가 보랏빛으로 치우치면 `image-sources.mjs`의 `hue`로 브랜드 핑크에 맞춤
 - 예외: Beauty Lab 컬러 팔레트는 여러 색을 사용 (핑크·오렌지·골드·청록·보라·실버)

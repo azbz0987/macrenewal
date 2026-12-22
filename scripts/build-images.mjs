@@ -36,17 +36,47 @@ async function fetchOriginal(img) {
   return file
 }
 
+/** 위쪽 배경을 부드럽게 이어 붙임: 첫 줄에서 머리카락처럼 어두운 부분은 양옆 배경색으로 메우고 가로로 흐리게 */
+async function extendTopSmooth(input, ratio) {
+  const { data, info } = await sharp(input).removeAlpha().raw().toBuffer({ resolveWithObject: true })
+  const { width: W, height: H } = info
+  const luma = (x) => 0.3 * data[x * 3] + 0.59 * data[x * 3 + 1] + 0.11 * data[x * 3 + 2]
+  const dark = Array.from({ length: W }, (_, x) => luma(x) < 105)
+  const PAD = 45
+  const bad = dark.map((_, x) => dark.slice(Math.max(0, x - PAD), x + PAD + 1).some(Boolean))
+  const row = Array.from({ length: W }, (_, x) => [0, 1, 2].map((c) => data[x * 3 + c]))
+  for (let x = 0; x < W; x++) {
+    if (!bad[x]) continue
+    let end = x
+    while (end < W && bad[end]) end++
+    const a = row[x - 1] ?? row[end]
+    const b = row[end] ?? a
+    for (let i = x; i < end; i++) row[i] = a.map((v, c) => v + ((b[c] - v) * (i - x + 1)) / (end - x + 1))
+    x = end
+  }
+  const R = 24
+  const smooth = row.map((_, x) => {
+    const part = row.slice(Math.max(0, x - R), x + R + 1)
+    return [0, 1, 2].map((c) => part.reduce((n, p) => n + p[c], 0) / part.length)
+  })
+  const T = Math.round(ratio * H)
+  const strip = Buffer.alloc(W * T * 3)
+  for (let y = 0; y < T; y++) for (let x = 0; x < W; x++) for (let c = 0; c < 3; c++) strip[(y * W + x) * 3 + c] = Math.round(smooth[x][c])
+  return sharp(Buffer.concat([strip, data]), { raw: { width: W, height: H + T, channels: 3 } }).jpeg({ quality: 97 }).toBuffer()
+}
+
 async function build(img) {
   const file = await fetchOriginal(img)
   // 좌우 반전·색조 보정이 있으면 먼저 적용한 이미지를 원본으로 사용
   let original = file
-  if (img.flip || img.hue) {
+  if (img.flip || img.hue || img.saturate) {
     let edit = sharp(file)
     if (img.flip) edit = edit.flop()
-    if (img.hue) edit = edit.modulate({ hue: img.hue })
+    if (img.hue || img.saturate) edit = edit.modulate({ hue: img.hue ?? 0, saturation: img.saturate ?? 1 })
     original = await edit.jpeg({ quality: 95 }).toBuffer()
   }
-  if (img.extend) {
+  if (img.extend?.smoothTop) original = await extendTopSmooth(original, img.extend.smoothTop)
+  else if (img.extend) {
     const m = await sharp(original).metadata()
     const topped = await sharp(original)
       .extend({ top: Math.round((img.extend.top ?? 0) * m.height), extendWith: 'copy' })
