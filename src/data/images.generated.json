@@ -1,12 +1,60 @@
 {
-  "hero-home-glossy-glow": {
-    "name": "hero-home-glossy-glow",
+  "hero-home-wet-gloss": {
+    "name": "hero-home-wet-gloss",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 캠페인 메인",
+    "alt": "핑크와 오렌지 조명 앞, 젖은 웨이브 헤어에 메탈릭 핑크 섀도와 글로시한 립을 한 모델",
+    "decorative": false,
+    "caution": "원작자·라이선스 미확인",
+    "placeholder": "#780828",
+    "original": {
+      "width": 1125,
+      "height": 2000
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/hero/hero-home-wet-gloss-tall-480.avif",
+            "webp": "/assets/images/hero/hero-home-wet-gloss-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/hero/hero-home-wet-gloss-tall-800.avif",
+            "webp": "/assets/images/hero/hero-home-wet-gloss-tall-800.webp"
+          },
+          {
+            "w": 1125,
+            "h": 1688,
+            "avif": "/assets/images/hero/hero-home-wet-gloss-tall-1125.avif",
+            "webp": "/assets/images/hero/hero-home-wet-gloss-tall-1125.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pinterest",
+      "page": null,
+      "author": "미확인",
+      "profile": null,
+      "license": "미확인",
+      "licenseUrl": null
+    }
+  },
+  "hero-home-glossy-glow": {
+    "name": "hero-home-glossy-glow",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [],
+    "slot": "Hero 예비 컷 (Pexels License)",
     "alt": "젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업",
     "decorative": false,
     "caution": null,

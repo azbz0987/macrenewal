@@ -11,9 +11,9 @@ const items = Object.values(data)
 const PAGES = ['Home', 'Collection', 'Product Detail', 'Editorial', 'Editorial Detail', 'Beauty Lab', 'About']
 
 const ratios = (i) => Object.entries(i.variants).map(([k, v]) => `${k} ${v.ratio}`).join('<br>')
-const status = (i) => (i.caution ? `⚠ 확인 완료 · ${i.caution}` : `✅ ${i.source.license}`)
+const status = (i) => (i.caution ? `⚠ ${i.caution}` : `✅ ${i.source.license}`)
 const row = (i) =>
-  `| \`${i.folder}/${i.name}\` | ${i.slot} | ${ratios(i)} | ${i.pages.join(', ')} | ${i.decorative ? '(장식, alt 없음)' : i.alt} | [${i.source.provider}](${i.source.page}) · ${i.source.author} | ${status(i)} |`
+  `| \`${i.folder}/${i.name}\` | ${i.slot} | ${ratios(i)} | ${i.pages.join(', ')} | ${i.decorative ? '(장식, alt 없음)' : i.alt} | ${i.source.page ? `[${i.source.provider}](${i.source.page}) · ${i.source.author}` : `${i.source.provider} (원작자 미확인)`} | ${status(i)} |`
 
 const files = items.reduce((n, i) => n + Object.values(i.variants).reduce((m, v) => m + v.files.length * 2, 0), 0)
 let md = `# GLOSSY 이미지 매핑 문서 (STEP 03)
@@ -22,8 +22,8 @@ let md = `# GLOSSY 이미지 매핑 문서 (STEP 03)
 > 시각 검수 페이지: \`docs/image-library.html\` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
 - 총 **${items.length}장** · 출력 파일 **${files}개** (AVIF + WebP, 크롭·폭별)
-- 출처: Unsplash ${items.filter((i) => i.source.provider === 'Unsplash').length}장 · Pexels ${items.filter((i) => i.source.provider === 'Pexels').length}장
-- 라이선스 주의 ${items.filter((i) => i.caution).length}장 (실존 브랜드 로고 노출)
+- 출처: Unsplash ${items.filter((i) => i.source.provider === 'Unsplash').length}장 · Pexels ${items.filter((i) => i.source.provider === 'Pexels').length}장 · Pinterest ${items.filter((i) => !i.source.page).length}장
+- 라이선스 주의 ${items.filter((i) => i.caution).length}장
 
 ## 페이지별 사용 수
 

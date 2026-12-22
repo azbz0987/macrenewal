@@ -3,9 +3,9 @@
 > 자동 생성 파일 — `node scripts/image-doc.mjs`. 원본 목록은 `scripts/image-sources.mjs`.
 > 시각 검수 페이지: `docs/image-library.html` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
-- 총 **111장** · 출력 파일 **822개** (AVIF + WebP, 크롭·폭별)
-- 출처: Unsplash 83장 · Pexels 28장
-- 라이선스 주의 0장 (실존 브랜드 로고 노출)
+- 총 **112장** · 출력 파일 **828개** (AVIF + WebP, 크롭·폭별)
+- 출처: Unsplash 83장 · Pexels 28장 · Pinterest 1장
+- 라이선스 주의 1장
 
 ## 페이지별 사용 수
 
@@ -19,11 +19,12 @@
 | Beauty Lab | 21 |
 | About | 6 |
 
-## Hero Campaign (5)
+## Hero Campaign (6)
 
 | 파일명 | 용도·사용 위치 | 비율(크롭) | 적용 페이지 | Alt | 출처 | 라이선스 |
 |---|---|---|---|---|---|---|
-| `hero/hero-home-glossy-glow` | Hero 캠페인 메인 | hero-split 4/5 | Home | 젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/4691454/) · Amir SeilSepour | ✅ Pexels License |
+| `hero/hero-home-wet-gloss` | Hero 캠페인 메인 | tall 2/3 | Home | 핑크와 오렌지 조명 앞, 젖은 웨이브 헤어에 메탈릭 핑크 섀도와 글로시한 립을 한 모델 | Pinterest (원작자 미확인) | ⚠ 원작자·라이선스 미확인 |
+| `hero/hero-home-glossy-glow` | Hero 예비 컷 (Pexels License) | hero-split 4/5 |  | 젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/4691454/) · Amir SeilSepour | ✅ Pexels License |
 | `hero/hero-collection-glossy-lips` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Collection | 윤기 나는 글로스를 바른 입술 클로즈업 | [Unsplash](https://unsplash.com/photos/LrXd_-dgwbk) · Michał Bińkiewicz | ✅ Unsplash License |
 | `hero/hero-editorial-pink-glitter-face` | Cover story 풀스크린 | hero-desktop 16/9<br>hero-mobile 4/5 | Editorial | 어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델 | [Unsplash](https://unsplash.com/photos/rLtI9xhA4KM) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-lab-violet-ring-light` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Beauty Lab | 보라색 원형 조명 앞에 앉은 모델 | [Unsplash](https://unsplash.com/photos/RXKNSPLrYFk) · NIKITA SHIROKOV | ✅ Unsplash License |

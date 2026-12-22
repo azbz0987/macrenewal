@@ -51,6 +51,18 @@ const P = (id, handle, name) => ({
   licenseUrl: 'https://www.pexels.com/license/',
 })
 
+// Pinterest에서 저장한 파일. 원본은 .image-cache/<name>.jpg 에만 있고 작가·라이선스는 확인되지 않음
+const PINTEREST = {
+  provider: 'Pinterest',
+  src: null,
+  page: null,
+  author: '미확인',
+  profile: null,
+  license: '미확인',
+  licenseUrl: null,
+  caution: '원작자·라이선스 미확인',
+}
+
 /**
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
  * flip: 좌우 반전 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
@@ -60,7 +72,8 @@ const P = (id, handle, name) => ({
  */
 export const IMAGES = [
   // ───────── hero/ · Hero Campaign (페이지별 1장, 가로·세로 2종 크롭)
-  { folder: 'hero', name: 'hero-home-glossy-glow', category: 'Hero Campaign', presets: ['hero-split'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업', width: 3840, focal: 'centre', ...P(4691454, 'amiresel', 'Amir SeilSepour') },
+  { folder: 'hero', name: 'hero-home-wet-gloss', category: 'Hero Campaign', presets: ['tall'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '핑크와 오렌지 조명 앞, 젖은 웨이브 헤어에 메탈릭 핑크 섀도와 글로시한 립을 한 모델', focal: 'north', ...PINTEREST },
+  { folder: 'hero', name: 'hero-home-glossy-glow', category: 'Hero Campaign', presets: ['hero-split'], pages: [], slot: 'Hero 예비 컷 (Pexels License)', alt: '젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업', width: 3840, focal: 'centre', ...P(4691454, 'amiresel', 'Amir SeilSepour') },
   { folder: 'hero', name: 'hero-collection-glossy-lips', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Collection'], slot: 'Hero 배경', alt: '윤기 나는 글로스를 바른 입술 클로즈업', ...U('1666594171486-858f82f5b191', 'LrXd_-dgwbk', 'Michał Bińkiewicz', 'binkievitz') },
   { folder: 'hero', name: 'hero-editorial-pink-glitter-face', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Editorial'], slot: 'Cover story 풀스크린', alt: '어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델', ...U('1792695418164-226d8f6390e1', 'rLtI9xhA4KM', 'IRIS AVI', 'irisavi') },
   { folder: 'hero', name: 'hero-lab-violet-ring-light', focal: { 'hero-desktop': 'north' }, category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Beauty Lab'], slot: 'Hero 배경', alt: '보라색 원형 조명 앞에 앉은 모델', ...U('1714409847432-fcdbe166e6ba', 'RXKNSPLrYFk', 'NIKITA SHIROKOV', 'shirokov') },

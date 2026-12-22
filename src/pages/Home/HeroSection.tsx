@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-home-glossy-glow', 'hero-split', { focal: '50% 30%' })
+const CAMPAIGN = getImage('hero-home-wet-gloss', 'tall', { focal: '85% 0%' })
 
 /**
  * 캠페인 히어로
@@ -74,10 +74,11 @@ export function HeroSection() {
 
   return (
     <section ref={ref} data-surface="orange" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] lg:h-svh lg:min-h-[36rem]">
+      {/* 1280px 미만: 로고·아이콘이 머리카락에 묻히지 않도록 헤더 아래에서 시작 */}
       {/* 왼쪽 최소 폭 42.5rem: 내비게이션이 사진 위로 넘어가지 않는 너비 */}
       <div
         data-hero-mask
-        className="relative h-[62svh] min-h-[22rem] overflow-hidden md:h-[74svh] lg:absolute lg:inset-y-0 lg:left-[max(53%,42.5rem)] lg:right-0 lg:h-auto"
+        className="relative mt-[var(--header-h)] h-[57svh] min-h-[22rem] overflow-hidden md:h-[75svh] min-[1280px]:mt-0 lg:absolute lg:inset-y-0 lg:left-[max(53%,42.5rem)] lg:right-0 lg:h-auto"
       >
         <div data-hero-mouse className="absolute -inset-[3%]">
           <div data-hero-zoom className="size-full">

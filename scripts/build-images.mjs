@@ -28,7 +28,8 @@ function downloadUrl(img) {
 
 async function fetchOriginal(img) {
   const file = join(CACHE, `${img.name}.jpg`)
-  if (!force && (await exists(file))) return file
+  if ((!force || !img.src) && (await exists(file))) return file
+  if (!img.src) throw new Error(`${img.name}: 직접 제공한 원본이 .image-cache에 없음`)
   const res = await fetch(downloadUrl(img))
   if (!res.ok) throw new Error(`${img.name}: HTTP ${res.status} ${downloadUrl(img)}`)
   await writeFile(file, Buffer.from(await res.arrayBuffer()))
