@@ -22,7 +22,9 @@ export function LabPreviewSection() {
               <RevealLines lines={['Mix it', 'in the lab']} />
             </h2>
             <p data-reveal="fade" className="t-body max-w-[36ch] text-fg-muted">
-              색을 고르고 질감을 바꿔 보세요. 같은 컬러도 피니시가 달라지면 전혀 다른 표정이 됩니다.
+              컬러와 피니시를 직접 골라보세요
+              <br />
+              같은 핑크도 질감 따라 달라 보여요
             </p>
           </div>
           <div className="grid gap-8">

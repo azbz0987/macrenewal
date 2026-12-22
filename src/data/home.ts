@@ -4,17 +4,17 @@ import { getImage } from '@/lib/images'
 export type Collection = { id: string; name: string; color: string; note: string }
 
 export const COLLECTIONS: Collection[] = [
-  { id: 'chrome-lacquer', name: 'Chrome Lacquer', color: '#7A0F3F', note: '유리처럼 반사되는 립과 네일' },
-  { id: 'heat-wave', name: 'Heat Wave', color: '#FF5B35', note: '달아오른 볼, 번지는 코럴' },
-  { id: 'liquid-metal', name: 'Liquid Metal', color: '#C8C8D0', note: '녹아내린 금속 같은 반사광' },
-  { id: 'pink-noise', name: 'Pink Noise', color: '#FF2D8D', note: '볼륨을 끝까지 올린 핑크' },
+  { id: 'chrome-lacquer', name: 'Chrome Lacquer', color: '#7A0F3F', note: '거울처럼 매끈한 립과 네일' },
+  { id: 'heat-wave', name: 'Heat Wave', color: '#FF5B35', note: '은은하게 달아오르는 코럴 치크' },
+  { id: 'liquid-metal', name: 'Liquid Metal', color: '#C8C8D0', note: '빛에 따라 달라지는 메탈릭 펄' },
+  { id: 'pink-noise', name: 'Pink Noise', color: '#FF2D8D', note: '한 번에 또렷한 비비드 핑크' },
 ]
 
 export const FEATURED_PRODUCTS = {
   lipstick: {
     id: 'p-red-alert', slug: 'red-alert-lipstick', name: 'Red Alert Lipstick', collection: 'Chrome Lacquer', categoryId: 'lip', price: 36000,
-    tagline: 'One swipe, everyone looks up',
-    description: '멀리서도 먼저 보이는 하이샤인 레드 립스틱. 한 번에 발색되고 라커처럼 매끈한 광택으로 마무리.',
+    tagline: 'High-shine red lipstick',
+    description: '한 번만 발라도 또렷하게 발색되는 레드 립스틱\n입술 주름 사이까지 매끈하게 밀착돼요',
     texture: 'High-shine lacquer',
     image: getImage('product-lipstick-red-stage', 'product'),
     hoverImage: getImage('texture-red-gloss-liquid', 'square'),
@@ -26,8 +26,8 @@ export const FEATURED_PRODUCTS = {
   },
   powder: {
     id: 'p-heat-flush', slug: 'heat-flush-powder', name: 'Heat Flush Powder', collection: 'Heat Wave', categoryId: 'face', price: 32000,
-    tagline: 'Sun-struck color, no sun required',
-    description: '햇볕에 달아오른 볼을 닮은 블러셔 파우더. 고운 입자가 뭉침 없이 번지고 여러 겹 쌓아도 맑은 발색.',
+    tagline: 'Buildable coral blush',
+    description: '여러 번 덧발라도 뭉치지 않는 코럴 블러셔\n고운 파우더가 양 볼에 자연스럽게 퍼져요',
     texture: 'Soft-focus powder',
     image: getImage('product-powder-orange-brush', 'product'),
     hoverImage: getImage('texture-orange-ink-cloud', 'square'),
@@ -39,8 +39,8 @@ export const FEATURED_PRODUCTS = {
   },
   mascara: {
     id: 'p-loud-lash', slug: 'loud-lash-mascara', name: 'Loud Lash Mascara', collection: 'Pink Noise', categoryId: 'eye', price: 28000,
-    tagline: 'Volume, all the way up',
-    description: '속눈썹 끝까지 색을 올리는 컬러 마스카라. 가는 브러시가 짧은 속눈썹도 놓치지 않고 한 올씩 코팅.',
+    tagline: 'Color volume mascara',
+    description: '짧은 속눈썹까지 한 올씩 잡아주는 컬러 마스카라\n뿌리부터 끝까지 선명하게 올라와요',
     texture: 'Buildable color coat',
     image: getImage('product-mascara-magenta', 'product', { focal: '50% 88%' }),
     hoverImage: getImage('texture-lip-swatch-pink', 'square'),
@@ -51,8 +51,8 @@ export const FEATURED_PRODUCTS = {
   },
   highlighter: {
     id: 'p-molten-highlighter', slug: 'molten-highlighter', name: 'Molten Highlighter', collection: 'Liquid Metal', categoryId: 'face', price: 24000,
-    tagline: 'Pressed metal for cheekbones',
-    description: '광대 위에서 금속처럼 반사되는 프레스드 하이라이터. 손끝으로 누르듯 바르면 광택이 가장 또렷.',
+    tagline: 'Pressed metallic highlighter',
+    description: '광대와 콧대에 톡톡 얹는 프레스드 하이라이터\n촘촘한 펄이 들뜨지 않고 피부에 밀착돼요',
     texture: 'Pressed metallic',
     image: getImage('product-compact-orange', 'product'),
     hoverImage: getImage('texture-gold-glitter', 'square'),
@@ -64,8 +64,8 @@ export const FEATURED_PRODUCTS = {
   },
   nail: {
     id: 'p-red-leak', slug: 'red-leak-nail-lacquer', name: 'Red Leak Nail Lacquer', collection: 'Chrome Lacquer', categoryId: 'nail', price: 18000,
-    tagline: 'One coat, full spill',
-    description: '한 번에 덮이는 고밀도 네일 라커. 톱코트 없이도 젖은 듯한 광택.',
+    tagline: 'One-coat gloss nail lacquer',
+    description: '한 번만 발라도 비침 없는 레드 네일\n톱코트 없이도 도톰한 광택이 남아요',
     texture: 'Wet-look lacquer',
     image: getImage('product-nail-black-drip', 'product'),
     hoverImage: getImage('texture-red-lipstick-smear', 'square'),
@@ -78,7 +78,7 @@ export const FEATURED_PRODUCTS = {
 
 export const COVER_STORY: ArticleSummary = {
   id: 'a-eyelid', slug: 'color-outside-the-lid', title: 'Color Outside the Lid',
-  dek: '아이섀도가 눈꺼풀을 벗어났다. 눈썹뼈까지 밀어 올린 핫핑크 메이크업의 규칙 없는 규칙.',
+  dek: '눈두덩을 넘어 눈썹뼈까지 올린 핫핑크 섀도, 경계 없이 블렌딩하는 방법',
   topic: 'lookbook', issue: 'Issue 01', readMinutes: 7, publishedAt: '2026-12-18',
   cover: getImage('editorial-pink-eye-closeup', 'landscape', { mobile: 'portrait' }),
 }
@@ -86,19 +86,19 @@ export const COVER_STORY: ArticleSummary = {
 export const LATEST_ARTICLES: ArticleSummary[] = [
   {
     id: 'a-wet-look', slug: 'the-return-of-wet-look', title: 'The Return of Wet Look',
-    dek: '매트의 시대가 끝나고 돌아온 유리알 입술.',
+    dek: '다시 유행하는 촉촉한 글로스 립',
     topic: 'trend', issue: 'Issue 01', readMinutes: 6, publishedAt: '2026-12-01',
     cover: getImage('texture-glitter-lip', 'square'),
   },
   {
     id: 'a-chrome-lids', slug: 'chrome-lids-field-guide', title: 'Chrome Lids: A Field Guide',
-    dek: '메탈릭 아이를 실패 없이 바르는 3단계.',
+    dek: '메탈릭 섀도를 뭉침 없이 올리는 3단계',
     topic: 'how-to', issue: 'Issue 01', readMinutes: 5, publishedAt: '2026-12-12',
     cover: getImage('editorial-silver-jewel-eye', 'square'),
   },
   {
     id: 'a-orange-nude', slug: 'orange-is-the-new-nude', title: 'Orange Is the New Nude',
-    dek: '피부톤을 가리지 않는 오렌지 활용법.',
+    dek: '웜톤도 쿨톤도 어울리는 오렌지 메이크업',
     topic: 'how-to', issue: 'Issue 01', readMinutes: 4, publishedAt: '2026-12-08',
     cover: getImage('editorial-orange-eye-macro', 'square'),
   },
@@ -107,9 +107,9 @@ export const LATEST_ARTICLES: ArticleSummary[] = [
 export type Trend = { id: string; name: string; note: string; image: ImageAsset }
 
 export const TRENDS: Trend[] = [
-  { id: 'full-volume', name: 'Full-Volume Pink', note: '얼굴 전체를 캔버스로 쓰는 핑크 페인팅', image: getImage('model-pink-body-paint', 'tall') },
-  { id: 'graphic-flush', name: 'Graphic Flush', note: '눈 아래 또렷하게 새긴 핑크 삼각형', image: getImage('editorial-pink-graphic-eye', 'portrait') },
-  { id: 'rose-smoke', name: 'Rose Smoke', note: '눈매를 따라 번지는 로즈 핑크 스모키', image: getImage('model-rose-eye-studio', 'tall') },
+  { id: 'full-volume', name: 'Full-Volume Pink', note: '얼굴부터 어깨까지 핑크로 채운 페인팅 메이크업', image: getImage('model-pink-body-paint', 'tall') },
+  { id: 'graphic-flush', name: 'Graphic Flush', note: '눈 아래 콕 찍은 핑크 삼각형 포인트', image: getImage('editorial-pink-graphic-eye', 'portrait') },
+  { id: 'rose-smoke', name: 'Rose Smoke', note: '눈꼬리까지 부드럽게 이어지는 로즈 핑크 스모키', image: getImage('model-rose-eye-studio', 'tall') },
 ]
 
 export type LabShade = { id: string; name: string; hex: string }

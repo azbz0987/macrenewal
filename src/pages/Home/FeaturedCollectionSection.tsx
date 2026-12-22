@@ -23,7 +23,9 @@ export function FeaturedCollectionSection() {
               <RevealLines lines={['Featured', 'collection']} />
             </h2>
             <p data-reveal="fade" className="t-body-lg max-w-[36ch]">
-              색 하나에서 시작한 네 개의 컬렉션. 질감과 온도, 소리까지 다르게 만들었습니다.
+              광택, 치크, 펄, 컬러로 나눈 네 가지 컬렉션
+              <br />
+              이번 시즌 대표 제품부터 만나보세요
             </p>
             <ul data-reveal="fade" className="border-t-2 border-line-strong">
               {COLLECTIONS.map((c) => (

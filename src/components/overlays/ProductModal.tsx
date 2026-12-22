@@ -103,7 +103,7 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
             </h2>
             <p className="font-heading text-lg font-semibold">{product.tagline}</p>
           </div>
-          <p id={descId} className="t-body text-gray-ink">
+          <p id={descId} className="t-body whitespace-pre-line text-gray-ink">
             {product.description}
           </p>
 

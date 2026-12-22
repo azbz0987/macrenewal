@@ -31,7 +31,10 @@ export function BrandIntroSection() {
         >
           <p className="t-ko-heading text-balance text-[clamp(1.5rem,1.2rem+0.9vw,2rem)]!">선 밖으로 번진 색이 더 솔직하다</p>
           <p className="t-body text-fg-muted">
-            GLOSSY는 잘 바르는 법을 가르치지 않습니다. 번지고, 흐르고, 과하게 빛나는 순간을 모아 각자의 태도로 보여 줍니다.
+            립을 볼에 바르고, 섀도를 눈썹까지 올려도 좋아요
+          </p>
+          <p className="t-body text-fg-muted">
+            메이크업을 마음대로 즐기는 사람들의 룩과 제품을 GLOSSY에서 만나보세요
           </p>
           <TextLink to="/about" arrow>
             Read our story

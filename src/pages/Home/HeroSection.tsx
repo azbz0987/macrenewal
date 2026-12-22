@@ -11,7 +11,7 @@ const CAMPAIGN = getImage('hero-home-pink-flowers', 'hero-desktop', { focal: '62
 /**
  * 캠페인 히어로
  * - Laptop+: 풀스크린 이미지. 왼쪽 핑크 여백에 카피, 하단에 화면 폭 GLOSSY
- * - 그 이하: 세로 크롭 이미지 → 경계에 걸친 GLOSSY → 핫핑크 카피 블록
+ * - 그 이하: 세로 크롭 이미지 → 경계에 걸친 GLOSSY → 오렌지 카피 블록
  */
 export function HeroSection() {
   const ref = useRef<HTMLElement>(null)
@@ -73,7 +73,7 @@ export function HeroSection() {
   }
 
   return (
-    <section ref={ref} data-surface="pink" className="relative overflow-hidden lg:h-svh lg:min-h-[36rem]">
+    <section ref={ref} data-surface="orange" className="relative overflow-hidden lg:h-svh lg:min-h-[36rem]">
       <div data-hero-mask className="relative h-[62svh] min-h-[22rem] overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
         <div data-hero-mouse className="absolute -inset-[3%]">
           <div data-hero-zoom className="size-full">
@@ -108,7 +108,9 @@ export function HeroSection() {
         </p>
         <div className="grid justify-items-start gap-6 lg:mt-[2.4svh] lg:gap-[3svh]">
           <p data-hero-fade className="t-body max-w-[34ch]">
-            정답 없는 뷰티를 기록하는 컬처 플랫폼. 색은 더 크게, 광택은 더 뻔뻔하게.
+            정답 없는 뷰티를 기록하는 컬처 플랫폼
+            <br />
+            색은 더 크게, 광택은 더 뻔뻔하게
           </p>
           <div data-hero-fade className="flex items-center gap-3">
             <Button to="/collection" size="lg" icon={<ArrowRight className="size-5" />}>

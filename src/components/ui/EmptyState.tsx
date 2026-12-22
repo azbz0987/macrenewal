@@ -15,7 +15,7 @@ type EmptyStateProps = {
 /** 검색·필터 결과 없음: 대형 타이포 + 안내 + 초기화 + 추천 키워드 */
 export function EmptyState({
   title = 'No match',
-  description = '조건에 맞는 결과가 없어요. 필터를 줄이거나 다른 키워드로 찾아보세요.',
+  description = '조건에 맞는 결과가 없어요. 필터를 줄이거나 다른 키워드로 찾아보세요',
   action,
   suggestions,
   onSuggestion,

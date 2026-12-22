@@ -14,7 +14,7 @@
   --gl-soft-pink: #ffd6e7;     /* Support · 섹션 리듬용 */
   --gl-light-gray: #f2f2f2;    /* Support · 구획 */
   --gl-pink-ink: #d4006a;      /* A11y · 흰 배경 위 작은 핑크 텍스트 (5.2:1) */
-  --gl-gray-ink: #6b6b73;      /* A11y · 흰 배경 위 보조 텍스트 (5.3:1) */
+  --gl-gray-ink: #4a4a52;      /* A11y · 흰 배경 위 보조 텍스트 (8.8:1) */
   --gl-orange-deep: #f04a24;   /* Active (검정 글자 5.1:1) */
   --gl-graphite: #1c1c1f;      /* 다크 서피스 */
   --gl-line: #d9d9df;
@@ -118,7 +118,7 @@
 /* ---------- Surfaces: 섹션 배경 전략 ---------- */
 [data-surface='dark'] {
   --bg: var(--gl-black); --surface: var(--gl-graphite); --surface-raised: var(--gl-graphite);
-  --fg: var(--gl-white); --fg-muted: var(--gl-chrome); --fg-inverse: var(--gl-black);
+  --fg: var(--gl-white); --fg-muted: #dcdce2; --fg-inverse: var(--gl-black);
   --accent: var(--gl-pink); --accent-fg: var(--gl-pink);
   --border: var(--gl-line-dark); --border-strong: var(--gl-white);
   --hover-surface: var(--gl-graphite); --disabled: #2a2a2e; --disabled-fg: #6b6b73;
@@ -141,7 +141,7 @@
 }
 [data-surface='soft'] {
   --bg: var(--gl-soft-pink); --surface: var(--gl-white); --surface-raised: var(--gl-white);
-  --fg-muted: #55555d; --accent-fg: #b0005a;
+  --fg-muted: #3f3f46; --accent-fg: #b0005a;
   --border: rgb(17 17 17 / 0.16); --hover-surface: var(--gl-white);
 }
 [data-surface='gray'] { --bg: var(--gl-light-gray); --surface: var(--gl-white); }

@@ -28,8 +28,8 @@ export function ComingSoon({ page, notFound }: ComingSoonProps) {
         </h1>
         <p className="t-body-lg max-w-[44ch] text-fg-muted">
           {notFound
-            ? '존재하지 않는 페이지예요. 홈에서 다시 시작할 수 있어요.'
-            : '아직 제작 중인 페이지예요. 홈에서 캠페인을 먼저 둘러보세요.'}
+            ? '존재하지 않는 페이지예요. 홈에서 다시 시작할 수 있어요'
+            : '아직 준비 중인 페이지예요. 홈에서 먼저 둘러보세요'}
         </p>
         {(slug || query.length > 0) && (
           <dl className="flex flex-wrap gap-x-8 gap-y-2 border-t border-line pt-5">

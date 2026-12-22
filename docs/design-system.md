@@ -50,7 +50,7 @@ src/
 | `--gl-soft-pink` | #FFD6E7 | 섹션 리듬 |
 | `--gl-light-gray` | #F2F2F2 | 구획, 서피스 |
 | `--gl-pink-ink` | #D4006A | 흰 배경 위 작은 핑크 텍스트 (5.2:1) |
-| `--gl-gray-ink` | #6B6B73 | 흰 배경 위 보조 텍스트 (5.3:1) |
+| `--gl-gray-ink` | #4A4A52 | 흰 배경 위 보조 텍스트 (8.8:1) |
 
 ### 시맨틱 토큰 (Light 기준)
 | 이름 | 변수 | Tailwind | 값 |
@@ -58,7 +58,7 @@ src/
 | Background | `--bg` | `bg-bg` | #FFFFFF |
 | Surface | `--surface` | `bg-surface` | #F2F2F2 |
 | Text Primary | `--fg` | `text-fg` | #111111 |
-| Text Secondary | `--fg-muted` | `text-fg-muted` | #6B6B73 |
+| Text Secondary | `--fg-muted` | `text-fg-muted` | #4A4A52 |
 | Accent text | `--accent-fg` | `text-accent-fg` | #D4006A |
 | Border | `--border` | `border-line` | #D9D9DF |
 | Border strong | `--border-strong` | `border-line-strong` | #111111 |
@@ -94,9 +94,9 @@ src/
 | H2 | `.t-h2` | Bebas 400 | 44 → 96 | 0.92 | 0.01em |
 | H3 | `.t-h3` | Space Grotesk 700 | 26 → 40 | 1.1 | -0.02em |
 | H4 | `.t-h4` | Space Grotesk 600 | 20 → 24 | 1.25 | -0.01em |
-| Body Large | `.t-body-lg` | Inter/Pretendard 400 | 17 → 20 | 1.6 | -0.005em |
-| Body | `.t-body` | Inter/Pretendard 400 | 15 → 16 | 1.7 | -0.003em (KO -0.01em) |
-| Caption | `.t-caption` | Inter 400 | 13 | 1.45 | 0.01em |
+| Body Large | `.t-body-lg` | Inter/Pretendard 400 | 19 → 22 | 1.6 | -0.005em |
+| Body | `.t-body` | Inter/Pretendard 400 | 17 → 18 | 1.7 | -0.003em (KO -0.01em) |
+| Caption | `.t-caption` | Inter 400 | 15 | 1.45 | 0.01em |
 | Label | `.t-label` | Space Grotesk 600 | 12 | 1.2 | 0.14em, 대문자 |
 
 - 숫자·데이터: `.t-num` (tabular-nums) — 가격, 개수, 날짜
@@ -212,3 +212,9 @@ Tailwind 기본 `sm`, `2xl`은 비활성화.
 - 파랑·보라·청록·노랑·무지개색이 눈에 띄는 사진은 쓰지 않음
 - 배경 핑크가 보랏빛으로 치우치면 `image-sources.mjs`의 `hue`로 브랜드 핑크에 맞춤
 - 예외: Beauty Lab 컬러 팔레트는 여러 색을 사용 (핑크·오렌지·골드·청록·보라·실버)
+
+## 설명 문구 기준
+
+- 질감, 바르는 방법, 결과처럼 구체적인 내용을 짧게 씀. 추상적인 비유와 세 단어 나열은 피함
+- 한 줄 설명과 마지막 문장에는 마침표를 쓰지 않음. 한 줄 안에 문장이 두 개 이상 이어질 때만 사이에 사용
+- 두 문장이면 가능한 한 줄을 나눔. 문장형은 해요체
