@@ -12,16 +12,16 @@ export const COLLECTIONS: Collection[] = [
 
 export const FEATURED_PRODUCTS = {
   lipstick: {
-    id: 'p-night-shift', slug: 'night-shift-lipstick', name: 'Night Shift Lipstick', collection: 'Chrome Lacquer', categoryId: 'lip', price: 36000,
-    tagline: 'Lacquer shine that clocks in after dark',
-    description: '어두운 조명에서 더 선명해지는 하이샤인 립스틱. 한 번에 발색되고 라커처럼 매끈한 광택으로 마무리.',
+    id: 'p-red-alert', slug: 'red-alert-lipstick', name: 'Red Alert Lipstick', collection: 'Chrome Lacquer', categoryId: 'lip', price: 36000,
+    tagline: 'One swipe, everyone looks up',
+    description: '멀리서도 먼저 보이는 하이샤인 레드 립스틱. 한 번에 발색되고 라커처럼 매끈한 광택으로 마무리.',
     texture: 'High-shine lacquer',
-    image: getImage('product-lipstick-blue-chrome', 'product'),
+    image: getImage('product-lipstick-red-stage', 'product'),
     hoverImage: getImage('texture-red-gloss-liquid', 'square'),
     shades: [
-      { id: 'night-lacquer', code: '01', name: 'Night Lacquer', hex: '#7A0F3F', finish: 'gloss' },
+      { id: 'red-alert', code: '01', name: 'Red Alert', hex: '#D0202A', finish: 'gloss' },
       { id: 'hot-wire', code: '02', name: 'Hot Wire', hex: '#D4006A', finish: 'gloss' },
-      { id: 'red-alert', code: '03', name: 'Red Alert', hex: '#C4161C', finish: 'gloss' },
+      { id: 'night-lacquer', code: '03', name: 'Night Lacquer', hex: '#7A0F3F', finish: 'gloss' },
     ],
   },
   powder: {
@@ -32,7 +32,7 @@ export const FEATURED_PRODUCTS = {
     image: getImage('product-powder-orange-brush', 'product'),
     hoverImage: getImage('texture-orange-ink-cloud', 'square'),
     shades: [
-      { id: 'burn', code: '01', name: 'Burn', hex: '#FF6A3D', finish: 'matte' },
+      { id: 'burn', code: '01', name: 'Burn', hex: '#FF5B35', finish: 'matte' },
       { id: 'flare', code: '02', name: 'Flare', hex: '#FF8E6B', finish: 'matte' },
       { id: 'ember', code: '03', name: 'Ember', hex: '#D9481F', finish: 'shimmer' },
     ],
@@ -43,23 +43,23 @@ export const FEATURED_PRODUCTS = {
     description: '속눈썹 끝까지 색을 올리는 컬러 마스카라. 가는 브러시가 짧은 속눈썹도 놓치지 않고 한 올씩 코팅.',
     texture: 'Buildable color coat',
     image: getImage('product-mascara-magenta', 'product', { focal: '50% 88%' }),
-    hoverImage: getImage('texture-pink-iridescent-glitter', 'square'),
+    hoverImage: getImage('texture-lip-swatch-pink', 'square'),
     shades: [
       { id: 'feedback', code: '01', name: 'Feedback', hex: '#E0218A', finish: 'gloss' },
       { id: 'blackout', code: '02', name: 'Blackout', hex: '#17171A', finish: 'matte' },
     ],
   },
-  pigment: {
-    id: 'p-molten-pigment', slug: 'molten-pigment', name: 'Molten Pigment', collection: 'Liquid Metal', categoryId: 'eye', price: 24000,
-    tagline: 'Pressed metal for lids',
-    description: '눈꺼풀 위에서 금속처럼 반사되는 싱글 섀도. 손끝으로 누르듯 바르면 광택이 가장 또렷.',
+  highlighter: {
+    id: 'p-molten-highlighter', slug: 'molten-highlighter', name: 'Molten Highlighter', collection: 'Liquid Metal', categoryId: 'face', price: 24000,
+    tagline: 'Pressed metal for cheekbones',
+    description: '광대 위에서 금속처럼 반사되는 프레스드 하이라이터. 손끝으로 누르듯 바르면 광택이 가장 또렷.',
     texture: 'Pressed metallic',
-    image: getImage('product-pigment-shimmer', 'product'),
-    hoverImage: getImage('texture-chrome-iridescent', 'square'),
+    image: getImage('product-compact-orange', 'product'),
+    hoverImage: getImage('texture-gold-glitter', 'square'),
     shades: [
-      { id: 'copper-coin', code: '01', name: 'Copper Coin', hex: '#E39A55', finish: 'metallic' },
-      { id: 'fuse', code: '02', name: 'Fuse', hex: '#C04A66', finish: 'metallic' },
-      { id: 'static-gold', code: '03', name: 'Static Gold', hex: '#C39A45', finish: 'shimmer' },
+      { id: 'peach-coin', code: '01', name: 'Peach Coin', hex: '#F2B183', finish: 'metallic' },
+      { id: 'fuse', code: '02', name: 'Fuse', hex: '#E0607A', finish: 'metallic' },
+      { id: 'static-gold', code: '03', name: 'Static Gold', hex: '#D9A05A', finish: 'shimmer' },
     ],
   },
   nail: {
@@ -78,9 +78,9 @@ export const FEATURED_PRODUCTS = {
 
 export const COVER_STORY: ArticleSummary = {
   id: 'a-eyelid', slug: 'color-outside-the-lid', title: 'Color Outside the Lid',
-  dek: '아이섀도가 눈꺼풀을 벗어났다. 눈썹부터 콧등까지 번지는 레인보우 메이크업의 규칙 없는 규칙.',
+  dek: '아이섀도가 눈꺼풀을 벗어났다. 눈썹뼈까지 밀어 올린 핫핑크 메이크업의 규칙 없는 규칙.',
   topic: 'lookbook', issue: 'Issue 01', readMinutes: 7, publishedAt: '2026-12-18',
-  cover: getImage('editorial-rainbow-eye-macro', 'landscape', { mobile: 'portrait' }),
+  cover: getImage('editorial-pink-eye-closeup', 'landscape', { mobile: 'portrait' }),
 }
 
 export const LATEST_ARTICLES: ArticleSummary[] = [
@@ -108,17 +108,18 @@ export type Trend = { id: string; name: string; note: string; image: ImageAsset 
 
 export const TRENDS: Trend[] = [
   { id: 'full-volume', name: 'Full-Volume Pink', note: '얼굴 전체를 캔버스로 쓰는 핑크 페인팅', image: getImage('model-pink-body-paint', 'tall') },
-  { id: 'teal-flood', name: 'Teal Flood', note: '눈가에서 볼까지 흘러내린 청록 글리터', image: getImage('model-glitter-red-lips', 'tall') },
-  { id: 'soft-prism', name: 'Soft Prism', note: '맑은 피부 위에 번진 수채화 아이', image: getImage('model-hood-color-liner', 'tall') },
+  { id: 'graphic-flush', name: 'Graphic Flush', note: '눈 아래 또렷하게 새긴 핑크 삼각형', image: getImage('editorial-pink-graphic-eye', 'portrait') },
+  { id: 'rose-smoke', name: 'Rose Smoke', note: '눈매를 따라 번지는 로즈 핑크 스모키', image: getImage('model-rose-eye-studio', 'tall') },
 ]
 
 export type LabShade = { id: string; name: string; hex: string }
+// 메인 컬러(핑크·오렌지) 계열 + 크롬 실버
 export const LAB_SHADES: LabShade[] = [
   { id: 'mirror-pink', name: 'Mirror Pink', hex: '#FF2D8D' },
-  { id: 'burn', name: 'Burn', hex: '#FF6A3D' },
-  { id: 'static-gold', name: 'Static Gold', hex: '#E0B04C' },
-  { id: 'teal-flood', name: 'Teal Flood', hex: '#19A7A8' },
-  { id: 'ultraviolet', name: 'Ultraviolet', hex: '#7B3FF2' },
+  { id: 'hot-wire', name: 'Hot Wire', hex: '#D4006A' },
+  { id: 'soft-focus', name: 'Soft Focus', hex: '#FF9DB5' },
+  { id: 'flare', name: 'Flare', hex: '#FF8E6B' },
+  { id: 'burn', name: 'Burn', hex: '#FF5B35' },
   { id: 'mercury', name: 'Mercury', hex: '#C8C8D0' },
 ]
 

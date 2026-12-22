@@ -36,7 +36,15 @@ async function fetchOriginal(img) {
 }
 
 async function build(img) {
-  const original = await fetchOriginal(img)
+  const file = await fetchOriginal(img)
+  // 좌우 반전·색조 보정이 있으면 먼저 적용한 이미지를 원본으로 사용
+  let original = file
+  if (img.flip || img.hue) {
+    let edit = sharp(file)
+    if (img.flip) edit = edit.flop()
+    if (img.hue) edit = edit.modulate({ hue: img.hue })
+    original = await edit.jpeg({ quality: 95 }).toBuffer()
+  }
   const meta = await sharp(original).metadata()
   const { dominant } = await sharp(original).stats()
   const placeholder = `#${[dominant.r, dominant.g, dominant.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`

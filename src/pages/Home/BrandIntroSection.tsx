@@ -3,8 +3,8 @@ import { ParallaxImage } from '@/components/ui/ParallaxImage'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { TextLink } from '@/components/ui/TextLink'
 
-const MAIN = getImage('model-lilac-fur', 'tall')
-const SUB = getImage('brand-intro-violet-portrait', 'portrait')
+const MAIN = getImage('collection-heat-wave', 'tall')
+const SUB = getImage('model-pink-wind-hair', 'tall', { focal: '50% 70%' })
 
 /** 브랜드 소개: 대형 타이틀이 세로 화보를 가로질러 겹치는 에디토리얼 레이아웃 */
 export function BrandIntroSection() {

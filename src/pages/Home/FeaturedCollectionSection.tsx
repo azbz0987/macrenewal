@@ -8,7 +8,7 @@ import { RevealLines } from '@/components/ui/RevealLines'
 import { ProductCard } from '@/components/cards/ProductCard'
 import { ProductModal } from '@/components/overlays/ProductModal'
 
-const { lipstick, powder, mascara, pigment, nail } = FEATURED_PRODUCTS
+const { lipstick, powder, mascara, highlighter, nail } = FEATURED_PRODUCTS
 
 /** 대표 컬렉션: 서로 다른 비율의 카드를 좌우 두 단에 어긋나게 배치 */
 export function FeaturedCollectionSection() {
@@ -59,7 +59,7 @@ export function FeaturedCollectionSection() {
                 <ProductCard product={mascara} size="sm" onQuickView={() => setProduct(mascara)} />
               </div>
               <div data-reveal="fade" className="max-md:pt-10">
-                <ProductCard product={pigment} size="sm" onQuickView={() => setProduct(pigment)} />
+                <ProductCard product={highlighter} size="sm" onQuickView={() => setProduct(highlighter)} />
               </div>
             </div>
           </div>

@@ -52,12 +52,13 @@ const P = (id, handle, name) => ({
 
 /**
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
- * crop: 프리셋별 구도 직접 지정 { x, y, w } (원본 대비 비율) · width: 내려받을 원본 폭 (기본 2560)
+ * flip: 좌우 반전 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
+ * crop: 프리셋별 (반전 후 기준) 구도 직접 지정 { x, y, w } (원본 대비 비율) · width: 내려받을 원본 폭 (기본 2560)
  * focal: sharp 크롭 기준. 없으면 'attention'(시선 집중 영역 자동 감지)
  */
 export const IMAGES = [
   // ───────── hero/ · Hero Campaign (페이지별 1장, 가로·세로 2종 크롭)
-  { folder: 'hero', name: 'hero-home-blue-glitter', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '하늘색 배경, 바람에 머리카락을 날리며 눈가에 파란 글리터를 붙인 모델', width: 3840, crop: { 'hero-desktop': { x: 0, y: 0.2, w: 0.85 }, 'hero-mobile': { x: 0.25, y: 0.1, w: 0.46 } }, ...U('1779400882496-f460064b87ed', 'uBFSAiw-LB8', 'ola szkolda', 'olaszkolda') },
+  { folder: 'hero', name: 'hero-home-pink-flowers', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '핫핑크 배경, 꽃 장식을 쓰고 얼굴에 오렌지 페인트와 글리터를 흘린 모델', width: 3840, flip: true, hue: 8, crop: { 'hero-desktop': { x: 0, y: 0.08, w: 1 }, 'hero-mobile': { x: 0.5, y: 0, w: 0.46 } }, ...U('1768251708485-a5225b02f698', 'OI8m1KhKyJg', 'IRIS AVI', 'irisavi') },
   { folder: 'hero', name: 'hero-collection-glossy-lips', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Collection'], slot: 'Hero 배경', alt: '윤기 나는 글로스를 바른 입술 클로즈업', ...U('1666594171486-858f82f5b191', 'LrXd_-dgwbk', 'Michał Bińkiewicz', 'binkievitz') },
   { folder: 'hero', name: 'hero-editorial-pink-glitter-face', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Editorial'], slot: 'Cover story 풀스크린', alt: '어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델', ...U('1792695418164-226d8f6390e1', 'rLtI9xhA4KM', 'IRIS AVI', 'irisavi') },
   { folder: 'hero', name: 'hero-lab-violet-ring-light', focal: { 'hero-desktop': 'north' }, category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Beauty Lab'], slot: 'Hero 배경', alt: '보라색 원형 조명 앞에 앉은 모델', ...U('1714409847432-fcdbe166e6ba', 'RXKNSPLrYFk', 'NIKITA SHIROKOV', 'shirokov') },
@@ -83,7 +84,7 @@ export const IMAGES = [
   { folder: 'products', name: 'product-blush-pressed-broken', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'FACE 제품 호버·갤러리', alt: '깨진 로즈 블러셔 팬 클로즈업', ...U('1609126785261-f3d484e75a31', 'o1AnxGd6QHI', 'melanfolia', 'melanfolia') },
   { folder: 'products', name: 'product-palette-neon', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'EYE 제품 메인', alt: '빨강·노랑·파랑 네온 아이섀도 팔레트', ...U('1581273154768-0a9a16887d2a', '_Y3IuVbPpmU', 'Alexander Grey', 'sharonmccutcheon') },
   { folder: 'products', name: 'product-pigment-shimmer', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'EYE 제품 호버·갤러리', alt: '쉬머 아이섀도 팬 매크로', ...U('1533562389935-457b1ae48a39', 'l3fh8RDxCvA', 'Siora Photography', 'siora18') },
-  { folder: 'products', name: 'product-mascara-magenta', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'EYE 제품 메인', alt: '마젠타 배경 위에 놓인 핑크 마스카라와 브러시', ...P('3373728', 'shiny-diamond', 'Shiny Diamond') },
+  { folder: 'products', name: 'product-mascara-magenta', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'EYE 제품 메인', alt: '마젠타 배경 위에 놓인 핑크 마스카라와 브러시', hue: 10, ...P('3373728', 'shiny-diamond', 'Shiny Diamond') },
   { folder: 'products', name: 'product-mascara-yellow', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'EYE 제품 메인', alt: '노란 배경 위 노란 마스카라', ...P('3373722', 'shiny-diamond', 'Shiny Diamond') },
   { folder: 'products', name: 'product-mascara-cyan', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'EYE 제품 메인', alt: '하늘색 배경 위 파란 마스카라', ...P('3373731', 'shiny-diamond', 'Shiny Diamond') },
   { folder: 'products', name: 'product-mascara-pink-tube', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'EYE 제품 호버·갤러리', alt: '진분홍 배경 위에 비스듬히 놓인 핑크 마스카라', ...P('3373725', 'shiny-diamond', 'Shiny Diamond') },
@@ -171,12 +172,12 @@ export const IMAGES = [
   { folder: 'backgrounds', name: 'bg-pink-silk-blur', category: 'Abstract Background', presets: ['wide'], pages: ['Product Detail'], slot: 'Texture & how to wear 배경', alt: '', decorative: true, ...U('1614283442134-5c7e667b3b55', 'np9y2RMA8_U', 'Solen Feyissa', 'solenfeyissa') },
   { folder: 'backgrounds', name: 'bg-pink-arch-stage', category: 'Abstract Background', presets: ['wide', 'portrait'], pages: ['Collection'], slot: '컬렉션 스토리 셀 배경', alt: '', decorative: true, ...U('1664959784227-aa7178f85b20', 'FhKp4Y3Sh6U', 'Allison Saeng', 'allisonsaeng') },
   { folder: 'backgrounds', name: 'bg-orange-bubbles', category: 'Abstract Background', presets: ['wide'], pages: ['Collection'], slot: 'Heat Wave 컬렉션 배너', alt: '', decorative: true, ...U('1518842013791-b874be246c34', '4_hFxTsmaO4', 'Sharon Pittaway', 'sharonp') },
-  { folder: 'backgrounds', name: 'bg-orange-liquid', category: 'Abstract Background', presets: ['wide'], pages: ['Home'], slot: '오렌지 섹션 배경', alt: '', decorative: true, ...U('1613216512748-39895e7e9675', 'Hk-YgKzxYhY', 'FlyD', 'flyd2069') },
+  { folder: 'backgrounds', name: 'bg-orange-liquid', category: 'Abstract Background', presets: ['wide'], pages: ['Home'], slot: '오렌지 섹션 배경', alt: '', decorative: true, hue: -14, ...U('1613216512748-39895e7e9675', 'Hk-YgKzxYhY', 'FlyD', 'flyd2069') },
   { folder: 'backgrounds', name: 'bg-violet-gold-glass', category: 'Abstract Background', presets: ['wide'], pages: ['Collection'], slot: 'Pink Noise 컬렉션 배너', alt: '', decorative: true, ...U('1633855776401-2332a1aaf22c', 'JbmpWY41rLg', 'Ferhat Deniz Fors', 'ferhat') },
 
   // ───────── collections/ · 컬렉션 커버(Campaign Gallery) + Category Thumbnail
   { folder: 'collections', name: 'collection-chrome-lacquer', category: 'Campaign Gallery', presets: ['portrait', 'wide'], pages: ['Home', 'Collection'], slot: 'Chrome Lacquer 커버', alt: '공중에 뭉쳐 흘러내리는 푸른빛 크롬 액체', ...U('1759047770373-ac478dcc2d3c', 'ES-a9gkP6kM', 'Nigel Hoare', 'dementedpixel') },
-  { folder: 'collections', name: 'collection-heat-wave', category: 'Campaign Gallery', presets: ['portrait', 'wide'], pages: ['Home', 'Collection'], slot: 'Heat Wave 커버', alt: '빨간 니트를 입고 오렌지 조각으로 눈을 가린 모델', ...U('1540331547168-8b63109225b7', '8A7fD6Y5VF8', 'Noah Buscher', 'noahbuscher') },
+  { folder: 'collections', name: 'collection-heat-wave', category: 'Campaign Gallery', presets: ['portrait', 'wide', 'tall'], pages: ['Home', 'Collection'], slot: 'Heat Wave 커버', alt: '빨간 니트를 입고 오렌지 조각으로 눈을 가린 모델', ...U('1540331547168-8b63109225b7', '8A7fD6Y5VF8', 'Noah Buscher', 'noahbuscher') },
   { folder: 'collections', name: 'collection-pink-noise', category: 'Campaign Gallery', presets: ['portrait', 'wide'], pages: ['Home', 'Collection'], slot: 'Pink Noise 커버', alt: '꽃 머리장식과 핑크 페인트로 얼굴을 꾸민 모델', ...U('1768251708485-a5225b02f698', 'OI8m1KhKyJg', 'IRIS AVI', 'irisavi') },
   { folder: 'collections', name: 'collection-liquid-metal', category: 'Campaign Gallery', presets: ['portrait', 'wide'], pages: ['Home', 'Collection'], slot: 'Liquid Metal 커버', alt: '물결치는 크롬 금속 패턴', ...U('1784784760818-a014040d9003', 'SNzm6GXVdz0', 'Rick Rothenberg', 'rick_rothenberg') },
   { folder: 'collections', name: 'category-lip', category: 'Category Thumbnail', presets: ['thumb'], pages: ['Collection', 'Home'], slot: 'LIP 카테고리 버튼', alt: '핑크 립을 바른 입술 클로즈업', ...U('1498706045548-6239e299361c', '9pzoT_1nIZU', 'ian dooley', 'sadswim') },

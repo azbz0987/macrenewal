@@ -3,7 +3,7 @@
 > 자동 생성 파일 — `node scripts/image-doc.mjs`. 원본 목록은 `scripts/image-sources.mjs`.
 > 시각 검수 페이지: `docs/image-library.html` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
-- 총 **111장** · 출력 파일 **820개** (AVIF + WebP, 크롭·폭별)
+- 총 **111장** · 출력 파일 **826개** (AVIF + WebP, 크롭·폭별)
 - 출처: Unsplash 84장 · Pexels 27장
 - 라이선스 주의 0장 (실존 브랜드 로고 노출)
 
@@ -23,7 +23,7 @@
 
 | 파일명 | 용도·사용 위치 | 비율(크롭) | 적용 페이지 | Alt | 출처 | 라이선스 |
 |---|---|---|---|---|---|---|
-| `hero/hero-home-blue-glitter` | Hero 캠페인 메인 | hero-desktop 16/9<br>hero-mobile 4/5 | Home | 하늘색 배경, 바람에 머리카락을 날리며 눈가에 파란 글리터를 붙인 모델 | [Unsplash](https://unsplash.com/photos/uBFSAiw-LB8) · ola szkolda | ✅ Unsplash License |
+| `hero/hero-home-pink-flowers` | Hero 캠페인 메인 | hero-desktop 16/9<br>hero-mobile 4/5 | Home | 핫핑크 배경, 꽃 장식을 쓰고 얼굴에 오렌지 페인트와 글리터를 흘린 모델 | [Unsplash](https://unsplash.com/photos/OI8m1KhKyJg) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-collection-glossy-lips` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Collection | 윤기 나는 글로스를 바른 입술 클로즈업 | [Unsplash](https://unsplash.com/photos/LrXd_-dgwbk) · Michał Bińkiewicz | ✅ Unsplash License |
 | `hero/hero-editorial-pink-glitter-face` | Cover story 풀스크린 | hero-desktop 16/9<br>hero-mobile 4/5 | Editorial | 어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델 | [Unsplash](https://unsplash.com/photos/rLtI9xhA4KM) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-lab-violet-ring-light` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Beauty Lab | 보라색 원형 조명 앞에 앉은 모델 | [Unsplash](https://unsplash.com/photos/RXKNSPLrYFk) · NIKITA SHIROKOV | ✅ Unsplash License |
@@ -162,7 +162,7 @@
 | `models/model-pink-wig-flowers` | 캠페인 아카이브 | tall 2/3 | About | 꽃 장식과 핑크 가발, 밝은 옷차림으로 장난스럽게 포즈를 취한 모델 | [Unsplash](https://unsplash.com/photos/K8A2x87URPI) · IRIS AVI | ✅ Unsplash License |
 | `models/model-red-room` | 캠페인 아카이브 | tall 2/3 | About | 빨간 배경, 데님 차림으로 은색 풍선 사이에 앉은 모델 | [Unsplash](https://unsplash.com/photos/JGWEVM4eA10) · Brooke Balentine | ✅ Unsplash License |
 | `collections/collection-chrome-lacquer` | Chrome Lacquer 커버 | portrait 4/5<br>wide 16/9 | Home, Collection | 공중에 뭉쳐 흘러내리는 푸른빛 크롬 액체 | [Unsplash](https://unsplash.com/photos/ES-a9gkP6kM) · Nigel Hoare | ✅ Unsplash License |
-| `collections/collection-heat-wave` | Heat Wave 커버 | portrait 4/5<br>wide 16/9 | Home, Collection | 빨간 니트를 입고 오렌지 조각으로 눈을 가린 모델 | [Unsplash](https://unsplash.com/photos/8A7fD6Y5VF8) · Noah Buscher | ✅ Unsplash License |
+| `collections/collection-heat-wave` | Heat Wave 커버 | portrait 4/5<br>wide 16/9<br>tall 2/3 | Home, Collection | 빨간 니트를 입고 오렌지 조각으로 눈을 가린 모델 | [Unsplash](https://unsplash.com/photos/8A7fD6Y5VF8) · Noah Buscher | ✅ Unsplash License |
 | `collections/collection-pink-noise` | Pink Noise 커버 | portrait 4/5<br>wide 16/9 | Home, Collection | 꽃 머리장식과 핑크 페인트로 얼굴을 꾸민 모델 | [Unsplash](https://unsplash.com/photos/OI8m1KhKyJg) · IRIS AVI | ✅ Unsplash License |
 | `collections/collection-liquid-metal` | Liquid Metal 커버 | portrait 4/5<br>wide 16/9 | Home, Collection | 물결치는 크롬 금속 패턴 | [Unsplash](https://unsplash.com/photos/SNzm6GXVdz0) · Rick Rothenberg | ✅ Unsplash License |
 
