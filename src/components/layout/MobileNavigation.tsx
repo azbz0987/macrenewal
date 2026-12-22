@@ -81,7 +81,7 @@ function Panel({ id, onClose }: { id: string; onClose: () => void }) {
                   )
                 }
               >
-                <span className="t-num font-heading text-sm font-semibold text-chrome">0{i + 1}</span>
+                <span className="t-num font-heading text-[1.0625rem] font-semibold text-chrome">0{i + 1}</span>
                 {item.label}
               </NavLink>
             </motion.li>
