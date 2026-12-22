@@ -1,19 +1,19 @@
 {
-  "hero-home-pink-flowers": {
-    "name": "hero-home-pink-flowers",
+  "hero-home-floral-coral": {
+    "name": "hero-home-floral-coral",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 캠페인 메인",
-    "alt": "핫핑크 배경, 꽃 장식을 쓰고 얼굴에 오렌지 페인트와 글리터를 흘린 모델",
+    "alt": "연핑크 배경, 눈가에 꽃을 장식하고 코랄 블러셔와 립글로스를 바른 채 눈을 감은 모델",
     "decorative": false,
     "caution": null,
-    "placeholder": "#f858a8",
+    "placeholder": "#f8b8d8",
     "original": {
-      "width": 3840,
-      "height": 2560
+      "width": 5146,
+      "height": 2914
     },
     "variants": {
       "hero-desktop": {
@@ -22,20 +22,20 @@
           {
             "w": 960,
             "h": 540,
-            "avif": "/assets/images/hero/hero-home-pink-flowers-hero-desktop-960.avif",
-            "webp": "/assets/images/hero/hero-home-pink-flowers-hero-desktop-960.webp"
+            "avif": "/assets/images/hero/hero-home-floral-coral-hero-desktop-960.avif",
+            "webp": "/assets/images/hero/hero-home-floral-coral-hero-desktop-960.webp"
           },
           {
             "w": 1600,
             "h": 900,
-            "avif": "/assets/images/hero/hero-home-pink-flowers-hero-desktop-1600.avif",
-            "webp": "/assets/images/hero/hero-home-pink-flowers-hero-desktop-1600.webp"
+            "avif": "/assets/images/hero/hero-home-floral-coral-hero-desktop-1600.avif",
+            "webp": "/assets/images/hero/hero-home-floral-coral-hero-desktop-1600.webp"
           },
           {
             "w": 2400,
             "h": 1350,
-            "avif": "/assets/images/hero/hero-home-pink-flowers-hero-desktop-2400.avif",
-            "webp": "/assets/images/hero/hero-home-pink-flowers-hero-desktop-2400.webp"
+            "avif": "/assets/images/hero/hero-home-floral-coral-hero-desktop-2400.avif",
+            "webp": "/assets/images/hero/hero-home-floral-coral-hero-desktop-2400.webp"
           }
         ]
       },
@@ -45,31 +45,31 @@
           {
             "w": 480,
             "h": 600,
-            "avif": "/assets/images/hero/hero-home-pink-flowers-hero-mobile-480.avif",
-            "webp": "/assets/images/hero/hero-home-pink-flowers-hero-mobile-480.webp"
+            "avif": "/assets/images/hero/hero-home-floral-coral-hero-mobile-480.avif",
+            "webp": "/assets/images/hero/hero-home-floral-coral-hero-mobile-480.webp"
           },
           {
             "w": 828,
             "h": 1035,
-            "avif": "/assets/images/hero/hero-home-pink-flowers-hero-mobile-828.avif",
-            "webp": "/assets/images/hero/hero-home-pink-flowers-hero-mobile-828.webp"
+            "avif": "/assets/images/hero/hero-home-floral-coral-hero-mobile-828.avif",
+            "webp": "/assets/images/hero/hero-home-floral-coral-hero-mobile-828.webp"
           },
           {
             "w": 1080,
             "h": 1350,
-            "avif": "/assets/images/hero/hero-home-pink-flowers-hero-mobile-1080.avif",
-            "webp": "/assets/images/hero/hero-home-pink-flowers-hero-mobile-1080.webp"
+            "avif": "/assets/images/hero/hero-home-floral-coral-hero-mobile-1080.avif",
+            "webp": "/assets/images/hero/hero-home-floral-coral-hero-mobile-1080.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/OI8m1KhKyJg",
-      "author": "IRIS AVI",
-      "profile": "https://unsplash.com/@irisavi",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/13720024/",
+      "author": "Đặng Nhật",
+      "profile": "https://www.pexels.com/@d-ng-nh-t-262758705",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
     }
   },
   "hero-collection-glossy-lips": {

@@ -23,7 +23,7 @@ const exists = (p) => access(p).then(() => true, () => false)
 
 function downloadUrl(img) {
   if (img.provider === 'Unsplash') return `${img.src}?w=${img.width ?? 2560}&fit=max&q=90&fm=jpg`
-  return `${img.src}?auto=compress&cs=tinysrgb&w=2560`
+  return `${img.src}?auto=compress&cs=tinysrgb&w=${img.width ?? 2560}`
 }
 
 async function fetchOriginal(img) {
@@ -44,6 +44,20 @@ async function build(img) {
     if (img.flip) edit = edit.flop()
     if (img.hue) edit = edit.modulate({ hue: img.hue })
     original = await edit.jpeg({ quality: 95 }).toBuffer()
+  }
+  if (img.extend) {
+    const m = await sharp(original).metadata()
+    const topped = await sharp(original)
+      .extend({ top: Math.round((img.extend.top ?? 0) * m.height), extendWith: 'copy' })
+      .toBuffer()
+    original = await sharp(topped)
+      .extend({
+        left: Math.round((img.extend.left ?? 0) * m.width),
+        bottom: Math.round((img.extend.bottom ?? 0) * m.height),
+        extendWith: 'mirror',
+      })
+      .jpeg({ quality: 95 })
+      .toBuffer()
   }
   const meta = await sharp(original).metadata()
   const { dominant } = await sharp(original).stats()

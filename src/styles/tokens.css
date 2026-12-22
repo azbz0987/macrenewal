@@ -14,7 +14,8 @@
   --gl-soft-pink: #ffd6e7;     /* Support · 섹션 리듬용 */
   --gl-light-gray: #f2f2f2;    /* Support · 구획 */
   --gl-pink-ink: #d4006a;      /* A11y · 흰 배경 위 작은 핑크 텍스트 (5.2:1) */
-  --gl-gray-ink: #4a4a52;      /* A11y · 흰 배경 위 보조 텍스트 (8.8:1) */
+  --gl-gray-ink: #26262b;      /* 흰 배경 위 보조 텍스트 (15:1) */
+  --gl-pink-button: #e0107a;   /* A11y · 흰 글자를 올리는 버튼 전용 핑크 (4.6:1) */
   --gl-orange-deep: #f04a24;   /* Active (검정 글자 5.1:1) */
   --gl-graphite: #1c1c1f;      /* 다크 서피스 */
   --gl-line: #d9d9df;
@@ -44,11 +45,11 @@
   --overlay: rgb(17 17 17 / 0.72);
 
   /* Primary button (surface별로 재정의) */
-  --btn-bg: var(--gl-pink);
-  --btn-fg: var(--gl-black);
-  --btn-hover-bg: var(--gl-orange);
-  --btn-hover-fg: var(--gl-black);
-  --btn-active-bg: var(--gl-orange-deep);
+  --btn-bg: var(--gl-pink-button);
+  --btn-fg: var(--gl-white);
+  --btn-hover-bg: var(--gl-black);
+  --btn-hover-fg: var(--gl-white);
+  --btn-active-bg: var(--gl-pink-ink);
 
   /* ---------- Chrome material ---------- */
   --chrome-gradient: linear-gradient(135deg, #f6f6f9 0%, #a7a7b2 42%, #eeeef2 58%, #8d8d99 100%);
@@ -118,10 +119,11 @@
 /* ---------- Surfaces: 섹션 배경 전략 ---------- */
 [data-surface='dark'] {
   --bg: var(--gl-black); --surface: var(--gl-graphite); --surface-raised: var(--gl-graphite);
-  --fg: var(--gl-white); --fg-muted: #dcdce2; --fg-inverse: var(--gl-black);
+  --fg: var(--gl-white); --fg-muted: #f2f2f5; --fg-inverse: var(--gl-black);
   --accent: var(--gl-pink); --accent-fg: var(--gl-pink);
   --border: var(--gl-line-dark); --border-strong: var(--gl-white);
   --hover-surface: var(--gl-graphite); --disabled: #2a2a2e; --disabled-fg: #6b6b73;
+  --btn-hover-bg: var(--gl-white); --btn-hover-fg: var(--gl-black);
 }
 [data-surface='pink'] {
   --bg: var(--gl-pink); --surface: var(--gl-white); --surface-raised: var(--gl-white);
@@ -141,7 +143,7 @@
 }
 [data-surface='soft'] {
   --bg: var(--gl-soft-pink); --surface: var(--gl-white); --surface-raised: var(--gl-white);
-  --fg-muted: #3f3f46; --accent-fg: #b0005a;
+  --fg-muted: #26262b; --accent-fg: #b0005a;
   --border: rgb(17 17 17 / 0.16); --hover-surface: var(--gl-white);
 }
 [data-surface='gray'] { --bg: var(--gl-light-gray); --surface: var(--gl-white); }

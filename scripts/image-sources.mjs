@@ -53,12 +53,13 @@ const P = (id, handle, name) => ({
 /**
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
  * flip: 좌우 반전 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
+ * extend: { top, left, bottom } 단색에 가까운 배경을 이어 붙여(위는 가장자리 색, 나머지는 거울) 여백을 넓힘 (원본 대비 비율, 반전 후·crop 전)
  * crop: 프리셋별 (반전 후 기준) 구도 직접 지정 { x, y, w } (원본 대비 비율) · width: 내려받을 원본 폭 (기본 2560)
  * focal: sharp 크롭 기준. 없으면 'attention'(시선 집중 영역 자동 감지)
  */
 export const IMAGES = [
   // ───────── hero/ · Hero Campaign (페이지별 1장, 가로·세로 2종 크롭)
-  { folder: 'hero', name: 'hero-home-pink-flowers', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '핫핑크 배경, 꽃 장식을 쓰고 얼굴에 오렌지 페인트와 글리터를 흘린 모델', width: 3840, flip: true, hue: 8, crop: { 'hero-desktop': { x: 0, y: 0.08, w: 1 }, 'hero-mobile': { x: 0.5, y: 0, w: 0.46 } }, ...U('1768251708485-a5225b02f698', 'OI8m1KhKyJg', 'IRIS AVI', 'irisavi') },
+  { folder: 'hero', name: 'hero-home-floral-coral', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '연핑크 배경, 눈가에 꽃을 장식하고 코랄 블러셔와 립글로스를 바른 채 눈을 감은 모델', width: 3840, flip: true, extend: { top: 0.09, left: 0.34, bottom: 0.09 }, crop: { 'hero-desktop': { x: 0, y: 0, w: 1 }, 'hero-mobile': { x: 0.475, y: 0, w: 0.405 } }, ...P(13720024, 'd-ng-nh-t-262758705', 'Đặng Nhật') },
   { folder: 'hero', name: 'hero-collection-glossy-lips', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Collection'], slot: 'Hero 배경', alt: '윤기 나는 글로스를 바른 입술 클로즈업', ...U('1666594171486-858f82f5b191', 'LrXd_-dgwbk', 'Michał Bińkiewicz', 'binkievitz') },
   { folder: 'hero', name: 'hero-editorial-pink-glitter-face', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Editorial'], slot: 'Cover story 풀스크린', alt: '어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델', ...U('1792695418164-226d8f6390e1', 'rLtI9xhA4KM', 'IRIS AVI', 'irisavi') },
   { folder: 'hero', name: 'hero-lab-violet-ring-light', focal: { 'hero-desktop': 'north' }, category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Beauty Lab'], slot: 'Hero 배경', alt: '보라색 원형 조명 앞에 앉은 모델', ...U('1714409847432-fcdbe166e6ba', 'RXKNSPLrYFk', 'NIKITA SHIROKOV', 'shirokov') },

@@ -19,7 +19,7 @@ export const router = createBrowserRouter([
   {
     element: <RootLayout />,
     children: [
-      { path: '/', element: <Home />, handle: dark },
+      { path: '/', element: <Home /> },
       { path: '/styleguide', element: withSuspense(<Styleguide />), handle: dark },
       { path: '/collection', element: <ComingSoon page="Collection" />, handle: dark },
       { path: '/collection/:slug', element: <ComingSoon page="Product detail" />, handle: dark },

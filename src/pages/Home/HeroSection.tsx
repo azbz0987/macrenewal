@@ -6,11 +6,11 @@ import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-home-pink-flowers', 'hero-desktop', { focal: '62% 50%', mobile: 'hero-mobile' })
+const CAMPAIGN = getImage('hero-home-floral-coral', 'hero-desktop', { focal: '66% 0%', mobile: 'hero-mobile' })
 
 /**
  * 캠페인 히어로
- * - Laptop+: 풀스크린 이미지. 왼쪽 핑크 여백에 카피, 하단에 화면 폭 GLOSSY
+ * - Laptop+: 풀스크린 이미지. 왼쪽 연핑크 여백에 카피, 하단에 화면 폭 GLOSSY
  * - 그 이하: 세로 크롭 이미지 → 경계에 걸친 GLOSSY → 오렌지 카피 블록
  */
 export function HeroSection() {
@@ -74,7 +74,7 @@ export function HeroSection() {
 
   return (
     <section ref={ref} data-surface="orange" className="relative overflow-hidden lg:h-svh lg:min-h-[36rem]">
-      <div data-hero-mask className="relative h-[62svh] min-h-[22rem] overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
+      <div data-hero-mask className="relative h-[62svh] min-h-[22rem] overflow-hidden md:h-[74svh] lg:absolute lg:inset-0 lg:h-auto">
         <div data-hero-mouse className="absolute -inset-[3%]">
           <div data-hero-zoom className="size-full">
             <div data-hero-img className="size-full">
@@ -82,7 +82,11 @@ export function HeroSection() {
             </div>
           </div>
         </div>
-        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-ink/60 to-transparent" />
+        {/* 흰 의상 위에서도 흰 GLOSSY가 읽히도록 아래쪽을 오렌지로 물들임 */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0 h-[38%] bg-gradient-to-t from-orange via-orange/65 to-transparent lg:h-[54%]"
+        />
       </div>
 
       <h1

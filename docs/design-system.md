@@ -42,7 +42,7 @@ src/
 ### 원시 토큰
 | Token | Hex | 역할 |
 |---|---|---|
-| `--gl-pink` | #FF2D8D | Primary · 키 비주얼, 버튼 |
+| `--gl-pink` | #FF2D8D | Primary · 키 비주얼 |
 | `--gl-orange` | #FF5B35 | Primary · 호버, 임팩트 섹션 |
 | `--gl-chrome` | #C8C8D0 | Secondary · 배지, 장식 |
 | `--gl-black` | #111111 | Secondary · 텍스트, 다크 섹션 |
@@ -50,7 +50,8 @@ src/
 | `--gl-soft-pink` | #FFD6E7 | 섹션 리듬 |
 | `--gl-light-gray` | #F2F2F2 | 구획, 서피스 |
 | `--gl-pink-ink` | #D4006A | 흰 배경 위 작은 핑크 텍스트 (5.2:1) |
-| `--gl-gray-ink` | #4A4A52 | 흰 배경 위 보조 텍스트 (8.8:1) |
+| `--gl-gray-ink` | #26262B | 흰 배경 위 보조 텍스트 (15:1) |
+| `--gl-pink-button` | #E0107A | 흰 글자를 올리는 버튼 전용 핑크 (4.6:1) |
 
 ### 시맨틱 토큰 (Light 기준)
 | 이름 | 변수 | Tailwind | 값 |
@@ -58,7 +59,7 @@ src/
 | Background | `--bg` | `bg-bg` | #FFFFFF |
 | Surface | `--surface` | `bg-surface` | #F2F2F2 |
 | Text Primary | `--fg` | `text-fg` | #111111 |
-| Text Secondary | `--fg-muted` | `text-fg-muted` | #4A4A52 |
+| Text Secondary | `--fg-muted` | `text-fg-muted` | #26262B |
 | Accent text | `--accent-fg` | `text-accent-fg` | #D4006A |
 | Border | `--border` | `border-line` | #D9D9DF |
 | Border strong | `--border-strong` | `border-line-strong` | #111111 |
@@ -170,7 +171,7 @@ Tailwind 기본 `sm`, `2xl`은 비활성화.
 
 | 요소 | Hover | Active | Focus | 시간 |
 |---|---|---|---|---|
-| Primary button | 핑크 → 오렌지 + Gloss Sweep | Active 색 + scale 0.97 | 3px 링, offset 3 | 300ms / sweep 600ms |
+| Primary button | 버튼 핑크 → 검정 + Gloss Sweep | Active 색 + scale 0.97 | 3px 링, offset 3 | 300ms / sweep 600ms |
 | Secondary button | 배경·글자 반전 | scale 0.97 | 동일 | 300ms |
 | Text link | 밑줄 드로잉 + Accent 색 | — | 밑줄 고정 + 링 | 300ms |
 | Card | 이미지 교체 + 1.04 확대 + 셰이드 칩 | — | 카드 전체 링 | 300/600ms |

@@ -15,7 +15,7 @@ export function FeaturedCollectionSection() {
   const [product, setProduct] = useState<ProductDetail | null>(null)
 
   return (
-    <section data-surface="soft" aria-labelledby="featured-title" className="section">
+    <section data-surface="light" aria-labelledby="featured-title" className="section">
       <div className="container-gl grid-12 gap-y-12">
         <div className="grid content-start gap-12 lg:col-span-7! lg:gap-20">
           <div className="grid gap-8 lg:pr-[14%]">
