@@ -15,7 +15,7 @@ type SmartImageProps = {
  * - width/height로 비율 확보 → CLS 방지
  * - focal → object-position
  * - avif/webp srcset이 있으면 <picture>로 출력, mobile이 있으면 1024px 미만에서 별도 크롭 사용
- * - 로딩 실패 시 브랜드 대체 이미지 (크롬 G 모노그램)
+ * - 로딩 실패 시 브랜드 대체 이미지 (크롬 M 모노그램)
  */
 export function SmartImage({ image, className, priority, sizes }: SmartImageProps) {
   const [failed, setFailed] = useState(false)
@@ -28,7 +28,7 @@ export function SmartImage({ image, className, priority, sizes }: SmartImageProp
         className={cn('grid size-full place-items-center bg-soft', className)}
       >
         <span aria-hidden="true" className="chrome grid size-16 place-items-center rounded-full font-display text-4xl text-ink">
-          G
+          M
         </span>
       </div>
     )

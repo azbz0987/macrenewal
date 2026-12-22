@@ -13,7 +13,7 @@ export function ComingSoon({ page, notFound }: ComingSoonProps) {
   const query = Array.from(params.entries())
 
   useEffect(() => {
-    document.title = `${page} — GLOSSY`
+    document.title = `${page} — MAC Redesign`
   }, [page])
 
   return (

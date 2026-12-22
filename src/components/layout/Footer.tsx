@@ -1,7 +1,7 @@
 import { BRAND, CONTACT_EMAIL, NAV_ITEMS, SOCIAL_LINKS } from '@/data/site'
 import { TextLink } from '@/components/ui/TextLink'
 
-/** 공통 푸터: 메뉴 · SNS · 연락처 · 화면 폭 워드마크 · 가상 브랜드 표기 */
+/** 공통 푸터: 메뉴 · SNS · 연락처 · 화면 폭 워드마크 · 비공식 작업 표기 */
 export function Footer() {
   const year = new Date().getFullYear()
 
@@ -44,14 +44,14 @@ export function Footer() {
 
       <p
         aria-hidden="true"
-        className="mt-[var(--section-y-sm)] select-none text-center font-display text-[25vw] leading-[0.78] tracking-[-0.01em] text-paper"
+        className="mt-[var(--section-y-sm)] select-none text-center font-display text-[46vw] leading-[0.78] tracking-[-0.01em] text-paper"
       >
-        GL<span className="text-pink">O</span>SSY
+        M<span className="text-pink">A</span>C
       </p>
 
       <div className="container-gl flex flex-wrap justify-between gap-3 border-t border-line py-6">
         <p className="t-caption">
-          © <span className="t-num">{year}</span> GLOSSY
+          © <span className="t-num">{year}</span> MAC Redesign
         </p>
         <p className="t-caption">{BRAND.disclaimer}</p>
       </div>

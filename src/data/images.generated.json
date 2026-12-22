@@ -1,54 +1,4 @@
 {
-  "hero-home-wet-gloss": {
-    "name": "hero-home-wet-gloss",
-    "folder": "hero",
-    "category": "Hero Campaign",
-    "pages": [
-      "Home"
-    ],
-    "slot": "Hero 캠페인 메인",
-    "alt": "핑크와 오렌지 조명 앞, 젖은 웨이브 헤어에 메탈릭 핑크 섀도와 글로시한 립을 한 모델",
-    "decorative": false,
-    "caution": "원작자·라이선스 미확인",
-    "placeholder": "#780828",
-    "original": {
-      "width": 1125,
-      "height": 2125
-    },
-    "variants": {
-      "hero-poster": {
-        "ratio": "9/17",
-        "files": [
-          {
-            "w": 480,
-            "h": 907,
-            "avif": "/assets/images/hero/hero-home-wet-gloss-hero-poster-480.avif",
-            "webp": "/assets/images/hero/hero-home-wet-gloss-hero-poster-480.webp"
-          },
-          {
-            "w": 800,
-            "h": 1511,
-            "avif": "/assets/images/hero/hero-home-wet-gloss-hero-poster-800.avif",
-            "webp": "/assets/images/hero/hero-home-wet-gloss-hero-poster-800.webp"
-          },
-          {
-            "w": 1125,
-            "h": 2125,
-            "avif": "/assets/images/hero/hero-home-wet-gloss-hero-poster-1125.avif",
-            "webp": "/assets/images/hero/hero-home-wet-gloss-hero-poster-1125.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Pinterest",
-      "page": null,
-      "author": "미확인",
-      "profile": null,
-      "license": "미확인",
-      "licenseUrl": null
-    }
-  },
   "hero-home-glossy-glow": {
     "name": "hero-home-glossy-glow",
     "folder": "hero",
@@ -6773,6 +6723,713 @@
       "profile": "https://unsplash.com/@willythewizard",
       "license": "Unsplash License",
       "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-petals": {
+    "name": "mac-lipstick-petals",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "꽃잎 사이에 선 MAC 레드 립스틱과 검은 뚜껑",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#080808",
+    "original": {
+      "width": 3647,
+      "height": 2431
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/products/mac-lipstick-petals-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-lipstick-petals-tall-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/products/mac-lipstick-petals-tall-1200.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-closeup": {
+    "name": "mac-lipstick-closeup",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 호버",
+    "alt": "MAC 레드 립스틱 클로즈업",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#180808",
+    "original": {
+      "width": 5000,
+      "height": 3334
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-lipstick-closeup-square-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-closeup-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-lipstick-closeup-square-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-closeup-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-lipstick-closeup-square-1200.avif",
+            "webp": "/assets/images/products/mac-lipstick-closeup-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/y6440BymShk",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-diagonal": {
+    "name": "mac-lipstick-diagonal",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "LIP 제품 메인",
+    "alt": "검정과 빨강 배경 위에 선 MAC 레드 립스틱",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#080808",
+    "original": {
+      "width": 4875,
+      "height": 3250
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-product-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-product-720.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-product-1080.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-powder-compact": {
+    "name": "mac-powder-compact",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "핑크 배경 위에 열어 둔 파우더 콤팩트",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#c85888",
+    "original": {
+      "width": 4755,
+      "height": 3387
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-powder-compact-product-400.avif",
+            "webp": "/assets/images/products/mac-powder-compact-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-powder-compact-product-720.avif",
+            "webp": "/assets/images/products/mac-powder-compact-product-720.webp"
+          },
+          {
+            "w": 998,
+            "h": 1331,
+            "avif": "/assets/images/products/mac-powder-compact-product-998.avif",
+            "webp": "/assets/images/products/mac-powder-compact-product-998.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
+      "author": "@nickelinanoel",
+      "profile": "https://unsplash.com/@nickelinanoel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-studio-fix-lid": {
+    "name": "mac-studio-fix-lid",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 호버",
+    "alt": "Studio Fix 로고가 보이는 MAC 콤팩트와 브러시",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#181818",
+    "original": {
+      "width": 4000,
+      "height": 6000
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-studio-fix-lid-product-400.avif",
+            "webp": "/assets/images/products/mac-studio-fix-lid-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-studio-fix-lid-product-720.avif",
+            "webp": "/assets/images/products/mac-studio-fix-lid-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-studio-fix-lid-product-1080.avif",
+            "webp": "/assets/images/products/mac-studio-fix-lid-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/EsnIpeoIU1U",
+      "author": "@luwadlinbosman",
+      "profile": "https://unsplash.com/@luwadlinbosman",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-foundation-bottle": {
+    "name": "mac-foundation-bottle",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "핑크 배경 위에 놓인 MAC Studio Fix Fluid 병",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#c85888",
+    "original": {
+      "width": 4755,
+      "height": 3387
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-foundation-bottle-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-bottle-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-foundation-bottle-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-bottle-square-800.webp"
+          },
+          {
+            "w": 946,
+            "h": 946,
+            "avif": "/assets/images/products/mac-foundation-bottle-square-946.avif",
+            "webp": "/assets/images/products/mac-foundation-bottle-square-946.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
+      "author": "@nickelinanoel",
+      "profile": "https://unsplash.com/@nickelinanoel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-skinfinish-pink": {
+    "name": "mac-skinfinish-pink",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "FACE 제품 메인",
+    "alt": "핑크 마블 펄이 담긴 MAC 콤팩트",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#c85888",
+    "original": {
+      "width": 4755,
+      "height": 3387
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-skinfinish-pink-square-400.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-skinfinish-pink-square-800.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-square-800.webp"
+          },
+          {
+            "w": 808,
+            "h": 808,
+            "avif": "/assets/images/products/mac-skinfinish-pink-square-808.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-square-808.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
+      "author": "@nickelinanoel",
+      "profile": "https://unsplash.com/@nickelinanoel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "hero-mac-red-lip": {
+    "name": "hero-mac-red-lip",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [
+      "Home"
+    ],
+    "slot": "Hero 메인",
+    "alt": "굵은 블랙 윙 아이라인과 레드 립을 한 채 턱을 괸 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "transparent",
+    "original": {
+      "width": 3000,
+      "height": 2000
+    },
+    "variants": {
+      "hero-cutout": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 960,
+            "h": 640,
+            "avif": "/assets/images/hero/hero-mac-red-lip-hero-cutout-960.avif",
+            "webp": "/assets/images/hero/hero-mac-red-lip-hero-cutout-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 1067,
+            "avif": "/assets/images/hero/hero-mac-red-lip-hero-cutout-1600.avif",
+            "webp": "/assets/images/hero/hero-mac-red-lip-hero-cutout-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1600,
+            "avif": "/assets/images/hero/hero-mac-red-lip-hero-cutout-2400.avif",
+            "webp": "/assets/images/hero/hero-mac-red-lip-hero-cutout-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/8005301/",
+      "author": "SHVETS production",
+      "profile": "https://www.pexels.com/@shvets-production",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "editorial-wet-pink-lips": {
+    "name": "editorial-wet-pink-lips",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "물방울이 맺힌 피부와 글로시한 핑크 립",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-wet-pink-lips-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-wet-pink-lips-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-wet-pink-lips-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-wet-pink-lips-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-wet-pink-lips-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-wet-pink-lips-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/15579990/",
+      "author": "Mohammadreza Babaei",
+      "profile": "https://www.pexels.com/@mohammadrezababaei",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "editorial-pink-lid-open": {
+    "name": "editorial-pink-lid-open",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "눈꼬리까지 올린 핫핑크 섀도 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-pink-lid-open-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-pink-lid-open-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-pink-lid-open-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-pink-lid-open-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-pink-lid-open-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-pink-lid-open-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/15579991/",
+      "author": "Mohammadreza Babaei",
+      "profile": "https://www.pexels.com/@mohammadrezababaei",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "editorial-red-lip-black-wing": {
+    "name": "editorial-red-lip-black-wing",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "블랙 아이라인과 레드 립을 한 얼굴 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#181818",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-red-lip-black-wing-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-red-lip-black-wing-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-red-lip-black-wing-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-red-lip-black-wing-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-red-lip-black-wing-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-red-lip-black-wing-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/8005246/",
+      "author": "SHVETS production",
+      "profile": "https://www.pexels.com/@shvets-production",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "model-red-lip-duo": {
+    "name": "model-red-lip-duo",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "TREND 01",
+    "alt": "빨간 배경 앞에서 얼굴을 맞댄 레드 립 모델 두 명",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#181818",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-red-lip-duo-tall-480.avif",
+            "webp": "/assets/images/models/model-red-lip-duo-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-red-lip-duo-tall-800.avif",
+            "webp": "/assets/images/models/model-red-lip-duo-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-red-lip-duo-tall-1200.avif",
+            "webp": "/assets/images/models/model-red-lip-duo-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/8005305/",
+      "author": "SHVETS production",
+      "profile": "https://www.pexels.com/@shvets-production",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "model-magenta-satin": {
+    "name": "model-magenta-satin",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "TREND 02",
+    "alt": "분홍 새틴 리본을 묶고 마젠타 립을 바른 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#180808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-magenta-satin-tall-480.avif",
+            "webp": "/assets/images/models/model-magenta-satin-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-magenta-satin-tall-800.avif",
+            "webp": "/assets/images/models/model-magenta-satin-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-magenta-satin-tall-1200.avif",
+            "webp": "/assets/images/models/model-magenta-satin-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/A7bg7xS5m_0",
+      "author": "Aurela Redenica",
+      "profile": "https://unsplash.com/@aureler",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "model-wet-pink-lid": {
+    "name": "model-wet-pink-lid",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "TREND 03",
+    "alt": "핫핑크 섀도에 물방울이 맺힌 피부 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-wet-pink-lid-tall-480.avif",
+            "webp": "/assets/images/models/model-wet-pink-lid-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-wet-pink-lid-tall-800.avif",
+            "webp": "/assets/images/models/model-wet-pink-lid-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-wet-pink-lid-tall-1200.avif",
+            "webp": "/assets/images/models/model-wet-pink-lid-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/15579990/",
+      "author": "Mohammadreza Babaei",
+      "profile": "https://www.pexels.com/@mohammadrezababaei",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
     }
   }
 }

@@ -9,8 +9,8 @@
 export const PRESETS = {
   'hero-desktop': { ratio: [16, 9], widths: [960, 1600, 2400] },
   'hero-mobile': { ratio: [4, 5], widths: [480, 828, 1080] },
+  'hero-cutout': { ratio: [3, 2], widths: [960, 1600, 2400] }, // 배경을 지운 히어로 인물
   'hero-split': { ratio: [4, 5], widths: [480, 828, 1200, 1800] }, // 화면을 반으로 나눈 히어로의 사진 쪽
-  'hero-poster': { ratio: [9, 17], widths: [480, 800, 1125] }, // 사진 전체를 보여 주는 세로 히어로
   portrait: { ratio: [4, 5], widths: [480, 800, 1200] }, // .ratio-portrait
   product: { ratio: [3, 4], widths: [400, 720, 1080] }, // .ratio-product
   tall: { ratio: [2, 3], widths: [480, 800, 1200] }, // .ratio-tall
@@ -67,6 +67,8 @@ const PINTEREST = {
 /**
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
  * flip: 좌우 반전 · saturate: 채도 배율 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
+ * vividPink: 핑크 배경만 채도 배율 (제품 색은 유지)
+ * vividKeep: vividPink를 적용하지 않을 영역(얼굴) · cutout: 단색 빨강 배경을 지워 투명 이미지로 만듦
  * extend.smoothTop: 인물 머리 위 배경만 부드럽게 늘림 (원본 높이 대비 비율)
  * extend: { top, left, bottom } 단색에 가까운 배경을 이어 붙여(위는 가장자리 색, 나머지는 거울) 여백을 넓힘 (원본 대비 비율, 반전 후·crop 전)
  * crop: 프리셋별 (반전 후 기준) 구도 직접 지정 { x, y, w } (원본 대비 비율) · width: 내려받을 원본 폭 (기본 2560)
@@ -74,7 +76,6 @@ const PINTEREST = {
  */
 export const IMAGES = [
   // ───────── hero/ · Hero Campaign (페이지별 1장, 가로·세로 2종 크롭)
-  { folder: 'hero', name: 'hero-home-wet-gloss', category: 'Hero Campaign', presets: ['hero-poster'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '핑크와 오렌지 조명 앞, 젖은 웨이브 헤어에 메탈릭 핑크 섀도와 글로시한 립을 한 모델', extend: { smoothTop: 0.0625 }, ...PINTEREST },
   { folder: 'hero', name: 'hero-home-glossy-glow', category: 'Hero Campaign', presets: ['hero-split'], pages: ['Home'], slot: '기사 커버 · Hero 예비 컷', alt: '젖은 듯 빛나는 핑크 아이섀도와 코랄 블러셔, 글로시한 입술을 한 모델의 얼굴 클로즈업', width: 3840, focal: 'centre', ...P(4691454, 'amiresel', 'Amir SeilSepour') },
   { folder: 'hero', name: 'hero-collection-glossy-lips', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Collection'], slot: 'Hero 배경', alt: '윤기 나는 글로스를 바른 입술 클로즈업', ...U('1666594171486-858f82f5b191', 'LrXd_-dgwbk', 'Michał Bińkiewicz', 'binkievitz') },
   { folder: 'hero', name: 'hero-editorial-pink-glitter-face', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Editorial'], slot: 'Cover story 풀스크린', alt: '어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델', ...U('1792695418164-226d8f6390e1', 'rLtI9xhA4KM', 'IRIS AVI', 'irisavi') },
@@ -212,4 +213,19 @@ export const IMAGES = [
   { folder: 'editorial', name: 'editorial-orange-lip-tint', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '오렌지 립 틴트를 바르는 입술 옆모습', focal: 'north', saturate: 1.15, ...P(32272839, 'evilin-silva-2101620640', 'Evilin silva') },
   { folder: 'products', name: 'product-brush-hot-pink', category: 'Product Photography', presets: ['product'], pages: ['Home'], slot: 'FACE 제품 메인', alt: '핫핑크 배경 앞에 세운 파우더 브러시', focal: 'south', ...P(7712447, 'mariacamila', 'Maria Camila Castaño') },
   { folder: 'textures', name: 'texture-pink-red-discs', category: 'Beauty Texture', presets: ['square'], pages: ['Home'], slot: '제품 호버', alt: '빛이 비치는 핑크·레드 투명 디스크 여러 장', ...U('1791442106152-50634d8ac160', 'h97UEoe3kqc', 'Willy the Wizard', 'willythewizard') },
+  // MAC 리뉴얼: 실제 M·A·C 제품이 찍힌 무료 라이선스 사진 (공식몰 이미지는 사용하지 않음)
+  { folder: 'products', name: 'mac-lipstick-petals', category: 'Product Photography', presets: ['tall'], pages: ['Home', 'Product Detail'], slot: 'LIP 제품 메인', alt: '꽃잎 사이에 선 MAC 레드 립스틱과 검은 뚜껑', crop: { tall: { x: 0.28, y: 0, w: 0.444 } }, width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1706821751436-d2684b6ca25d', '1PF9nc1KZ9k', 'Virginia Berbece', 'virginiaberbece') },
+  { folder: 'products', name: 'mac-lipstick-closeup', category: 'Product Photography', presets: ['square'], pages: ['Home', 'Product Detail'], slot: 'LIP 제품 호버', alt: 'MAC 레드 립스틱 클로즈업', crop: { square: { x: 0.2, y: 0, w: 0.666 } }, width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1706821750093-c32649b934ce', 'y6440BymShk', 'Virginia Berbece', 'virginiaberbece') },
+  { folder: 'products', name: 'mac-lipstick-diagonal', category: 'Product Photography', presets: ['product'], pages: ['Home', 'Product Detail'], slot: 'LIP 제품 메인', alt: '검정과 빨강 배경 위에 선 MAC 레드 립스틱', crop: { product: { x: 0.13, y: 0, w: 0.4998 } }, width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1706821753638-70c7ddca341f', 'Dm8Wm8IgNDk', 'Virginia Berbece', 'virginiaberbece') },
+  { folder: 'products', name: 'mac-powder-compact', category: 'Product Photography', presets: ['product'], pages: ['Home', 'Product Detail'], slot: 'FACE 제품 메인', alt: '핑크 배경 위에 열어 둔 파우더 콤팩트', crop: { product: { x: 0.752, y: 0.06, w: 0.21 } }, vividPink: 1.8, width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1602532381225-eec578361933', 'Q1y0UdZdNAI', '@nickelinanoel', 'nickelinanoel') },
+  { folder: 'products', name: 'mac-studio-fix-lid', category: 'Product Photography', presets: ['product'], pages: ['Home', 'Product Detail'], slot: 'FACE 제품 호버', alt: 'Studio Fix 로고가 보이는 MAC 콤팩트와 브러시', width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1637834700149-23d782334f8e', 'EsnIpeoIU1U', '@luwadlinbosman', 'luwadlinbosman') },
+  { folder: 'products', name: 'mac-foundation-bottle', category: 'Product Photography', presets: ['square'], pages: ['Home', 'Product Detail'], slot: 'FACE 제품 메인', alt: '핑크 배경 위에 놓인 MAC Studio Fix Fluid 병', crop: { square: { x: 0.409, y: 0.315, w: 0.199 } }, vividPink: 1.8, width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1602532381225-eec578361933', 'Q1y0UdZdNAI', '@nickelinanoel', 'nickelinanoel') },
+  { folder: 'products', name: 'mac-skinfinish-pink', category: 'Product Photography', presets: ['square'], pages: ['Home', 'Product Detail'], slot: 'FACE 제품 메인', alt: '핑크 마블 펄이 담긴 MAC 콤팩트', crop: { square: { x: 0.402, y: 0.605, w: 0.17 } }, vividPink: 1.8, width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1602532381225-eec578361933', 'Q1y0UdZdNAI', '@nickelinanoel', 'nickelinanoel') },
+  { folder: 'hero', name: 'hero-mac-red-lip', category: 'Hero Campaign', presets: ['hero-cutout'], pages: ['Home'], slot: 'Hero 메인', alt: '굵은 블랙 윙 아이라인과 레드 립을 한 채 턱을 괸 모델', width: 3000, cutout: { keep: [[0.535, 0.33, 0.635, 0.45], [0.722, 0.12, 0.76, 0.2]], table: [0.45, 0.74] }, ...P(8005301, 'shvets-production', 'SHVETS production') },
+  { folder: 'editorial', name: 'editorial-wet-pink-lips', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '물방울이 맺힌 피부와 글로시한 핑크 립', crop: { square: { x: 0.3, y: 0.56, w: 0.62 } }, ...P(15579990, 'mohammadrezababaei', 'Mohammadreza Babaei') },
+  { folder: 'editorial', name: 'editorial-pink-lid-open', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '눈꼬리까지 올린 핫핑크 섀도 클로즈업', crop: { square: { x: 0.02, y: 0.03, w: 0.8 } }, ...P(15579991, 'mohammadrezababaei', 'Mohammadreza Babaei') },
+  { folder: 'editorial', name: 'editorial-red-lip-black-wing', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '블랙 아이라인과 레드 립을 한 얼굴 클로즈업', crop: { square: { x: 0.36, y: 0.175, w: 0.64 } }, ...P(8005246, 'shvets-production', 'SHVETS production') },
+  { folder: 'models', name: 'model-red-lip-duo', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 01', alt: '빨간 배경 앞에서 얼굴을 맞댄 레드 립 모델 두 명', saturate: 1.15, ...P(8005305, 'shvets-production', 'SHVETS production') },
+  { folder: 'models', name: 'model-magenta-satin', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 02', alt: '분홍 새틴 리본을 묶고 마젠타 립을 바른 모델', vividPink: 1.7, vividKeep: [0.3, 0.2, 0.72, 0.66], ...U('1651607259369-0c94c289e0b7', 'A7bg7xS5m_0', 'Aurela Redenica', 'aureler') },
+  { folder: 'models', name: 'model-wet-pink-lid', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 03', alt: '핫핑크 섀도에 물방울이 맺힌 피부 클로즈업', ...P(15579990, 'mohammadrezababaei', 'Mohammadreza Babaei') },
 ]

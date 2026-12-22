@@ -6,7 +6,7 @@ const RATIOS = {
   'hero-desktop': [16, 9],
   'hero-mobile': [4, 5],
   'hero-split': [4, 5],
-  'hero-poster': [9, 17],
+  'hero-cutout': [3, 2],
   portrait: [4, 5],
   product: [3, 4],
   tall: [2, 3],

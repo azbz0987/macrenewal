@@ -1,17 +1,21 @@
 import { useRef } from 'react'
 import { ArrowDown, ArrowRight } from 'lucide-react'
-import { gsap, MOTION_LG, MOTION_OK, MOTION_POINTER, useGSAP } from '@/lib/gsap'
+import { gsap, MOTION_OK, MOTION_POINTER, useGSAP } from '@/lib/gsap'
 import { getImage } from '@/lib/images'
 import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-home-wet-gloss', 'hero-poster')
+const CAMPAIGN = getImage('hero-mac-red-lip', 'hero-cutout', { focal: '78% 50%' })
+
+// 인물과 카피를 나란히 두는 폭 (그 아래는 세로로 쌓여 화면보다 길어지므로 고정하지 않음)
+const MOTION_SPLIT = `${MOTION_OK} and (min-width: 80rem)`
 
 /**
  * 캠페인 히어로
- * - Laptop+: 좌우 분할. 왼쪽 오렌지→핑크 배경에 카피와 GLOSSY, 오른쪽에 잘리지 않은 세로 사진
- * - 그 이하: 사진 → 경계에 걸친 GLOSSY → 같은 배경의 카피 블록
+ * - 배경을 지운 인물이 오렌지→핫핑크 배경 위에 바로 섬 (사진 테두리 없음)
+ * - 1280px 이상: 인물이 화면 높이를 가득 채우고 왼쪽 빈 곳에 카피와 MAC
+ * - 그 이하: 인물 → 하단에 걸친 MAC → 카피 블록
  */
 export function HeroSection() {
   const ref = useRef<HTMLElement>(null)
@@ -29,14 +33,14 @@ export function HeroSection() {
             { clipPath: 'inset(0% 0% 52% 0%)' },
             { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'expo.inOut', clearProps: 'clipPath' },
           )
-          .from('[data-hero-img]', { scale: 1.35, duration: 2 }, 0.1)
+          .from('[data-hero-img]', { scale: 1.12, duration: 2 }, 0.1)
           .from('[data-hero-letter]', { yPercent: 115, duration: 1.2, stagger: 0.07 }, 0.75)
           .from('[data-line]', { yPercent: 105, duration: 1, stagger: 0.09 }, 1.1)
           .from('[data-hero-fade]', { y: 20, autoAlpha: 0, duration: 0.8, stagger: 0.1 }, 1.35)
       })
 
       // 고정된 히어로 위로 다음 섹션이 덮임
-      mm.add(MOTION_LG, () => {
+      mm.add(MOTION_SPLIT, () => {
         gsap
           .timeline({
             defaults: { ease: 'none' },
@@ -67,24 +71,24 @@ export function HeroSection() {
   }
 
   return (
-    <section ref={ref} data-surface="orange" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] lg:h-svh lg:min-h-[36rem]">
-      {/* 틀 비율 = 사진 비율(9:17)이라 어느 화면에서도 사진 전체가 보임. 1280px 미만은 헤더 아래에서 시작 */}
+    <section ref={ref} data-surface="orange" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] min-[80rem]:h-[var(--hero-h)] min-[80rem]:[--hero-h:min(100svh,64vw)]">
+      {/* 오른쪽으로 조금 밀어 왼쪽 카피 자리를 비움 */}
       <div
         data-hero-mask
-        className="relative mx-auto mt-[var(--header-h)] aspect-[9/17] overflow-hidden md:h-[76svh] lg:absolute lg:bottom-0 lg:right-0 lg:mt-0 lg:h-[calc(100%-var(--header-h))] lg:max-w-[47%] min-[80rem]:h-full"
+        className="relative aspect-square overflow-hidden md:aspect-[3/2] min-[80rem]:absolute min-[80rem]:-right-[11vw] min-[80rem]:top-0 min-[80rem]:h-full"
       >
         <div data-hero-img className="size-full">
-          <SmartImage image={CAMPAIGN} priority sizes="(max-width: 767px) 100vw, 54svh" />
+          <SmartImage image={CAMPAIGN} priority sizes="(max-width: 767px) 150vw, (max-width: 1023px) 100vw, 150svh" />
         </div>
       </div>
 
       <h1
         data-hero-title
-        className="relative z-[1] -mt-[0.43em] overflow-clip text-center font-display text-[42vw] leading-[0.86] text-paper lg:absolute lg:inset-x-0 lg:-bottom-[0.08em] lg:mt-0 lg:pl-[max(var(--gutter-x),calc((100%-var(--content-max))/2))] lg:text-left lg:text-[min(43svh,29vw)]"
+        className="relative z-[1] -mt-[0.36em] overflow-clip text-center font-display text-[72vw] lg:text-[52vw] leading-[0.86] text-paper min-[80rem]:absolute min-[80rem]:inset-x-0 min-[80rem]:-bottom-[0.08em] min-[80rem]:mt-0 min-[80rem]:pl-[max(var(--gutter-x),calc((100%-var(--content-max))/2))] min-[80rem]:text-left min-[80rem]:text-[calc(var(--hero-h)*0.57)]"
       >
-        <span className="sr-only">GLOSSY</span>
+        <span className="sr-only">MAC</span>
         <span aria-hidden="true" className="inline-flex">
-          {[...'GLOSSY'].map((char, i) => (
+          {[...'MAC'].map((char, i) => (
             <span key={i} data-hero-letter className="inline-block">
               {char}
             </span>
@@ -94,14 +98,14 @@ export function HeroSection() {
 
       <div
         data-hero-copy
-        className="container-gl relative z-[2] grid gap-5 pb-14 pt-5 md:grid-cols-2 md:gap-x-8 lg:absolute lg:inset-x-0 lg:top-[calc(var(--header-h)+4svh)] lg:block lg:p-0"
+        className="container-gl relative z-[2] grid gap-5 pb-14 pt-5 md:grid-cols-2 md:gap-x-8 min-[80rem]:absolute min-[80rem]:inset-x-0 min-[80rem]:top-[calc(var(--header-h)+var(--hero-h)*0.04)] min-[80rem]:block min-[80rem]:p-0"
       >
-        <p className="t-h2 lg:text-[min(5.6vw,10svh)]">
+        <p className="t-h2 min-[80rem]:text-[calc(var(--hero-h)*0.088)]">
           <RevealLines lines={['Beauty is', 'an attitude.']} />
         </p>
-        <div className="grid justify-items-start gap-6 lg:mt-[2.4svh] lg:gap-[3svh]">
+        <div className="grid justify-items-start gap-6 min-[80rem]:mt-[calc(var(--hero-h)*0.024)] min-[80rem]:gap-[calc(var(--hero-h)*0.03)]">
           <p data-hero-fade className="t-body max-w-[34ch]">
-            정답 없는 뷰티를 기록하는 컬처 플랫폼
+            모든 얼굴을 위한 프로 메이크업
             <br />
             색은 더 크게, 광택은 더 뻔뻔하게
           </p>

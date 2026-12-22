@@ -34,7 +34,7 @@ export function BrandIntroSection() {
             립을 볼에 바르고, 섀도를 눈썹까지 올려도 좋아요
           </p>
           <p className="t-body text-fg-muted">
-            메이크업을 마음대로 즐기는 사람들의 룩과 제품을 GLOSSY에서 만나보세요
+            메이크업을 마음대로 즐기는 사람들의 룩과 제품을 MAC에서 만나보세요
           </p>
           <TextLink to="/about" arrow>
             Read our story

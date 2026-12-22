@@ -54,7 +54,7 @@ export function Header({ tone = 'light' }: HeaderProps) {
       >
         <div className="container-gl flex h-[var(--header-h)] items-center justify-between gap-6">
           <Logo />
-          <Navigation className="mr-auto hidden lg:ml-3 lg:block" />
+          <Navigation className="mr-auto hidden min-[80rem]:ml-3 min-[80rem]:block" />
           <div className="-mr-2 flex items-center gap-1">
             <button
               type="button"
@@ -71,7 +71,7 @@ export function Header({ tone = 'light' }: HeaderProps) {
               aria-expanded={menuOpen}
               aria-controls={menuId}
               onClick={() => setMenuOpen(true)}
-              className="pressable grid size-12 place-items-center rounded-full transition-colors hover:bg-hover-surface lg:hidden"
+              className="pressable grid size-12 place-items-center rounded-full transition-colors hover:bg-hover-surface min-[80rem]:hidden"
             >
               <Menu aria-hidden="true" className="size-7" />
               <span className="sr-only">메뉴 열기</span>

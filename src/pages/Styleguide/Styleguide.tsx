@@ -29,7 +29,7 @@ const SECTIONS = [
 
 export default function Styleguide() {
   useEffect(() => {
-    document.title = 'Design System — GLOSSY'
+    document.title = 'Design System — MAC Redesign'
   }, [])
 
   return (

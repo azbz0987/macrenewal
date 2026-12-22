@@ -12,7 +12,7 @@ export default function Home() {
   useScrollMotion(ref)
 
   useEffect(() => {
-    document.title = 'GLOSSY — Beauty Is an Attitude'
+    document.title = 'MAC Redesign — Beauty Is an Attitude'
   }, [])
 
   return (

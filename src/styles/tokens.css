@@ -52,7 +52,7 @@
   --btn-active-bg: var(--gl-pink-ink);
 
   /* ---------- Campaign gradient (홈 히어로 배경) ---------- */
-  --campaign-gradient: linear-gradient(115deg, #ff9a62 0%, #ff7f9a 50%, #ff62b0 100%);
+  --campaign-gradient: linear-gradient(115deg, #ff6a2b 0%, #ff2f6e 45%, #ff2d8d 100%);
 
   /* ---------- Chrome material ---------- */
   --chrome-gradient: linear-gradient(135deg, #f6f6f9 0%, #a7a7b2 42%, #eeeef2 58%, #8d8d99 100%);

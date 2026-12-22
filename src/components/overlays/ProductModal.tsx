@@ -77,7 +77,7 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
       >
         {/* Visual */}
         <div className="relative ratio-square md:aspect-auto md:h-full" style={{ background: shade?.hex }}>
-          <SmartImage image={product.image} className="absolute inset-0 mix-blend-multiply" />
+          <SmartImage image={product.image} className="absolute inset-0" />
           <ChromeBadge className="absolute left-4 top-4">{product.collection}</ChromeBadge>
           {shade && (
             <motion.div

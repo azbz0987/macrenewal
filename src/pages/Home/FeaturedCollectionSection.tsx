@@ -8,7 +8,7 @@ import { RevealLines } from '@/components/ui/RevealLines'
 import { ProductCard } from '@/components/cards/ProductCard'
 import { ProductModal } from '@/components/overlays/ProductModal'
 
-const { lipstick, powder, mascara, highlighter, nail } = FEATURED_PRODUCTS
+const { lipstick, powder, foundation, highlighter, retroMatte } = FEATURED_PRODUCTS
 
 /** 대표 컬렉션: 서로 다른 비율의 카드를 좌우 두 단에 어긋나게 배치 */
 export function FeaturedCollectionSection() {
@@ -23,9 +23,9 @@ export function FeaturedCollectionSection() {
               <RevealLines lines={['Featured', 'collection']} />
             </h2>
             <p data-reveal="fade" className="t-body-lg max-w-[36ch]">
-              광택, 치크, 펄, 컬러로 나눈 네 가지 컬렉션
+              레드 립부터 베이스까지, MAC을 대표하는 네 가지 라인
               <br />
-              이번 시즌 대표 제품부터 만나보세요
+              오래 사랑받은 제품부터 만나보세요
             </p>
             <ul data-reveal="fade" className="border-t-2 border-line-strong">
               {COLLECTIONS.map((c) => (
@@ -58,7 +58,7 @@ export function FeaturedCollectionSection() {
             </div>
             <div className="col-span-2 grid grid-cols-2 items-start gap-[var(--grid-gap)] md:col-span-3 md:grid-cols-1 md:gap-10 md:pt-24">
               <div data-reveal="fade">
-                <ProductCard product={mascara} size="sm" onQuickView={() => setProduct(mascara)} />
+                <ProductCard product={foundation} size="sm" onQuickView={() => setProduct(foundation)} />
               </div>
               <div data-reveal="fade" className="max-md:pt-10">
                 <ProductCard product={highlighter} size="sm" onQuickView={() => setProduct(highlighter)} />
@@ -72,7 +72,7 @@ export function FeaturedCollectionSection() {
             <ProductCard product={lipstick} size="lg" onQuickView={() => setProduct(lipstick)} />
           </div>
           <div data-reveal="fade" className="max-md:ml-auto max-md:w-2/3 md:max-lg:pt-24 lg:w-3/4">
-            <ProductCard product={nail} size="md" onQuickView={() => setProduct(nail)} />
+            <ProductCard product={retroMatte} size="md" onQuickView={() => setProduct(retroMatte)} />
           </div>
         </div>
       </div>
