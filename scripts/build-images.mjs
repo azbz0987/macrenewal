@@ -22,7 +22,7 @@ const only = args.find((a) => a.startsWith('--only='))?.slice(7).split(',')
 const exists = (p) => access(p).then(() => true, () => false)
 
 function downloadUrl(img) {
-  if (img.provider === 'Unsplash') return `${img.src}?w=2560&fit=max&q=90&fm=jpg`
+  if (img.provider === 'Unsplash') return `${img.src}?w=${img.width ?? 2560}&fit=max&q=90&fm=jpg`
   return `${img.src}?auto=compress&cs=tinysrgb&w=2560`
 }
 
@@ -47,8 +47,17 @@ async function build(img) {
   for (const key of img.presets) {
     const { ratio, widths } = PRESETS[key]
     const [rw, rh] = ratio
-    // 원본에서 해당 비율로 잘라낼 수 있는 최대 폭 (업스케일 금지)
-    const maxW = Math.floor(Math.min(meta.width, (meta.height * rw) / rh))
+    // 구도를 직접 지정한 프리셋은 그 영역만 사용 (원본 대비 비율)
+    const c = img.crop?.[key]
+    const area = c && {
+      left: Math.round(c.x * meta.width),
+      top: Math.round(c.y * meta.height),
+      width: Math.round(c.w * meta.width),
+      height: Math.round((c.w * meta.width * rh) / rw),
+    }
+    const src = area ?? meta
+    // 해당 비율로 잘라낼 수 있는 최대 폭 (업스케일 금지)
+    const maxW = Math.floor(Math.min(src.width, (src.height * rw) / rh))
     const usable = widths.filter((w) => w <= maxW)
     if (usable.length === 0 || usable.at(-1) < widths.at(-1)) usable.push(Math.min(maxW, widths.at(-1)))
     const list = [...new Set(usable)].sort((a, b) => a - b)
@@ -57,7 +66,7 @@ async function build(img) {
       const h = Math.round((w * rh) / rw)
       const base = `${img.name}-${key}-${w}`
       const pipeline = () =>
-        sharp(original).resize(w, h, { fit: 'cover', position: (typeof img.focal === 'object' ? img.focal[key] : img.focal) ?? sharp.strategy.attention })
+        (area ? sharp(original).extract(area) : sharp(original)).resize(w, h, { fit: 'cover', position: (typeof img.focal === 'object' ? img.focal[key] : img.focal) ?? sharp.strategy.attention })
       await pipeline().avif({ quality: 50, effort: 4 }).toFile(join(dir, `${base}.avif`))
       await pipeline().webp({ quality: 72 }).toFile(join(dir, `${base}.webp`))
       files.push({ w, h, avif: `${PUBLIC_PREFIX}/${img.folder}/${base}.avif`, webp: `${PUBLIC_PREFIX}/${img.folder}/${base}.webp` })

@@ -52,11 +52,12 @@ const P = (id, handle, name) => ({
 
 /**
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
+ * crop: 프리셋별 구도 직접 지정 { x, y, w } (원본 대비 비율) · width: 내려받을 원본 폭 (기본 2560)
  * focal: sharp 크롭 기준. 없으면 'attention'(시선 집중 영역 자동 감지)
  */
 export const IMAGES = [
   // ───────── hero/ · Hero Campaign (페이지별 1장, 가로·세로 2종 크롭)
-  { folder: 'hero', name: 'hero-home-split-pink-eye', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '빨간 패널 뒤로 얼굴 반쪽만 드러낸, 핑크 아이 메이크업의 모델', ...U('1581173220495-fd09d8b247ff', 'H_bc6P0VjBQ', 'Apostolos Vamvouras', 'apostolosv') },
+  { folder: 'hero', name: 'hero-home-blue-glitter', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Home'], slot: 'Hero 캠페인 메인', alt: '하늘색 배경, 바람에 머리카락을 날리며 눈가에 파란 글리터를 붙인 모델', width: 3840, crop: { 'hero-desktop': { x: 0, y: 0.2, w: 0.85 }, 'hero-mobile': { x: 0.25, y: 0.1, w: 0.46 } }, ...U('1779400882496-f460064b87ed', 'uBFSAiw-LB8', 'ola szkolda', 'olaszkolda') },
   { folder: 'hero', name: 'hero-collection-glossy-lips', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Collection'], slot: 'Hero 배경', alt: '윤기 나는 글로스를 바른 입술 클로즈업', ...U('1666594171486-858f82f5b191', 'LrXd_-dgwbk', 'Michał Bińkiewicz', 'binkievitz') },
   { folder: 'hero', name: 'hero-editorial-pink-glitter-face', category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Editorial'], slot: 'Cover story 풀스크린', alt: '어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델', ...U('1792695418164-226d8f6390e1', 'rLtI9xhA4KM', 'IRIS AVI', 'irisavi') },
   { folder: 'hero', name: 'hero-lab-violet-ring-light', focal: { 'hero-desktop': 'north' }, category: 'Hero Campaign', presets: ['hero-desktop', 'hero-mobile'], pages: ['Beauty Lab'], slot: 'Hero 배경', alt: '보라색 원형 조명 앞에 앉은 모델', ...U('1714409847432-fcdbe166e6ba', 'RXKNSPLrYFk', 'NIKITA SHIROKOV', 'shirokov') },

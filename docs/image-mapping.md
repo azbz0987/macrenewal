@@ -23,7 +23,7 @@
 
 | 파일명 | 용도·사용 위치 | 비율(크롭) | 적용 페이지 | Alt | 출처 | 라이선스 |
 |---|---|---|---|---|---|---|
-| `hero/hero-home-split-pink-eye` | Hero 캠페인 메인 | hero-desktop 16/9<br>hero-mobile 4/5 | Home | 빨간 패널 뒤로 얼굴 반쪽만 드러낸, 핑크 아이 메이크업의 모델 | [Unsplash](https://unsplash.com/photos/H_bc6P0VjBQ) · Apostolos Vamvouras | ✅ Unsplash License |
+| `hero/hero-home-blue-glitter` | Hero 캠페인 메인 | hero-desktop 16/9<br>hero-mobile 4/5 | Home | 하늘색 배경, 바람에 머리카락을 날리며 눈가에 파란 글리터를 붙인 모델 | [Unsplash](https://unsplash.com/photos/uBFSAiw-LB8) · ola szkolda | ✅ Unsplash License |
 | `hero/hero-collection-glossy-lips` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Collection | 윤기 나는 글로스를 바른 입술 클로즈업 | [Unsplash](https://unsplash.com/photos/LrXd_-dgwbk) · Michał Bińkiewicz | ✅ Unsplash License |
 | `hero/hero-editorial-pink-glitter-face` | Cover story 풀스크린 | hero-desktop 16/9<br>hero-mobile 4/5 | Editorial | 어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델 | [Unsplash](https://unsplash.com/photos/rLtI9xhA4KM) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-lab-violet-ring-light` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Beauty Lab | 보라색 원형 조명 앞에 앉은 모델 | [Unsplash](https://unsplash.com/photos/RXKNSPLrYFk) · NIKITA SHIROKOV | ✅ Unsplash License |

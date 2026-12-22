@@ -6,11 +6,11 @@ import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-home-split-pink-eye', 'hero-desktop', { mobile: 'hero-mobile' })
+const CAMPAIGN = getImage('hero-home-blue-glitter', 'hero-desktop', { focal: '10% 50%', mobile: 'hero-mobile' })
 
 /**
  * 캠페인 히어로
- * - Laptop+: 풀스크린 이미지. 빨간 패널 위에 카피, 하단에 화면 폭 GLOSSY
+ * - Laptop+: 풀스크린 이미지. 왼쪽 하늘색 여백에 카피, 하단에 화면 폭 GLOSSY
  * - 그 이하: 세로 크롭 이미지 → 경계에 걸친 GLOSSY → 핫핑크 카피 블록
  */
 export function HeroSection() {
@@ -82,7 +82,7 @@ export function HeroSection() {
             </div>
           </div>
         </div>
-        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-ink/70 to-transparent" />
+        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-36 bg-gradient-to-b from-ink/80 to-transparent" />
       </div>
 
       <h1
@@ -101,7 +101,7 @@ export function HeroSection() {
 
       <div
         data-hero-copy
-        className="container-gl relative z-[2] grid gap-5 pb-14 pt-5 md:grid-cols-2 md:gap-x-8 lg:absolute lg:inset-x-0 lg:top-[calc(var(--header-h)+4svh)] lg:block lg:p-0 lg:text-paper"
+        className="container-gl relative z-[2] grid gap-5 pb-14 pt-5 md:grid-cols-2 md:gap-x-8 lg:absolute lg:inset-x-0 lg:top-[calc(var(--header-h)+4svh)] lg:block lg:p-0"
       >
         <p className="t-h2 lg:text-[min(5.6vw,10svh)]">
           <RevealLines lines={['Beauty is', 'an attitude.']} />

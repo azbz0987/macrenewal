@@ -1,19 +1,19 @@
 {
-  "hero-home-split-pink-eye": {
-    "name": "hero-home-split-pink-eye",
+  "hero-home-blue-glitter": {
+    "name": "hero-home-blue-glitter",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 캠페인 메인",
-    "alt": "빨간 패널 뒤로 얼굴 반쪽만 드러낸, 핑크 아이 메이크업의 모델",
+    "alt": "하늘색 배경, 바람에 머리카락을 날리며 눈가에 파란 글리터를 붙인 모델",
     "decorative": false,
     "caution": null,
-    "placeholder": "#b82838",
+    "placeholder": "#98c8d8",
     "original": {
-      "width": 2560,
-      "height": 3840
+      "width": 3840,
+      "height": 2560
     },
     "variants": {
       "hero-desktop": {
@@ -22,20 +22,20 @@
           {
             "w": 960,
             "h": 540,
-            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-960.avif",
-            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-960.webp"
+            "avif": "/assets/images/hero/hero-home-blue-glitter-hero-desktop-960.avif",
+            "webp": "/assets/images/hero/hero-home-blue-glitter-hero-desktop-960.webp"
           },
           {
             "w": 1600,
             "h": 900,
-            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-1600.avif",
-            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-1600.webp"
+            "avif": "/assets/images/hero/hero-home-blue-glitter-hero-desktop-1600.avif",
+            "webp": "/assets/images/hero/hero-home-blue-glitter-hero-desktop-1600.webp"
           },
           {
             "w": 2400,
             "h": 1350,
-            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-2400.avif",
-            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-desktop-2400.webp"
+            "avif": "/assets/images/hero/hero-home-blue-glitter-hero-desktop-2400.avif",
+            "webp": "/assets/images/hero/hero-home-blue-glitter-hero-desktop-2400.webp"
           }
         ]
       },
@@ -45,29 +45,29 @@
           {
             "w": 480,
             "h": 600,
-            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-480.avif",
-            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-480.webp"
+            "avif": "/assets/images/hero/hero-home-blue-glitter-hero-mobile-480.avif",
+            "webp": "/assets/images/hero/hero-home-blue-glitter-hero-mobile-480.webp"
           },
           {
             "w": 828,
             "h": 1035,
-            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-828.avif",
-            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-828.webp"
+            "avif": "/assets/images/hero/hero-home-blue-glitter-hero-mobile-828.avif",
+            "webp": "/assets/images/hero/hero-home-blue-glitter-hero-mobile-828.webp"
           },
           {
             "w": 1080,
             "h": 1350,
-            "avif": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-1080.avif",
-            "webp": "/assets/images/hero/hero-home-split-pink-eye-hero-mobile-1080.webp"
+            "avif": "/assets/images/hero/hero-home-blue-glitter-hero-mobile-1080.avif",
+            "webp": "/assets/images/hero/hero-home-blue-glitter-hero-mobile-1080.webp"
           }
         ]
       }
     },
     "source": {
       "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/H_bc6P0VjBQ",
-      "author": "Apostolos Vamvouras",
-      "profile": "https://unsplash.com/@apostolosv",
+      "page": "https://unsplash.com/photos/uBFSAiw-LB8",
+      "author": "ola szkolda",
+      "profile": "https://unsplash.com/@olaszkolda",
       "license": "Unsplash License",
       "licenseUrl": "https://unsplash.com/license"
     }
