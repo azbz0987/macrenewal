@@ -3,9 +3,9 @@
 > 자동 생성 파일 — `node scripts/image-doc.mjs`. 원본 목록은 `scripts/image-sources.mjs`.
 > 시각 검수 페이지: `docs/image-library.html` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
-- 총 **176장** · 출력 파일 **1228개** (AVIF + WebP, 크롭·폭별)
-- 출처: Unsplash 87장 · Pexels 49장 · Pinterest 1장
-- 라이선스 주의 42장
+- 총 **176장** · 출력 파일 **1222개** (AVIF + WebP, 크롭·폭별)
+- 출처: Unsplash 87장 · Pexels 47장 · Pinterest 3장
+- 라이선스 주의 44장
 
 ## 페이지별 사용 수
 
@@ -28,7 +28,7 @@
 | `hero/hero-editorial-pink-glitter-face` | Cover story 풀스크린 | hero-desktop 16/9<br>hero-mobile 4/5 | Editorial | 어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델 | [Unsplash](https://unsplash.com/photos/rLtI9xhA4KM) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-lab-violet-ring-light` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Beauty Lab | 보라색 원형 조명 앞에 앉은 모델 | [Unsplash](https://unsplash.com/photos/RXKNSPLrYFk) · NIKITA SHIROKOV | ✅ Unsplash License |
 | `hero/hero-about-pink-eye-mesh` | Hero · Campaign 풀블리드 | hero-desktop 16/9<br>hero-mobile 4/5 | About | 회색 메시 천으로 얼굴 아래를 가린 채 핑크 아이 메이크업을 드러낸 모델 | [Unsplash](https://unsplash.com/photos/QkFz4YmMpT0) · Yash mevawala | ✅ Unsplash License |
-| `hero/hero-spotlight-lips` | Hero 메인 | hero-cutout 3/2 | Home | 그늘진 얼굴에서 레드 립과 빨간 손톱에만 조명이 떨어진 모델 | Pinterest (원작자 미확인) | ⚠ 원작자·라이선스 미확인 |
+| `hero/hero-mac-lipstick-apply` | Hero 메인 | hero-cutout 3/2 | Home | 햇빛 아래 MAC 립스틱을 입술에 바르는 금발 곱슬머리 모델 | 직접 제공 (원작자 미확인) | ⚠ 사용자가 제공한 파일. 원작자·라이선스 미확인 |
 
 ## Brand Visual (3)
 
@@ -172,10 +172,10 @@
 | `models/model-red-lip-duo` | TREND 01 | tall 2/3 | Home | 빨간 배경 앞에서 얼굴을 맞댄 레드 립 모델 두 명 | [Pexels](https://www.pexels.com/photo/8005305/) · SHVETS production | ✅ Pexels License |
 | `models/model-magenta-satin` | TREND 02 | tall 2/3 | Home | 분홍 새틴 리본을 묶고 마젠타 립을 바른 모델 | [Unsplash](https://unsplash.com/photos/A7bg7xS5m_0) · Aurela Redenica | ✅ Unsplash License |
 | `models/model-wet-pink-lid` | TREND 03 | tall 2/3 | Home | 핫핑크 섀도에 물방울이 맺힌 피부 클로즈업 | [Pexels](https://www.pexels.com/photo/15579990/) · Mohammadreza Babaei | ✅ Pexels License |
-| `models/model-pink-lid-red-lip` | Intro 보조 | tall 2/3 | Home | 핑크 섀도를 눈두덩까지 바르고 턱에 손을 댄 모델 | [Pexels](https://www.pexels.com/photo/17022637/) · Tatan Zuleta | ✅ Pexels License |
+| `models/model-wing-red-lip` | Intro 보조 | tall 2/3 | Home | 날렵한 블랙 아이라인과 레드 립, 윤기 나는 피부의 모델 클로즈업 | 직접 제공 (원작자 미확인) | ⚠ 사용자가 제공한 파일. 원작자·라이선스 미확인 |
 | `models/model-red-lip-pearl` | TREND 02 | tall 2/3 | Home | 레드 립에 진주 귀걸이를 한 모델 | [Pexels](https://www.pexels.com/photo/5034048/) · Mark John Ajero | ✅ Pexels License |
 | `models/model-true-red-nails` | TREND 01 | tall 2/3 | Home | 레드 립과 레드 네일을 맞춘 긴 웨이브 머리 모델 | [Pexels](https://www.pexels.com/photo/19959538/) · Ноями Noyami | ✅ Pexels License |
-| `models/model-golden-glow` | Intro 메인 | tall 2/3 | Home | 골드 섀도와 글로시한 립을 하고 눈을 감은 채 웃는 모델 | [Pexels](https://www.pexels.com/photo/12698451/) · AOG PIXELS | ✅ Pexels License |
+| `models/model-lipstick-berry` | Intro 메인 | tall 2/3 | Home | 짙은 베리 립을 바르고 MAC 립스틱을 입술에 댄 금발 모델 | 직접 제공 (원작자 미확인) | ⚠ 사용자가 제공한 파일. 원작자·라이선스 미확인 |
 | `models/model-nude-gloss` | TREND 03 | tall 2/3 | Home | 블랙 히잡을 두르고 누드 글로스를 바른 모델 | [Pexels](https://www.pexels.com/photo/13186764/) · Helmy Zairy | ✅ Pexels License |
 
 ## Beauty Texture (16)

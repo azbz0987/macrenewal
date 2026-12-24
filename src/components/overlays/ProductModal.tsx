@@ -20,7 +20,7 @@ type ProductModalProps = {
  * 제품 퀵뷰 모달
  * - Desktop: 중앙 스플릿 다이얼로그 / Mobile: 하단에서 올라오는 시트
  * - 포커스 트랩 · ESC · 배경 클릭 닫기 · 스크롤 잠금 · 닫으면 카드로 포커스 복귀
- * - 셰이드 선택 → 그 색의 제품 사진으로 전환, 작은 사진을 누르면 제품 컷 ↔ 질감 컷
+ * - 셰이드 선택 → 그 색의 제품 사진으로 전환, "질감 보기"를 누르면 제품 컷 ↔ 질감 컷
  */
 export function ProductModal({ product, onClose }: ProductModalProps) {
   // 페이지 섹션의 쌓임 맥락에 갇히지 않도록 body에 렌더링 (헤더보다 위)
@@ -77,14 +77,14 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
         aria-labelledby={titleId}
         aria-describedby={descId}
         tabIndex={-1}
-        className="relative grid max-h-[92dvh] w-full overflow-y-auto overscroll-contain bg-paper text-ink outline-none md:max-h-[min(86dvh,760px)] md:max-w-5xl md:grid-cols-2 md:overflow-hidden"
+        className="relative grid max-h-[92dvh] w-full overflow-y-auto overscroll-contain bg-paper text-ink outline-none md:max-h-[min(86dvh,760px)] md:min-h-[min(86dvh,34rem)] md:max-w-5xl md:grid-cols-2 md:grid-rows-[minmax(0,1fr)] md:overflow-hidden"
         initial={isSheet ? { y: '100%' } : { opacity: 0, y: 40, scale: 0.98 }}
         animate={isSheet ? { y: 0 } : { opacity: 1, y: 0, scale: 1 }}
         exit={isSheet ? { y: '100%' } : { opacity: 0, y: 24, scale: 0.98 }}
         transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
       >
         {/* Visual */}
-        <div className="relative ratio-square bg-surface md:aspect-auto md:h-full md:min-h-[32rem]">
+        <div className="relative ratio-square bg-surface md:aspect-auto md:h-full">
           {views.map((v) => (
             <div
               key={v.key}
@@ -120,12 +120,13 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
           {shade?.texture && (
             <button
               type="button"
-              aria-pressed={showTexture}
               onClick={() => setShowTexture((on) => !on)}
-              className="pressable absolute bottom-4 right-4 z-[2] size-20 overflow-hidden border-2 border-paper bg-paper md:size-24"
+              className="pressable absolute bottom-4 right-4 z-[2] w-20 border-2 border-paper bg-paper transition-colors hover:text-red md:w-24"
             >
-              <SmartImage image={{ ...((showTexture ? shade.image : shade.texture) ?? product.image), alt: '' }} sizes="96px" className="object-contain!" />
-              <span className="sr-only">{showTexture ? '제품 사진 보기' : '질감 사진 보기'}</span>
+              <span className="relative block aspect-square overflow-hidden">
+                <SmartImage image={{ ...((showTexture ? shade.image : shade.texture) ?? product.image), alt: '' }} sizes="96px" className="object-contain!" />
+              </span>
+              <span className="block pb-1 pt-1.5 text-center text-sm font-semibold leading-none">{showTexture ? '제품 보기' : '질감 보기'}</span>
             </button>
           )}
         </div>
@@ -134,7 +135,7 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
         <div className="grid content-start gap-6 p-6 md:overflow-y-auto md:p-10">
           <div className="grid gap-3 pr-10">
             <p className="t-label text-gray-ink">{product.categoryId}</p>
-            <h2 id={titleId} className={product.name.length > 40 ? 't-h3 uppercase' : 't-h2'}>
+            <h2 id={titleId} className={product.name.length > 30 ? 't-h3 uppercase' : 't-h2'}>
               {product.name}
             </h2>
             <p className="font-heading text-lg font-semibold">{product.tagline}</p>

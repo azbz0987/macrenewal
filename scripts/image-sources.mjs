@@ -80,12 +80,14 @@ const PINTEREST = {
   licenseUrl: null,
   caution: '원작자·라이선스 미확인',
 }
+// 사용자가 직접 전달한 파일. 원본은 .image-cache/<name>.jpg 에만 있음
+const GIVEN = { ...PINTEREST, provider: '직접 제공', caution: '사용자가 제공한 파일. 원작자·라이선스 미확인' }
 
 /**
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
  * flip: 좌우 반전 · saturate: 채도 배율 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
  * vividPink: 핑크 배경만 채도 배율 (제품 색은 유지)
- * vividKeep: vividPink를 적용하지 않을 영역(얼굴) · heroOnBlack: 흰 배경 인물 사진을 검은 히어로에 올림
+ * vividKeep: vividPink를 적용하지 않을 영역(얼굴) · heroOnBlack: 가로 인물 사진을 검은 히어로에 이어 붙임
  * local: 내려받지 않고 쓰는 로컬 원본 · packshot: 흰 배경 제품 컷을 카드 배경색 위에 정렬
  * extend.smoothTop: 인물 머리 위 배경만 부드럽게 늘림 (원본 높이 대비 비율)
  * extend: { top, left, bottom } 단색에 가까운 배경을 이어 붙여(위는 가장자리 색, 나머지는 거울) 여백을 넓힘 (원본 대비 비율, 반전 후·crop 전)
@@ -285,15 +287,15 @@ export const IMAGES = [
   { folder: 'models', name: 'model-red-lip-duo', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 01', alt: '빨간 배경 앞에서 얼굴을 맞댄 레드 립 모델 두 명', saturate: 1.15, ...P(8005305, 'shvets-production', 'SHVETS production') },
   { folder: 'models', name: 'model-magenta-satin', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 02', alt: '분홍 새틴 리본을 묶고 마젠타 립을 바른 모델', vividPink: 1.7, vividKeep: [0.3, 0.2, 0.72, 0.66], ...U('1651607259369-0c94c289e0b7', 'A7bg7xS5m_0', 'Aurela Redenica', 'aureler') },
   { folder: 'models', name: 'model-wet-pink-lid', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 03', alt: '핫핑크 섀도에 물방울이 맺힌 피부 클로즈업', ...P(15579990, 'mohammadrezababaei', 'Mohammadreza Babaei') },
-  { folder: 'hero', name: 'hero-spotlight-lips', category: 'Hero Campaign', presets: ['hero-cutout'], pages: ['Home'], slot: 'Hero 메인', alt: '그늘진 얼굴에서 레드 립과 빨간 손톱에만 조명이 떨어진 모델', heroOnBlack: { top: 0.052, height: 0.76, lift: 0.1, fade: 0.3, canvas: 1.5, holes: [[0.197, 0.64], [0.186, 0.597], [0.2, 0.61]] }, focal: 'right', ...PINTEREST },
-  { folder: 'models', name: 'model-pink-lid-red-lip', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'Intro 보조', alt: '핑크 섀도를 눈두덩까지 바르고 턱에 손을 댄 모델', ...P(17022637, 'tatan-zuleta-454804389', 'Tatan Zuleta') },
+  { folder: 'hero', name: 'hero-mac-lipstick-apply', category: 'Hero Campaign', presets: ['hero-cutout'], pages: ['Home'], slot: 'Hero 메인', alt: '햇빛 아래 MAC 립스틱을 입술에 바르는 금발 곱슬머리 모델', heroOnBlack: { width: 0.685, fade: [0.02, 0.4], canvas: 1.5 }, focal: 'right', ...GIVEN },
+  { folder: 'models', name: 'model-wing-red-lip', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'Intro 보조', alt: '날렵한 블랙 아이라인과 레드 립, 윤기 나는 피부의 모델 클로즈업', crop: { tall: { x: 0.12, y: 0, w: 0.6667 } }, ...GIVEN },
   { folder: 'models', name: 'model-red-lip-pearl', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 02', alt: '레드 립에 진주 귀걸이를 한 모델', ...P(5034048, 'mark-john-ajero-3190879', 'Mark John Ajero') },
   { folder: 'editorial', name: 'editorial-mac-mirror', category: 'Makeup Editorial', presets: ['landscape', 'portrait'], pages: ['Home'], slot: '커버 스토리', alt: '머리에 수건을 두르고 거울 앞에서 MAC 레드 립스틱을 바르는 모델', width: 4000, caution: 'M·A·C 제품이 보이는 사진', ...U('1706821724724-228649ad1254', 'eiwS39Poteg', 'Virginia Berbece', 'virginiaberbece') },
   { folder: 'editorial', name: 'editorial-red-frame-gloss', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '빨간 안경을 쓰고 글로스 립을 바른 얼굴 클로즈업', ...P(9200268, 'kristina-polianskaia-2617447', 'Kristina Polianskaia') },
   { folder: 'editorial', name: 'editorial-mac-brushes', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: 'MAC 로고가 새겨진 검은 통에 꽂힌 메이크업 브러시', crop: { square: { x: 0.36, y: 0.14, w: 0.44 } }, width: 4000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1520173043194-dc6b2a237fee', 'xQSim-3LgCQ', '@rosarafael', 'rosarafael') },
   { folder: 'editorial', name: 'editorial-red-gloss-wing', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '블랙 아이라인과 윤기 나는 레드 립을 한 얼굴 클로즈업', ...P(12124499, 'anahita-mehrparvar-208340628', 'Anahita mehrparvar') },
   { folder: 'models', name: 'model-true-red-nails', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 01', alt: '레드 립과 레드 네일을 맞춘 긴 웨이브 머리 모델', ...P(19959538, 'noyami-170979394', 'Ноями Noyami') },
-  { folder: 'models', name: 'model-golden-glow', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'Intro 메인', alt: '골드 섀도와 글로시한 립을 하고 눈을 감은 채 웃는 모델', ...P(12698451, 'aog-pixels-263452684', 'AOG PIXELS') },
+  { folder: 'models', name: 'model-lipstick-berry', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'Intro 메인', alt: '짙은 베리 립을 바르고 MAC 립스틱을 입술에 댄 금발 모델', crop: { tall: { x: 0.13, y: 0, w: 0.6667 } }, ...GIVEN },
   { folder: 'models', name: 'model-nude-gloss', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 03', alt: '블랙 히잡을 두르고 누드 글로스를 바른 모델', ...P(13186764, '7lat', 'Helmy Zairy') },
   { folder: 'backgrounds', name: 'bg-red-gloss-paint', category: 'Abstract Background', presets: ['wide'], pages: ['Home'], slot: 'Statement 배경', alt: '', decorative: true, hue: 5, ...U('1731079805752-24cb31ad2d05', 'TVmzv9bogDk', '@youandigraphics', 'youandigraphics') },
 ]

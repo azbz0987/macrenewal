@@ -9018,21 +9018,21 @@
       "licenseUrl": "https://www.pexels.com/license/"
     }
   },
-  "hero-spotlight-lips": {
-    "name": "hero-spotlight-lips",
+  "hero-mac-lipstick-apply": {
+    "name": "hero-mac-lipstick-apply",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 메인",
-    "alt": "그늘진 얼굴에서 레드 립과 빨간 손톱에만 조명이 떨어진 모델",
+    "alt": "햇빛 아래 MAC 립스틱을 입술에 바르는 금발 곱슬머리 모델",
     "decorative": false,
-    "caution": "원작자·라이선스 미확인",
+    "caution": "사용자가 제공한 파일. 원작자·라이선스 미확인",
     "placeholder": "transparent",
     "original": {
-      "width": 2700,
-      "height": 1800
+      "width": 1224,
+      "height": 816
     },
     "variants": {
       "hero-cutout": {
@@ -9041,26 +9041,20 @@
           {
             "w": 960,
             "h": 640,
-            "avif": "/assets/images/hero/hero-spotlight-lips-hero-cutout-960.avif",
-            "webp": "/assets/images/hero/hero-spotlight-lips-hero-cutout-960.webp"
+            "avif": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-960.avif",
+            "webp": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-960.webp"
           },
           {
-            "w": 1600,
-            "h": 1067,
-            "avif": "/assets/images/hero/hero-spotlight-lips-hero-cutout-1600.avif",
-            "webp": "/assets/images/hero/hero-spotlight-lips-hero-cutout-1600.webp"
-          },
-          {
-            "w": 2400,
-            "h": 1600,
-            "avif": "/assets/images/hero/hero-spotlight-lips-hero-cutout-2400.avif",
-            "webp": "/assets/images/hero/hero-spotlight-lips-hero-cutout-2400.webp"
+            "w": 1224,
+            "h": 816,
+            "avif": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-1224.avif",
+            "webp": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-1224.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Pinterest",
+      "provider": "직접 제공",
       "page": null,
       "author": "미확인",
       "profile": null,
@@ -9068,21 +9062,21 @@
       "licenseUrl": null
     }
   },
-  "model-pink-lid-red-lip": {
-    "name": "model-pink-lid-red-lip",
+  "model-wing-red-lip": {
+    "name": "model-wing-red-lip",
     "folder": "models",
     "category": "Model Portrait",
     "pages": [
       "Home"
     ],
     "slot": "Intro 보조",
-    "alt": "핑크 섀도를 눈두덩까지 바르고 턱에 손을 댄 모델",
+    "alt": "날렵한 블랙 아이라인과 레드 립, 윤기 나는 피부의 모델 클로즈업",
     "decorative": false,
-    "caution": null,
-    "placeholder": "#181818",
+    "caution": "사용자가 제공한 파일. 원작자·라이선스 미확인",
+    "placeholder": "#080808",
     "original": {
-      "width": 2560,
-      "height": 3840
+      "width": 1024,
+      "height": 1024
     },
     "variants": {
       "tall": {
@@ -9091,31 +9085,25 @@
           {
             "w": 480,
             "h": 720,
-            "avif": "/assets/images/models/model-pink-lid-red-lip-tall-480.avif",
-            "webp": "/assets/images/models/model-pink-lid-red-lip-tall-480.webp"
+            "avif": "/assets/images/models/model-wing-red-lip-tall-480.avif",
+            "webp": "/assets/images/models/model-wing-red-lip-tall-480.webp"
           },
           {
-            "w": 800,
-            "h": 1200,
-            "avif": "/assets/images/models/model-pink-lid-red-lip-tall-800.avif",
-            "webp": "/assets/images/models/model-pink-lid-red-lip-tall-800.webp"
-          },
-          {
-            "w": 1200,
-            "h": 1800,
-            "avif": "/assets/images/models/model-pink-lid-red-lip-tall-1200.avif",
-            "webp": "/assets/images/models/model-pink-lid-red-lip-tall-1200.webp"
+            "w": 682,
+            "h": 1023,
+            "avif": "/assets/images/models/model-wing-red-lip-tall-682.avif",
+            "webp": "/assets/images/models/model-wing-red-lip-tall-682.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Pexels",
-      "page": "https://www.pexels.com/photo/17022637/",
-      "author": "Tatan Zuleta",
-      "profile": "https://www.pexels.com/@tatan-zuleta-454804389",
-      "license": "Pexels License",
-      "licenseUrl": "https://www.pexels.com/license/"
+      "provider": "직접 제공",
+      "page": null,
+      "author": "미확인",
+      "profile": null,
+      "license": "미확인",
+      "licenseUrl": null
     }
   },
   "model-red-lip-pearl": {
@@ -9441,21 +9429,21 @@
       "licenseUrl": "https://www.pexels.com/license/"
     }
   },
-  "model-golden-glow": {
-    "name": "model-golden-glow",
+  "model-lipstick-berry": {
+    "name": "model-lipstick-berry",
     "folder": "models",
     "category": "Model Portrait",
     "pages": [
       "Home"
     ],
     "slot": "Intro 메인",
-    "alt": "골드 섀도와 글로시한 립을 하고 눈을 감은 채 웃는 모델",
+    "alt": "짙은 베리 립을 바르고 MAC 립스틱을 입술에 댄 금발 모델",
     "decorative": false,
-    "caution": null,
-    "placeholder": "#c87848",
+    "caution": "사용자가 제공한 파일. 원작자·라이선스 미확인",
+    "placeholder": "#181818",
     "original": {
-      "width": 1815,
-      "height": 2268
+      "width": 1024,
+      "height": 1024
     },
     "variants": {
       "tall": {
@@ -9464,31 +9452,25 @@
           {
             "w": 480,
             "h": 720,
-            "avif": "/assets/images/models/model-golden-glow-tall-480.avif",
-            "webp": "/assets/images/models/model-golden-glow-tall-480.webp"
+            "avif": "/assets/images/models/model-lipstick-berry-tall-480.avif",
+            "webp": "/assets/images/models/model-lipstick-berry-tall-480.webp"
           },
           {
-            "w": 800,
-            "h": 1200,
-            "avif": "/assets/images/models/model-golden-glow-tall-800.avif",
-            "webp": "/assets/images/models/model-golden-glow-tall-800.webp"
-          },
-          {
-            "w": 1200,
-            "h": 1800,
-            "avif": "/assets/images/models/model-golden-glow-tall-1200.avif",
-            "webp": "/assets/images/models/model-golden-glow-tall-1200.webp"
+            "w": 682,
+            "h": 1023,
+            "avif": "/assets/images/models/model-lipstick-berry-tall-682.avif",
+            "webp": "/assets/images/models/model-lipstick-berry-tall-682.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Pexels",
-      "page": "https://www.pexels.com/photo/12698451/",
-      "author": "AOG PIXELS",
-      "profile": "https://www.pexels.com/@aog-pixels-263452684",
-      "license": "Pexels License",
-      "licenseUrl": "https://www.pexels.com/license/"
+      "provider": "직접 제공",
+      "page": null,
+      "author": "미확인",
+      "profile": null,
+      "license": "미확인",
+      "licenseUrl": null
     }
   },
   "model-nude-gloss": {
