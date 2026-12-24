@@ -1,19 +1,20 @@
 import { useRef } from 'react'
 import { ArrowDown, ArrowRight } from 'lucide-react'
 import { gsap, MOTION_OK, MOTION_POINTER, useGSAP } from '@/lib/gsap'
+import { cn } from '@/lib/cn'
 import { getImage } from '@/lib/images'
 import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-gloss-red', 'hero-cutout', { focal: '100% 50%' })
+const CAMPAIGN = getImage('hero-red-lip-updo', 'hero-cutout', { focal: '100% 50%' })
 
 // 인물과 카피를 나란히 두는 폭 (그 아래는 세로로 쌓여 화면보다 길어지므로 고정하지 않음)
 const MOTION_SPLIT = `${MOTION_OK} and (min-width: 80rem)`
 
 /**
  * 캠페인 히어로
- * - 배경을 지운 인물이 브랜드 레드 배경 위에 바로 섬 (사진 테두리 없음)
+ * - 인물 사진이 검은 배경에 그대로 이어짐 (사진 테두리 없음)
  * - 1280px 이상: 인물이 화면 높이를 가득 채우고 왼쪽 빈 곳에 카피와 MAC
  * - 그 이하: 인물 → 하단에 걸친 MAC → 카피 블록
  */
@@ -71,13 +72,14 @@ export function HeroSection() {
   }
 
   return (
-    <section ref={ref} data-surface="red" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] min-[80rem]:h-[var(--hero-h)] min-[80rem]:[--hero-h:min(100svh,64vw)]">
-      {/* 사진 왼쪽은 투명하게 비어 있어 카피와 겹치지 않음 (어깨가 화면 오른쪽 끝에 붙음) */}
+    <section ref={ref} data-surface="dark" className="relative overflow-hidden min-[80rem]:h-[var(--hero-h)] min-[80rem]:[--hero-h:min(100svh,64vw)]">
+      {/* 사진 왼쪽은 투명하게 비어 있어 카피와 겹치지 않음 */}
       <div
         data-hero-mask
         className="relative aspect-square overflow-hidden md:aspect-[3/2] min-[80rem]:absolute min-[80rem]:right-0 min-[80rem]:top-0 min-[80rem]:h-full"
       >
-        <div data-hero-img className="size-full">
+        {/* 세로로 쌓이는 화면에서는 사진 아래쪽을 검은 배경에 자연스럽게 묻음 */}
+        <div data-hero-img className="size-full [mask-image:linear-gradient(#000_70%,transparent)] min-[80rem]:[mask-image:none]">
           <SmartImage image={CAMPAIGN} priority sizes="(max-width: 767px) 150vw, (max-width: 1023px) 100vw, 150svh" />
         </div>
       </div>
@@ -89,7 +91,7 @@ export function HeroSection() {
         <span className="sr-only">MAC</span>
         <span aria-hidden="true" className="inline-flex">
           {[...'MAC'].map((char, i) => (
-            <span key={i} data-hero-letter className="inline-block">
+            <span key={i} data-hero-letter className={cn('inline-block', char === 'A' && 'text-red')}>
               {char}
             </span>
           ))}

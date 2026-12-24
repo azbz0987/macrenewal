@@ -20,7 +20,7 @@ type ProductModalProps = {
  * 제품 퀵뷰 모달
  * - Desktop: 중앙 스플릿 다이얼로그 / Mobile: 하단에서 올라오는 시트
  * - 포커스 트랩 · ESC · 배경 클릭 닫기 · 스크롤 잠금 · 닫으면 카드로 포커스 복귀
- * - 셰이드 선택 → 스와치·배경 액센트 변경
+ * - 셰이드 선택 → 그 색의 제품 사진으로 부드럽게 전환. 모든 사진을 겹쳐 미리 불러와 깜빡임이 없음
  */
 export function ProductModal({ product, onClose }: ProductModalProps) {
   // 페이지 섹션의 쌓임 맥락에 갇히지 않도록 body에 렌더링 (헤더보다 위)
@@ -77,14 +77,33 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
       >
         {/* Visual */}
         <div className="relative ratio-square md:aspect-auto md:h-full" style={{ background: shade?.hex }}>
-          <SmartImage image={product.image} className="absolute inset-0" />
-          <ChromeBadge className="absolute left-4 top-4">{product.collection}</ChromeBadge>
+          {shade?.image ? (
+            product.shades.map(
+              (s) =>
+                s.image && (
+                  <div
+                    key={s.id}
+                    aria-hidden={s.id !== shade.id}
+                    className={cn(
+                      'absolute inset-0 transition-opacity',
+                      // 새 사진이 위에서 나타난 뒤에 이전 사진을 치움 → 전환 중 배경색이 비치지 않음
+                      s.id === shade.id ? 'z-[1] opacity-100 duration-300 ease-out' : 'opacity-0 delay-300 duration-0',
+                    )}
+                  >
+                    <SmartImage image={s.image} priority={s.id === shade.id} sizes="(min-width:1024px) 512px, (min-width:768px) 50vw, 100vw" />
+                  </div>
+                ),
+            )
+          ) : (
+            <SmartImage image={product.image} className="absolute inset-0" />
+          )}
+          <ChromeBadge className="absolute left-4 top-4 z-[2]">{product.collection}</ChromeBadge>
           {shade && (
             <motion.div
               key={shade.id}
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
-              className="absolute bottom-4 left-4 flex items-center gap-3 bg-paper px-3 py-2"
+              className="absolute bottom-4 left-4 z-[2] flex items-center gap-3 bg-paper px-3 py-2"
             >
               <span className="size-6 rounded-full" style={{ background: shade.hex }} aria-hidden="true" />
               <span className="t-label">

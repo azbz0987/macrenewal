@@ -42,7 +42,7 @@ src/
 ### 원시 토큰
 | Token | Hex | 역할 |
 |---|---|---|
-| `--gl-red` | #D6001C | Primary · 히어로, 버튼, 강조 (흰 글자 5.4:1) |
+| `--gl-red` | #D6001C | Primary · 버튼, 강조, 히어로의 A (흰 글자 5.4:1) |
 | `--gl-red-deep` | #A80016 | 레드 호버·눌림 |
 | `--gl-red-light` | #FF5560 | 검정 배경 위 작은 레드 텍스트 |
 | `--gl-chrome` | #C8C8D0 | Secondary · 배지, 장식 |
@@ -51,7 +51,6 @@ src/
 | `--gl-light-gray` | #F2F2F2 | 구획, 서피스 |
 | `--gl-gray-ink` | #26262B | 흰 배경 위 보조 텍스트 (15:1) |
 | `--gl-pink`, `--gl-orange` 등 | — | 이전 GLOSSY 색. 스타일 가이드 예시에만 남아 있고 홈에서는 쓰지 않음 |
-| `--campaign-gradient` | #E4001F → #D6001C → #B90018 | 홈 히어로 배경 (흰 글자) |
 
 ### 시맨틱 토큰 (Light 기준)
 | 이름 | 변수 | Tailwind | 값 |

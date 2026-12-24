@@ -9,7 +9,6 @@ const Styleguide = lazy(() => import('@/pages/Styleguide/Styleguide'))
 
 const withSuspense = (node: ReactNode) => <Suspense fallback={<Loading variant="page" />}>{node}</Suspense>
 const dark: RouteHandle = { headerTone: 'dark' }
-const red: RouteHandle = { headerTone: 'red' }
 
 /**
  * - /: HOME (STEP 04)
@@ -20,7 +19,7 @@ export const router = createBrowserRouter([
   {
     element: <RootLayout />,
     children: [
-      { path: '/', element: <Home />, handle: red },
+      { path: '/', element: <Home />, handle: dark },
       { path: '/styleguide', element: withSuspense(<Styleguide />), handle: dark },
       { path: '/collection', element: <ComingSoon page="Collection" />, handle: dark },
       { path: '/collection/:slug', element: <ComingSoon page="Product detail" />, handle: dark },

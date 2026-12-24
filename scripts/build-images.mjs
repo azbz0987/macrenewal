@@ -8,6 +8,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
 import { IMAGES, PRESETS } from './image-sources.mjs'
+import { heroOnBlack, recolorShade, studioBackdrop } from './shade-tools.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, '.image-cache')
@@ -27,7 +28,7 @@ function downloadUrl(img) {
 }
 
 async function fetchOriginal(img) {
-  const file = join(CACHE, `${img.name}.jpg`)
+  const file = join(CACHE, `${img.cache ?? img.name}.jpg`)
   if ((!force || !img.src) && (await exists(file))) return file
   if (!img.src) throw new Error(`${img.name}: 직접 제공한 원본이 .image-cache에 없음`)
   const res = await fetch(downloadUrl(img))
@@ -83,98 +84,6 @@ async function vividPink(input, gain, keep) {
   return sharp(data, { raw: info }).jpeg({ quality: 97 }).toBuffer()
 }
 
-/** 핑크 배경을 브랜드 레드로 바꿈. 밝기 변화(그림자·빛)는 유지 · keep: 원래 색을 남길 타원 [cx, cy, rx, ry] */
-async function redBackdrop(input, { keep } = {}) {
-  const { data, info } = await sharp(input).removeAlpha().raw().toBuffer({ resolveWithObject: true })
-  const { width: W, height: H } = info
-  // 노이즈가 얼룩이 되지 않도록 흐린 사본에서 색을 판단
-  const soft = await sharp(data, { raw: info }).blur(6).raw().toBuffer()
-  const luma = (d, i) => 0.3 * d[i] + 0.59 * d[i + 1] + 0.11 * d[i + 2]
-  const maskAt = (i) => {
-    const [r, g, b] = [soft[i], soft[i + 1], soft[i + 2]]
-    // 그림자 속 핑크도 잡도록 밝기와 무관한 채도로 비교. 검은 케이스에 비친 색은 빼고, 빛 반사로 옅어진 배경은 포함
-    const min = r < 70 ? 0.22 : r < 170 ? 0.12 : 0.03
-    let m = Math.min(1, Math.max(0, ((b - g) / r + 0.03) / 0.07)) * Math.min(1, Math.max(0, ((r - g) / r - min) / 0.08))
-    if (r < 170) m *= Math.min(1, Math.max(0, (r - b) / r / 0.06))
-    if (keep) {
-      const [x, y] = [((i / 3) % W) / W, Math.floor(i / 3 / W) / H]
-      const d = Math.hypot((x - keep[0]) / keep[2], (y - keep[1]) / keep[3])
-      m *= Math.min(1, Math.max(0, (d - 0.97) / 0.06))
-    }
-    return m
-  }
-  let sum = 0
-  let n = 0
-  for (let i = 0; i < data.length; i += 30) if (maskAt(i) > 0.9) { sum += luma(soft, i); n++ }
-  const base = sum / n
-  const RED = [214, 0, 28]
-  for (let i = 0; i < data.length; i += 3) {
-    const m = maskAt(i)
-    if (!m) continue
-    const k = luma(data, i) / base
-    for (let c = 0; c < 3; c++) {
-      const v = k <= 1 ? RED[c] * k : RED[c] + (255 - RED[c]) * Math.min(1, (k - 1) * 0.45)
-      data[i + c] = Math.round(data[i + c] * (1 - m) + v * m)
-    }
-  }
-  return sharp(data, { raw: info }).jpeg({ quality: 97 }).toBuffer()
-}
-
-/**
- * 밝은 단색 배경을 지워 투명 PNG로 만듦 (가장자리에서 이어진 밝고 차가운 색만 배경으로 봄)
- * bottom: 남길 높이 비율 · canvas: 결과 가로세로 비율. 인물은 오른쪽 아래에 붙이고 남는 왼쪽은 투명
- */
-async function cutoutLight(input, { bottom, canvas }) {
-  const meta = await sharp(input).metadata()
-  const { data, info } = await sharp(input).extract({ left: 0, top: 0, width: meta.width, height: Math.round(meta.height * bottom) }).removeAlpha().raw().toBuffer({ resolveWithObject: true })
-  const { width: W, height: H } = info
-  const N = W * H
-  const clamp = (v) => Math.min(1, Math.max(0, v))
-  const t = new Float32Array(N) // 1 = 배경
-  for (let i = 0; i < N; i++) {
-    const [r, g, b] = [data[i * 3], data[i * 3 + 1], data[i * 3 + 2]]
-    t[i] = Math.min(clamp((0.3 * r + 0.59 * g + 0.11 * b - 45) / 135), clamp((b - r + 50) / 55))
-  }
-  // 위·왼쪽·오른쪽 가장자리에서 이어진 배경만 고름 (눈 흰자·하이라이트 보호)
-  const seen = Buffer.alloc(N)
-  const queue = []
-  for (let x = 0; x < W; x++) queue.push(x)
-  for (let y = 0; y < H; y++) queue.push(y * W, y * W + W - 1)
-  while (queue.length) {
-    const i = queue.pop()
-    if (seen[i] || t[i] < 0.6) continue
-    seen[i] = 255
-    const x = i % W
-    if (x) queue.push(i - 1)
-    if (x < W - 1) queue.push(i + 1)
-    if (i >= W) queue.push(i - W)
-    if (i < N - W) queue.push(i + W)
-  }
-  const one = { raw: { width: W, height: H, channels: 1 } }
-  const near = await sharp(seen, one).blur(4).extractChannel(0).raw().toBuffer()
-  // 경계에 섞인 배경색을 빼기 위해 주변 배경색을 구함
-  const onlyBack = Buffer.alloc(N * 3)
-  for (let i = 0; i < N; i++) if (seen[i]) for (let c = 0; c < 3; c++) onlyBack[i * 3 + c] = data[i * 3 + c]
-  const backBlur = await sharp(onlyBack, { raw: info }).blur(20).raw().toBuffer()
-  const backCount = await sharp(seen, one).blur(20).extractChannel(0).raw().toBuffer()
-  const out = Buffer.alloc(N * 4)
-  for (let i = 0; i < N; i++) {
-    const mix = near[i] > 4 ? t[i] : 0
-    const a = clamp((1 - mix - 0.12) / 0.8)
-    for (let c = 0; c < 3; c++) {
-      let v = data[i * 3 + c]
-      if (mix > 0.03 && a > 0) v = (v - mix * ((backBlur[i * 3 + c] * 255) / Math.max(1, backCount[i]))) / Math.max(0.2, 1 - mix)
-      out[i * 4 + c] = Math.min(255, Math.max(0, Math.round(v)))
-    }
-    out[i * 4 + 3] = Math.round(255 * a)
-  }
-  const left = Math.max(0, Math.round(H * canvas) - W)
-  return sharp(out, { raw: { width: W, height: H, channels: 4 } })
-    .extend({ left, background: { r: 0, g: 0, b: 0, alpha: 0 } })
-    .png({ compressionLevel: 3 })
-    .toBuffer()
-}
-
 async function build(img) {
   const file = await fetchOriginal(img)
   // 좌우 반전·색조 보정이 있으면 먼저 적용한 이미지를 원본으로 사용
@@ -185,8 +94,9 @@ async function build(img) {
     if (img.hue || img.saturate) edit = edit.modulate({ hue: img.hue ?? 0, saturation: img.saturate ?? 1 })
     original = await edit.jpeg({ quality: 95 }).toBuffer()
   }
-  if (img.cutout) original = await cutoutLight(original, img.cutout)
-  if (img.redBackdrop) original = await redBackdrop(original, img.redBackdrop)
+  if (img.heroOnBlack) original = await heroOnBlack(original, img.heroOnBlack)
+  if (img.studio) original = await studioBackdrop(original, img.studio)
+  if (img.shade) original = await recolorShade(original, img.shade)
   if (img.vividPink) original = await vividPink(original, img.vividPink, img.vividKeep)
   if (img.extend?.smoothTop) original = await extendTopSmooth(original, img.extend.smoothTop)
   else if (img.extend) {
@@ -205,7 +115,7 @@ async function build(img) {
   }
   const meta = await sharp(original).metadata()
   const { dominant } = await sharp(original).stats()
-  const placeholder = img.cutout ? 'transparent' : `#${[dominant.r, dominant.g, dominant.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
+  const placeholder = img.heroOnBlack ? 'transparent' : `#${[dominant.r, dominant.g, dominant.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
   const dir = join(OUT, img.folder)
   await mkdir(dir, { recursive: true })
 

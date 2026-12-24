@@ -11,19 +11,20 @@ export const COLLECTIONS: Collection[] = [
 ]
 
 // 제품명·가격·셰이드·색상 코드: maccosmetics.co.kr (2026-12-22 확인). 설명 문구는 직접 작성
+// 셰이드 사진은 실제 MAC 제품 사진의 내용물 색을 색상 코드에 맞춰 보정한 것 (scripts/shade-tools.mjs)
 export const FEATURED_PRODUCTS = {
   lipstick: {
     id: 'p-macximal', slug: 'macximal-silky-matte-lipstick', name: 'M·A·Cximal Silky Matte Lipstick', collection: 'M·A·Cximal', categoryId: 'lip', price: 39000,
     tagline: 'Silky matte lipstick',
     description: '맥 하면 떠오르는 총알 모양 립스틱\n실크처럼 발리고 매트하게 마무리돼요',
     texture: 'Silky matte',
-    image: getImage('mac-lipstick-petals', 'tall'),
+    image: getImage('mac-lipstick-petals-red-rock', 'tall'),
     hoverImage: getImage('mac-lipstick-closeup', 'square'),
     shades: [
-      { id: 'red-rock', code: '01', name: 'Red Rock', hex: '#AB1424', finish: 'matte' },
-      { id: 'lady-danger', code: '02', name: 'Lady Danger', hex: '#C8342A', finish: 'matte' },
-      { id: 'candy-yum-yum', code: '03', name: 'Candy Yum-Yum', hex: '#EC5697', finish: 'matte' },
-      { id: 'morange', code: '04', name: 'Morange', hex: '#E9513E', finish: 'matte' },
+      { id: 'red-rock', code: '01', name: 'Red Rock', hex: '#AB1424', finish: 'matte', image: getImage('mac-lipstick-petals-red-rock', 'tall') },
+      { id: 'lady-danger', code: '02', name: 'Lady Danger', hex: '#C8342A', finish: 'matte', image: getImage('mac-lipstick-petals-lady-danger', 'tall') },
+      { id: 'candy-yum-yum', code: '03', name: 'Candy Yum-Yum', hex: '#EC5697', finish: 'matte', image: getImage('mac-lipstick-petals-candy-yum-yum', 'tall') },
+      { id: 'morange', code: '04', name: 'Morange', hex: '#E9513E', finish: 'matte', image: getImage('mac-lipstick-petals-morange', 'tall') },
     ],
   },
   powder: {
@@ -31,12 +32,12 @@ export const FEATURED_PRODUCTS = {
     tagline: 'Powder and foundation in one',
     description: '파우더와 파운데이션을 하나로 합친 콤팩트\n가방에 넣어 다니며 수정 화장하기 좋아요',
     texture: 'Pressed powder',
-    image: getImage('mac-powder-compact', 'product'),
+    image: getImage('mac-powder-compact-nc15', 'product'),
     hoverImage: getImage('mac-studio-fix-lid', 'product'),
     shades: [
-      { id: 'pp-nc15', code: '01', name: 'NC15', hex: '#DABB96', finish: 'matte' },
-      { id: 'pp-nc20', code: '02', name: 'NC20', hex: '#CEA778', finish: 'matte' },
-      { id: 'pp-n18', code: '03', name: 'N18', hex: '#D4AB87', finish: 'matte' },
+      { id: 'pp-nc15', code: '01', name: 'NC15', hex: '#DABB96', finish: 'matte', image: getImage('mac-powder-compact-nc15', 'product') },
+      { id: 'pp-nc20', code: '02', name: 'NC20', hex: '#CEA778', finish: 'matte', image: getImage('mac-powder-compact-nc20', 'product') },
+      { id: 'pp-n18', code: '03', name: 'N18', hex: '#D4AB87', finish: 'matte', image: getImage('mac-powder-compact-n18', 'product') },
     ],
   },
   foundation: {
@@ -44,12 +45,12 @@ export const FEATURED_PRODUCTS = {
     tagline: 'Soft matte foundation',
     description: '피부 결을 매끈하게 정리하는 리퀴드 파운데이션\n보송하지만 답답하지 않은 소프트 매트예요',
     texture: 'Soft matte fluid',
-    image: getImage('mac-foundation-bottle', 'square'),
+    image: getImage('mac-foundation-studio-nc15', 'square'),
     hoverImage: getImage('texture-cream-swatch-duo', 'square'),
     shades: [
-      { id: 'sf-nc15', code: '01', name: 'NC15', hex: '#DCC1A7', finish: 'matte' },
-      { id: 'sf-nc25', code: '02', name: 'NC25', hex: '#DDB88A', finish: 'matte' },
-      { id: 'sf-nc35', code: '03', name: 'NC35', hex: '#C18E64', finish: 'matte' },
+      { id: 'sf-nc15', code: '01', name: 'NC15', hex: '#DCC1A7', finish: 'matte', image: getImage('mac-foundation-studio-nc15', 'square') },
+      { id: 'sf-nc25', code: '02', name: 'NC25', hex: '#DDB88A', finish: 'matte', image: getImage('mac-foundation-studio-nc25', 'square') },
+      { id: 'sf-nc35', code: '03', name: 'NC35', hex: '#C18E64', finish: 'matte', image: getImage('mac-foundation-studio-nc35', 'square') },
     ],
   },
   highlighter: {
@@ -57,12 +58,12 @@ export const FEATURED_PRODUCTS = {
     tagline: 'Marbled glow powder',
     description: '마블 무늬로 구운 펄 하이라이터\n광대와 콧대에 쓸어 주면 은은하게 빛나요',
     texture: 'Baked pearl powder',
-    image: getImage('mac-skinfinish-pink', 'square'),
+    image: getImage('mac-skinfinish-pink-soft-gentle', 'square'),
     hoverImage: getImage('texture-silver-glitter', 'square'),
     shades: [
-      { id: 'soft-gentle', code: '01', name: 'Soft & Gentle', hex: '#E3BFB3', finish: 'shimmer' },
-      { id: 'global-glow', code: '02', name: 'Global Glow', hex: '#D69E79', finish: 'shimmer' },
-      { id: 'lightscapade', code: '03', name: 'Lightscapade', hex: '#F5E7CD', finish: 'shimmer' },
+      { id: 'soft-gentle', code: '01', name: 'Soft & Gentle', hex: '#E3BFB3', finish: 'shimmer', image: getImage('mac-skinfinish-pink-soft-gentle', 'square') },
+      { id: 'global-glow', code: '02', name: 'Global Glow', hex: '#D69E79', finish: 'shimmer', image: getImage('mac-skinfinish-pink-global-glow', 'square') },
+      { id: 'lightscapade', code: '03', name: 'Lightscapade', hex: '#F5E7CD', finish: 'shimmer', image: getImage('mac-skinfinish-pink-lightscapade', 'square') },
     ],
   },
   retroMatte: {
@@ -70,13 +71,13 @@ export const FEATURED_PRODUCTS = {
     tagline: 'Full matte lipstick',
     description: '윤기를 완전히 걷어 낸 진한 매트 립스틱\n한 번만 발라도 색이 또렷하게 올라와요',
     texture: 'Full matte',
-    image: getImage('mac-lipstick-diagonal', 'product'),
+    image: getImage('mac-lipstick-diagonal-ruby-woo', 'product'),
     hoverImage: getImage('texture-red-lipstick-smear', 'square'),
     shades: [
-      { id: 'ruby-woo', code: '01', name: 'Ruby Woo', hex: '#AF0009', finish: 'matte' },
-      { id: 'dangerous', code: '02', name: 'Dangerous', hex: '#DD3D31', finish: 'matte' },
-      { id: 'all-fired-up', code: '03', name: 'All Fired Up', hex: '#DE0C56', finish: 'matte' },
-      { id: 'flat-out-fabulous', code: '04', name: 'Flat Out Fabulous', hex: '#C21E7C', finish: 'matte' },
+      { id: 'ruby-woo', code: '01', name: 'Ruby Woo', hex: '#AF0009', finish: 'matte', image: getImage('mac-lipstick-diagonal-ruby-woo', 'product') },
+      { id: 'dangerous', code: '02', name: 'Dangerous', hex: '#DD3D31', finish: 'matte', image: getImage('mac-lipstick-diagonal-dangerous', 'product') },
+      { id: 'all-fired-up', code: '03', name: 'All Fired Up', hex: '#DE0C56', finish: 'matte', image: getImage('mac-lipstick-diagonal-all-fired-up', 'product') },
+      { id: 'flat-out-fabulous', code: '04', name: 'Flat Out Fabulous', hex: '#C21E7C', finish: 'matte', image: getImage('mac-lipstick-diagonal-flat-out-fabulous', 'product') },
     ],
   },
 } satisfies Record<string, ProductDetail>

@@ -6725,18 +6725,18 @@
       "licenseUrl": "https://unsplash.com/license"
     }
   },
-  "mac-lipstick-petals": {
-    "name": "mac-lipstick-petals",
+  "mac-lipstick-petals-red-rock": {
+    "name": "mac-lipstick-petals-red-rock",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "LIP 제품 메인",
-    "alt": "꽃잎 사이에 선 MAC 레드 립스틱과 검은 뚜껑",
+    "slot": "M·A·Cximal · Red Rock",
+    "alt": "MAC 립스틱 Red Rock 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
     "placeholder": "#080808",
     "original": {
       "width": 3647,
@@ -6749,20 +6749,173 @@
           {
             "w": 480,
             "h": 720,
-            "avif": "/assets/images/products/mac-lipstick-petals-tall-480.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-tall-480.webp"
+            "avif": "/assets/images/products/mac-lipstick-petals-red-rock-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-red-rock-tall-480.webp"
           },
           {
             "w": 800,
             "h": 1200,
-            "avif": "/assets/images/products/mac-lipstick-petals-tall-800.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-tall-800.webp"
+            "avif": "/assets/images/products/mac-lipstick-petals-red-rock-tall-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-red-rock-tall-800.webp"
           },
           {
             "w": 1200,
             "h": 1800,
-            "avif": "/assets/images/products/mac-lipstick-petals-tall-1200.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-tall-1200.webp"
+            "avif": "/assets/images/products/mac-lipstick-petals-red-rock-tall-1200.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-red-rock-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-petals-lady-danger": {
+    "name": "mac-lipstick-petals-lady-danger",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "M·A·Cximal · Lady Danger",
+    "alt": "MAC 립스틱 Lady Danger 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
+    "original": {
+      "width": 3647,
+      "height": 2431
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-1200.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-petals-candy-yum-yum": {
+    "name": "mac-lipstick-petals-candy-yum-yum",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "M·A·Cximal · Candy Yum-Yum",
+    "alt": "MAC 립스틱 Candy Yum-Yum 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
+    "original": {
+      "width": 3647,
+      "height": 2431
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-1200.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-petals-morange": {
+    "name": "mac-lipstick-petals-morange",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "M·A·Cximal · Morange",
+    "alt": "MAC 립스틱 Morange 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
+    "original": {
+      "width": 3647,
+      "height": 2431
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/products/mac-lipstick-petals-morange-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-morange-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-lipstick-petals-morange-tall-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-morange-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/products/mac-lipstick-petals-morange-tall-1200.avif",
+            "webp": "/assets/images/products/mac-lipstick-petals-morange-tall-1200.webp"
           }
         ]
       }
@@ -6827,18 +6980,18 @@
       "licenseUrl": "https://unsplash.com/license"
     }
   },
-  "mac-lipstick-diagonal": {
-    "name": "mac-lipstick-diagonal",
+  "mac-lipstick-diagonal-ruby-woo": {
+    "name": "mac-lipstick-diagonal-ruby-woo",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "LIP 제품 메인",
-    "alt": "검정과 빨강 배경 위에 선 MAC 레드 립스틱",
+    "slot": "Retro Matte · Ruby Woo",
+    "alt": "MAC 립스틱 Ruby Woo 컬러, 검정과 빨강 배경 위에 선 립스틱",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
     "placeholder": "#080808",
     "original": {
       "width": 4875,
@@ -6851,20 +7004,20 @@
           {
             "w": 400,
             "h": 533,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-product-400.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-product-400.webp"
+            "avif": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-400.webp"
           },
           {
             "w": 720,
             "h": 960,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-product-720.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-product-720.webp"
+            "avif": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-720.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-720.webp"
           },
           {
             "w": 1080,
             "h": 1440,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-product-1080.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-product-1080.webp"
+            "avif": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-1080.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-1080.webp"
           }
         ]
       }
@@ -6878,22 +7031,22 @@
       "licenseUrl": "https://unsplash.com/license"
     }
   },
-  "mac-powder-compact": {
-    "name": "mac-powder-compact",
+  "mac-lipstick-diagonal-dangerous": {
+    "name": "mac-lipstick-diagonal-dangerous",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "FACE 제품 메인",
-    "alt": "빨간 배경 위에 열어 둔 파우더 콤팩트",
+    "slot": "Retro Matte · Dangerous",
+    "alt": "MAC 립스틱 Dangerous 컬러, 검정과 빨강 배경 위에 선 립스틱",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#d80818",
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
     "original": {
-      "width": 4755,
-      "height": 3387
+      "width": 4875,
+      "height": 3250
     },
     "variants": {
       "product": {
@@ -6902,20 +7055,275 @@
           {
             "w": 400,
             "h": 533,
-            "avif": "/assets/images/products/mac-powder-compact-product-400.avif",
-            "webp": "/assets/images/products/mac-powder-compact-product-400.webp"
+            "avif": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-400.webp"
           },
           {
             "w": 720,
             "h": 960,
-            "avif": "/assets/images/products/mac-powder-compact-product-720.avif",
-            "webp": "/assets/images/products/mac-powder-compact-product-720.webp"
+            "avif": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-720.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-720.webp"
           },
           {
-            "w": 998,
-            "h": 1331,
-            "avif": "/assets/images/products/mac-powder-compact-product-998.avif",
-            "webp": "/assets/images/products/mac-powder-compact-product-998.webp"
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-1080.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-diagonal-all-fired-up": {
+    "name": "mac-lipstick-diagonal-all-fired-up",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Retro Matte · All Fired Up",
+    "alt": "MAC 립스틱 All Fired Up 컬러, 검정과 빨강 배경 위에 선 립스틱",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
+    "original": {
+      "width": 4875,
+      "height": 3250
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-720.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-1080.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-lipstick-diagonal-flat-out-fabulous": {
+    "name": "mac-lipstick-diagonal-flat-out-fabulous",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Retro Matte · Flat Out Fabulous",
+    "alt": "MAC 립스틱 Flat Out Fabulous 컬러, 검정과 빨강 배경 위에 선 립스틱",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
+    "original": {
+      "width": 4875,
+      "height": 3250
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-720.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-1080.avif",
+            "webp": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-powder-compact-nc15": {
+    "name": "mac-powder-compact-nc15",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Powder · NC15",
+    "alt": "MAC 파우더 NC15 컬러, 빨간 배경 위에 열어 둔 콤팩트",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#d80818",
+    "original": {
+      "width": 1497,
+      "height": 1997
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-powder-compact-nc15-product-400.avif",
+            "webp": "/assets/images/products/mac-powder-compact-nc15-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-powder-compact-nc15-product-720.avif",
+            "webp": "/assets/images/products/mac-powder-compact-nc15-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-powder-compact-nc15-product-1080.avif",
+            "webp": "/assets/images/products/mac-powder-compact-nc15-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
+      "author": "@nickelinanoel",
+      "profile": "https://unsplash.com/@nickelinanoel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-powder-compact-nc20": {
+    "name": "mac-powder-compact-nc20",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Powder · NC20",
+    "alt": "MAC 파우더 NC20 컬러, 빨간 배경 위에 열어 둔 콤팩트",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#d80818",
+    "original": {
+      "width": 1497,
+      "height": 1997
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-powder-compact-nc20-product-400.avif",
+            "webp": "/assets/images/products/mac-powder-compact-nc20-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-powder-compact-nc20-product-720.avif",
+            "webp": "/assets/images/products/mac-powder-compact-nc20-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-powder-compact-nc20-product-1080.avif",
+            "webp": "/assets/images/products/mac-powder-compact-nc20-product-1080.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
+      "author": "@nickelinanoel",
+      "profile": "https://unsplash.com/@nickelinanoel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-powder-compact-n18": {
+    "name": "mac-powder-compact-n18",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Powder · N18",
+    "alt": "MAC 파우더 N18 컬러, 빨간 배경 위에 열어 둔 콤팩트",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#d80818",
+    "original": {
+      "width": 1497,
+      "height": 1997
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-powder-compact-n18-product-400.avif",
+            "webp": "/assets/images/products/mac-powder-compact-n18-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-powder-compact-n18-product-720.avif",
+            "webp": "/assets/images/products/mac-powder-compact-n18-product-720.webp"
+          },
+          {
+            "w": 1080,
+            "h": 1440,
+            "avif": "/assets/images/products/mac-powder-compact-n18-product-1080.avif",
+            "webp": "/assets/images/products/mac-powder-compact-n18-product-1080.webp"
           }
         ]
       }
@@ -6980,22 +7388,22 @@
       "licenseUrl": "https://unsplash.com/license"
     }
   },
-  "mac-foundation-bottle": {
-    "name": "mac-foundation-bottle",
+  "mac-foundation-studio-nc15": {
+    "name": "mac-foundation-studio-nc15",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "FACE 제품 메인",
-    "alt": "빨간 배경 위에 놓인 MAC Studio Fix Fluid 병",
+    "slot": "Studio Fix Fluid · NC15",
+    "alt": "MAC 파운데이션 NC15 컬러, 검은 배경과 빨간 파우치 앞에 세운 병",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#d80818",
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
     "original": {
-      "width": 4755,
-      "height": 3387
+      "width": 5000,
+      "height": 3340
     },
     "variants": {
       "square": {
@@ -7004,20 +7412,173 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-foundation-bottle-square-400.avif",
-            "webp": "/assets/images/products/mac-foundation-bottle-square-400.webp"
+            "avif": "/assets/images/products/mac-foundation-studio-nc15-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc15-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-foundation-bottle-square-800.avif",
-            "webp": "/assets/images/products/mac-foundation-bottle-square-800.webp"
+            "avif": "/assets/images/products/mac-foundation-studio-nc15-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc15-square-800.webp"
           },
           {
-            "w": 946,
-            "h": 946,
-            "avif": "/assets/images/products/mac-foundation-bottle-square-946.avif",
-            "webp": "/assets/images/products/mac-foundation-bottle-square-946.webp"
+            "w": 1120,
+            "h": 1120,
+            "avif": "/assets/images/products/mac-foundation-studio-nc15-square-1120.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc15-square-1120.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/vOg8U-JK4Rw",
+      "author": "@zahrinlukman",
+      "profile": "https://unsplash.com/@zahrinlukman",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-foundation-studio-nc25": {
+    "name": "mac-foundation-studio-nc25",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Fluid · NC25",
+    "alt": "MAC 파운데이션 NC25 컬러, 검은 배경과 빨간 파우치 앞에 세운 병",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
+    "original": {
+      "width": 5000,
+      "height": 3340
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-foundation-studio-nc25-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc25-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-foundation-studio-nc25-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc25-square-800.webp"
+          },
+          {
+            "w": 1120,
+            "h": 1120,
+            "avif": "/assets/images/products/mac-foundation-studio-nc25-square-1120.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc25-square-1120.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/vOg8U-JK4Rw",
+      "author": "@zahrinlukman",
+      "profile": "https://unsplash.com/@zahrinlukman",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-foundation-studio-nc35": {
+    "name": "mac-foundation-studio-nc35",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Fluid · NC35",
+    "alt": "MAC 파운데이션 NC35 컬러, 검은 배경과 빨간 파우치 앞에 세운 병",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#080808",
+    "original": {
+      "width": 5000,
+      "height": 3340
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-foundation-studio-nc35-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc35-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-foundation-studio-nc35-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc35-square-800.webp"
+          },
+          {
+            "w": 1120,
+            "h": 1120,
+            "avif": "/assets/images/products/mac-foundation-studio-nc35-square-1120.avif",
+            "webp": "/assets/images/products/mac-foundation-studio-nc35-square-1120.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/vOg8U-JK4Rw",
+      "author": "@zahrinlukman",
+      "profile": "https://unsplash.com/@zahrinlukman",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-skinfinish-pink-soft-gentle": {
+    "name": "mac-skinfinish-pink-soft-gentle",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Mineralize Skinfinish · Soft & Gentle",
+    "alt": "MAC 하이라이터 Soft & Gentle 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#c80818",
+    "original": {
+      "width": 1212,
+      "height": 1212
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-400.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-800.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-1200.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-1200.webp"
           }
         ]
       }
@@ -7031,22 +7592,22 @@
       "licenseUrl": "https://unsplash.com/license"
     }
   },
-  "mac-skinfinish-pink": {
-    "name": "mac-skinfinish-pink",
+  "mac-skinfinish-pink-global-glow": {
+    "name": "mac-skinfinish-pink-global-glow",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "FACE 제품 메인",
-    "alt": "핑크 마블 펄이 담긴 MAC 콤팩트",
+    "slot": "Mineralize Skinfinish · Global Glow",
+    "alt": "MAC 하이라이터 Global Glow 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#d80818",
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#c80818",
     "original": {
-      "width": 4755,
-      "height": 3387
+      "width": 1212,
+      "height": 1212
     },
     "variants": {
       "square": {
@@ -7055,20 +7616,71 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-skinfinish-pink-square-400.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-square-400.webp"
+            "avif": "/assets/images/products/mac-skinfinish-pink-global-glow-square-400.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-global-glow-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-skinfinish-pink-square-800.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-square-800.webp"
+            "avif": "/assets/images/products/mac-skinfinish-pink-global-glow-square-800.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-global-glow-square-800.webp"
           },
           {
-            "w": 808,
-            "h": 808,
-            "avif": "/assets/images/products/mac-skinfinish-pink-square-808.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-square-808.webp"
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-skinfinish-pink-global-glow-square-1200.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-global-glow-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
+      "author": "@nickelinanoel",
+      "profile": "https://unsplash.com/@nickelinanoel",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "mac-skinfinish-pink-lightscapade": {
+    "name": "mac-skinfinish-pink-lightscapade",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Mineralize Skinfinish · Lightscapade",
+    "alt": "MAC 하이라이터 Lightscapade 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
+    "placeholder": "#c80818",
+    "original": {
+      "width": 1212,
+      "height": 1212
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-400.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-800.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-1200.avif",
+            "webp": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-1200.webp"
           }
         ]
       }
@@ -7382,21 +7994,21 @@
       "licenseUrl": "https://www.pexels.com/license/"
     }
   },
-  "hero-gloss-red": {
-    "name": "hero-gloss-red",
+  "hero-red-lip-updo": {
+    "name": "hero-red-lip-updo",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 메인",
-    "alt": "블랙 터번을 두르고 글로시한 레드 립을 바른 채 옆을 보는 모델",
+    "alt": "올림머리에 레드 립을 바르고 턱에 손을 댄 모델",
     "decorative": false,
     "caution": null,
     "placeholder": "transparent",
     "original": {
-      "width": 5888,
-      "height": 3925
+      "width": 2400,
+      "height": 1600
     },
     "variants": {
       "hero-cutout": {
@@ -7405,29 +8017,29 @@
           {
             "w": 960,
             "h": 640,
-            "avif": "/assets/images/hero/hero-gloss-red-hero-cutout-960.avif",
-            "webp": "/assets/images/hero/hero-gloss-red-hero-cutout-960.webp"
+            "avif": "/assets/images/hero/hero-red-lip-updo-hero-cutout-960.avif",
+            "webp": "/assets/images/hero/hero-red-lip-updo-hero-cutout-960.webp"
           },
           {
             "w": 1600,
             "h": 1067,
-            "avif": "/assets/images/hero/hero-gloss-red-hero-cutout-1600.avif",
-            "webp": "/assets/images/hero/hero-gloss-red-hero-cutout-1600.webp"
+            "avif": "/assets/images/hero/hero-red-lip-updo-hero-cutout-1600.avif",
+            "webp": "/assets/images/hero/hero-red-lip-updo-hero-cutout-1600.webp"
           },
           {
             "w": 2400,
             "h": 1600,
-            "avif": "/assets/images/hero/hero-gloss-red-hero-cutout-2400.avif",
-            "webp": "/assets/images/hero/hero-gloss-red-hero-cutout-2400.webp"
+            "avif": "/assets/images/hero/hero-red-lip-updo-hero-cutout-2400.avif",
+            "webp": "/assets/images/hero/hero-red-lip-updo-hero-cutout-2400.webp"
           }
         ]
       }
     },
     "source": {
       "provider": "Pexels",
-      "page": "https://www.pexels.com/photo/29003418/",
-      "author": "Gabriel Skibo",
-      "profile": "https://www.pexels.com/@gabriel-skibo-653347394",
+      "page": "https://www.pexels.com/photo/22885538/",
+      "author": "Ní Chần",
+      "profile": "https://www.pexels.com/@ni-ch-n-1064095849",
       "license": "Pexels License",
       "licenseUrl": "https://www.pexels.com/license/"
     }
