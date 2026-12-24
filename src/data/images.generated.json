@@ -9031,8 +9031,8 @@
     "caution": "사용자가 제공한 파일. 원작자·라이선스 미확인",
     "placeholder": "transparent",
     "original": {
-      "width": 1174,
-      "height": 782
+      "width": 1585,
+      "height": 1057
     },
     "variants": {
       "hero-cutout": {
@@ -9045,10 +9045,10 @@
             "webp": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-960.webp"
           },
           {
-            "w": 1173,
-            "h": 782,
-            "avif": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-1173.avif",
-            "webp": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-1173.webp"
+            "w": 1585,
+            "h": 1057,
+            "avif": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-1585.avif",
+            "webp": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-1585.webp"
           }
         ]
       }

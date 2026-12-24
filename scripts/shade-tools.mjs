@@ -38,8 +38,9 @@ export async function packshot(input, { ratio, fill = 0.78, badge = false }) {
 /**
  * 가로 인물 사진의 왼쪽을 검은 히어로 배경에 서서히 이어지게 함 (얼굴과 색은 보정하지 않음)
  * left·width: 사용할 가로 범위(원본 비율) · fade: 왼쪽에서 어두워지는 구간 [시작, 끝] · canvas: 결과 가로/세로 비율
+ * scale: 결과 높이에서 사진이 차지할 비율 (위에 붙이고, 남는 아래쪽은 배경으로 이어짐)
  */
-export async function heroOnBlack(input, { left, width, fade, canvas }) {
+export async function heroOnBlack(input, { left, width, fade, canvas, scale }) {
   const PAGE = 17
   const smooth = (v) => clamp(v) ** 2 * (3 - 2 * clamp(v))
   const meta = await sharp(input).metadata()
@@ -53,11 +54,11 @@ export async function heroOnBlack(input, { left, width, fade, canvas }) {
     const x = (p % W) / W
     const y = Math.floor(p / W) / H
     // 메뉴 아이콘이 놓이는 위쪽과 큰 글자 뒤(왼쪽 아래)만 어둡게
-    const shade = (0.42 + 0.58 * smooth(y / 0.2)) * (1 - 0.7 * smooth((y - 0.5) / 0.25) * smooth((0.5 - x) / 0.24))
+    const shade = (0.42 + 0.58 * smooth(y / 0.2)) * (1 - 0.6 * smooth((y - 0.5) / 0.25) * smooth((0.55 - x) / 0.24))
     for (let c = 0; c < 3; c++) out[p * 4 + c] = Math.round(PAGE + ((data[p * 3 + c] * (255 - PAGE)) / 255) * shade)
-    out[p * 4 + 3] = Math.round(255 * smooth((x - fade[0]) / (fade[1] - fade[0])))
+    out[p * 4 + 3] = Math.round(255 * smooth((x - fade[0]) / (fade[1] - fade[0])) * smooth((1 - y) / 0.18))
   }
   return sharp(out, { raw: { width: W, height: H, channels: 4 } })
-    .extend({ left: Math.max(0, Math.round(H * canvas) - W), background: { r: PAGE, g: PAGE, b: PAGE, alpha: 0 } })
+    .extend({ left: Math.max(0, Math.round((H / scale) * canvas) - W), bottom: Math.round(H / scale) - H, background: { r: PAGE, g: PAGE, b: PAGE, alpha: 0 } })
     .png({ compressionLevel: 3 }).toBuffer()
 }
