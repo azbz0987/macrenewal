@@ -1,4 +1,4 @@
-# GLOSSY Design System v0.1
+# MAC Redesign Design System v0.1
 
 > Bold Beauty × Futuristic Editorial
 > 살아 있는 문서: `npm run dev` → http://localhost:5173/styleguide
@@ -42,17 +42,16 @@ src/
 ### 원시 토큰
 | Token | Hex | 역할 |
 |---|---|---|
-| `--gl-pink` | #FF2D8D | Primary · 키 비주얼 |
-| `--gl-orange` | #FF5B35 | Primary · 호버, 임팩트 섹션 |
+| `--gl-red` | #D6001C | Primary · 히어로, 버튼, 강조 (흰 글자 5.4:1) |
+| `--gl-red-deep` | #A80016 | 레드 호버·눌림 |
+| `--gl-red-light` | #FF5560 | 검정 배경 위 작은 레드 텍스트 |
 | `--gl-chrome` | #C8C8D0 | Secondary · 배지, 장식 |
-| `--gl-black` | #111111 | Secondary · 텍스트, 다크 섹션 |
+| `--gl-black` | #111111 | Primary · 텍스트, 다크 섹션 |
 | `--gl-white` | #FFFFFF | Secondary · 기본 배경 |
-| `--gl-soft-pink` | #FFD6E7 | 섹션 리듬 |
 | `--gl-light-gray` | #F2F2F2 | 구획, 서피스 |
-| `--gl-pink-ink` | #D4006A | 흰 배경 위 작은 핑크 텍스트 (5.2:1) |
 | `--gl-gray-ink` | #26262B | 흰 배경 위 보조 텍스트 (15:1) |
-| `--gl-pink-button` | #E0107A | 흰 글자를 올리는 버튼 전용 핑크 (4.6:1) |
-| `--campaign-gradient` | #FF6A2B → #FF2F6E → #FF2D8D | 홈 히어로 배경 (검정 글자, 큰 흰색 MAC 전용) |
+| `--gl-pink`, `--gl-orange` 등 | — | 이전 GLOSSY 색. 스타일 가이드 예시에만 남아 있고 홈에서는 쓰지 않음 |
+| `--campaign-gradient` | #E4001F → #D6001C → #B90018 | 홈 히어로 배경 (흰 글자) |
 
 ### 시맨틱 토큰 (Light 기준)
 | 이름 | 변수 | Tailwind | 값 |
@@ -61,16 +60,16 @@ src/
 | Surface | `--surface` | `bg-surface` | #F2F2F2 |
 | Text Primary | `--fg` | `text-fg` | #111111 |
 | Text Secondary | `--fg-muted` | `text-fg-muted` | #26262B |
-| Accent text | `--accent-fg` | `text-accent-fg` | #D4006A |
+| Accent text | `--accent-fg` | `text-accent-fg` | #D6001C |
 | Border | `--border` | `border-line` | #D9D9DF |
 | Border strong | `--border-strong` | `border-line-strong` | #111111 |
-| Hover | `--hover` | `bg-hover` | #FF5B35 |
-| Hover surface | `--hover-surface` | `bg-hover-surface` | #FFD6E7 |
-| Active | `--active` | `bg-active` | #F04A24 |
+| Hover | `--hover` | `bg-hover` | #A80016 |
+| Hover surface | `--hover-surface` | `bg-hover-surface` | #F2F2F2 |
+| Active | `--active` | `bg-active` | #A80016 |
 | Disabled | `--disabled` / `--disabled-fg` | `bg-disabled` | #E4E4E8 / #9C9CA6 |
 | Success | `--success` / `--success-soft` | `text-success` | #007A4D / #DFF5EA |
 | Error | `--error` / `--error-soft` | `text-error` | #D92D20 / #FFE4E0 |
-| Focus | `--focus` | — | #FF2D8D |
+| Focus | `--focus` | — | #D6001C |
 
 ### Surface 테마
 섹션에 `data-surface="light | soft | gray | dark | pink | orange"` → 시맨틱 토큰 전체 전환.
@@ -210,12 +209,12 @@ Tailwind 기본 `sm`, `2xl`은 비활성화.
 
 ## 사진 톤 기준
 
-- 사진의 주된 색은 핑크·오렌지·레드 계열만 사용. 받쳐 주는 색은 블랙·화이트·실버·피부톤
-- 선명한 비비드 톤을 사용. 파스텔 핑크·연한 오렌지·베이지가 넓게 보이는 사진은 피하고, 조금 흐린 사진은 `saturate`로 채도를 올림
-- 인물은 예쁘게 정돈된 뷰티 화보 위주. 바디 페인팅처럼 인상이 센 사진은 쓰지 않음
+- 사진의 주된 색은 레드·블랙. 받쳐 주는 색은 화이트·실버·골드·피부톤, 핑크는 메이크업에만 사용
+- 선명한 비비드 톤을 사용. 파스텔이나 베이지가 넓게 보이는 사진은 피하고, 조금 흐린 사진은 `saturate`로 채도를 올림
+- 인물은 예쁘게 정돈된 뷰티 화보 위주. 인상이 센 사진은 피하고, 바른 제품이 먼저 보이는 사진을 고름
 - 사진이 잘리지 않도록 원본 비율과 가까운 틀을 씀 (세로 인물은 2:3 `ratio-tall`)
 - 파랑·보라·청록·노랑·무지개색이 눈에 띄는 사진은 쓰지 않음
-- 배경 핑크가 보랏빛으로 치우치면 `image-sources.mjs`의 `hue`로 브랜드 핑크에 맞춤
+- 제품 사진의 핑크 배경은 `image-sources.mjs`의 `redBackdrop`으로 브랜드 레드에 맞춤
 - 예외: Beauty Lab 컬러 팔레트는 여러 색을 사용 (핑크·오렌지·골드·청록·보라·실버)
 
 ## 설명 문구 기준

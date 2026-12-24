@@ -25,7 +25,7 @@ export function SmartImage({ image, className, priority, sizes }: SmartImageProp
       <div
         role="img"
         aria-label={image.alt}
-        className={cn('grid size-full place-items-center bg-soft', className)}
+        className={cn('grid size-full place-items-center bg-surface', className)}
       >
         <span aria-hidden="true" className="chrome grid size-16 place-items-center rounded-full font-display text-4xl text-ink">
           M

@@ -6887,10 +6887,10 @@
       "Product Detail"
     ],
     "slot": "FACE 제품 메인",
-    "alt": "핑크 배경 위에 열어 둔 파우더 콤팩트",
+    "alt": "빨간 배경 위에 열어 둔 파우더 콤팩트",
     "decorative": false,
     "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#c85888",
+    "placeholder": "#d80818",
     "original": {
       "width": 4755,
       "height": 3387
@@ -6989,10 +6989,10 @@
       "Product Detail"
     ],
     "slot": "FACE 제품 메인",
-    "alt": "핑크 배경 위에 놓인 MAC Studio Fix Fluid 병",
+    "alt": "빨간 배경 위에 놓인 MAC Studio Fix Fluid 병",
     "decorative": false,
     "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#c85888",
+    "placeholder": "#d80818",
     "original": {
       "width": 4755,
       "height": 3387
@@ -7043,7 +7043,7 @@
     "alt": "핑크 마블 펄이 담긴 MAC 콤팩트",
     "decorative": false,
     "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#c85888",
+    "placeholder": "#d80818",
     "original": {
       "width": 4755,
       "height": 3387
@@ -7080,56 +7080,6 @@
       "profile": "https://unsplash.com/@nickelinanoel",
       "license": "Unsplash License",
       "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "hero-mac-red-lip": {
-    "name": "hero-mac-red-lip",
-    "folder": "hero",
-    "category": "Hero Campaign",
-    "pages": [
-      "Home"
-    ],
-    "slot": "Hero 메인",
-    "alt": "굵은 블랙 윙 아이라인과 레드 립을 한 채 턱을 괸 모델",
-    "decorative": false,
-    "caution": null,
-    "placeholder": "transparent",
-    "original": {
-      "width": 3000,
-      "height": 2000
-    },
-    "variants": {
-      "hero-cutout": {
-        "ratio": "3/2",
-        "files": [
-          {
-            "w": 960,
-            "h": 640,
-            "avif": "/assets/images/hero/hero-mac-red-lip-hero-cutout-960.avif",
-            "webp": "/assets/images/hero/hero-mac-red-lip-hero-cutout-960.webp"
-          },
-          {
-            "w": 1600,
-            "h": 1067,
-            "avif": "/assets/images/hero/hero-mac-red-lip-hero-cutout-1600.avif",
-            "webp": "/assets/images/hero/hero-mac-red-lip-hero-cutout-1600.webp"
-          },
-          {
-            "w": 2400,
-            "h": 1600,
-            "avif": "/assets/images/hero/hero-mac-red-lip-hero-cutout-2400.avif",
-            "webp": "/assets/images/hero/hero-mac-red-lip-hero-cutout-2400.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Pexels",
-      "page": "https://www.pexels.com/photo/8005301/",
-      "author": "SHVETS production",
-      "profile": "https://www.pexels.com/@shvets-production",
-      "license": "Pexels License",
-      "licenseUrl": "https://www.pexels.com/license/"
     }
   },
   "editorial-wet-pink-lips": {
@@ -7430,6 +7380,579 @@
       "profile": "https://www.pexels.com/@mohammadrezababaei",
       "license": "Pexels License",
       "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "hero-gloss-red": {
+    "name": "hero-gloss-red",
+    "folder": "hero",
+    "category": "Hero Campaign",
+    "pages": [
+      "Home"
+    ],
+    "slot": "Hero 메인",
+    "alt": "블랙 터번을 두르고 글로시한 레드 립을 바른 채 옆을 보는 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "transparent",
+    "original": {
+      "width": 5888,
+      "height": 3925
+    },
+    "variants": {
+      "hero-cutout": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 960,
+            "h": 640,
+            "avif": "/assets/images/hero/hero-gloss-red-hero-cutout-960.avif",
+            "webp": "/assets/images/hero/hero-gloss-red-hero-cutout-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 1067,
+            "avif": "/assets/images/hero/hero-gloss-red-hero-cutout-1600.avif",
+            "webp": "/assets/images/hero/hero-gloss-red-hero-cutout-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1600,
+            "avif": "/assets/images/hero/hero-gloss-red-hero-cutout-2400.avif",
+            "webp": "/assets/images/hero/hero-gloss-red-hero-cutout-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/29003418/",
+      "author": "Gabriel Skibo",
+      "profile": "https://www.pexels.com/@gabriel-skibo-653347394",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "model-pink-lid-red-lip": {
+    "name": "model-pink-lid-red-lip",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "Intro 보조",
+    "alt": "핑크 섀도를 눈두덩까지 바르고 턱에 손을 댄 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#181818",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-pink-lid-red-lip-tall-480.avif",
+            "webp": "/assets/images/models/model-pink-lid-red-lip-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-pink-lid-red-lip-tall-800.avif",
+            "webp": "/assets/images/models/model-pink-lid-red-lip-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-pink-lid-red-lip-tall-1200.avif",
+            "webp": "/assets/images/models/model-pink-lid-red-lip-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/17022637/",
+      "author": "Tatan Zuleta",
+      "profile": "https://www.pexels.com/@tatan-zuleta-454804389",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "model-red-lip-pearl": {
+    "name": "model-red-lip-pearl",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "TREND 02",
+    "alt": "레드 립에 진주 귀걸이를 한 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#180808",
+    "original": {
+      "width": 2560,
+      "height": 3832
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-red-lip-pearl-tall-480.avif",
+            "webp": "/assets/images/models/model-red-lip-pearl-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-red-lip-pearl-tall-800.avif",
+            "webp": "/assets/images/models/model-red-lip-pearl-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-red-lip-pearl-tall-1200.avif",
+            "webp": "/assets/images/models/model-red-lip-pearl-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/5034048/",
+      "author": "Mark John Ajero",
+      "profile": "https://www.pexels.com/@mark-john-ajero-3190879",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "editorial-mac-mirror": {
+    "name": "editorial-mac-mirror",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Home"
+    ],
+    "slot": "커버 스토리",
+    "alt": "머리에 수건을 두르고 거울 앞에서 MAC 레드 립스틱을 바르는 모델",
+    "decorative": false,
+    "caution": "M·A·C 제품이 보이는 사진",
+    "placeholder": "#383838",
+    "original": {
+      "width": 4000,
+      "height": 2667
+    },
+    "variants": {
+      "landscape": {
+        "ratio": "3/2",
+        "files": [
+          {
+            "w": 640,
+            "h": 427,
+            "avif": "/assets/images/editorial/editorial-mac-mirror-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-mac-mirror-landscape-640.webp"
+          },
+          {
+            "w": 1200,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-mac-mirror-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-mac-mirror-landscape-1200.webp"
+          },
+          {
+            "w": 1800,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-mac-mirror-landscape-1800.avif",
+            "webp": "/assets/images/editorial/editorial-mac-mirror-landscape-1800.webp"
+          }
+        ]
+      },
+      "portrait": {
+        "ratio": "4/5",
+        "files": [
+          {
+            "w": 480,
+            "h": 600,
+            "avif": "/assets/images/editorial/editorial-mac-mirror-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-mac-mirror-portrait-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1000,
+            "avif": "/assets/images/editorial/editorial-mac-mirror-portrait-800.avif",
+            "webp": "/assets/images/editorial/editorial-mac-mirror-portrait-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1500,
+            "avif": "/assets/images/editorial/editorial-mac-mirror-portrait-1200.avif",
+            "webp": "/assets/images/editorial/editorial-mac-mirror-portrait-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/eiwS39Poteg",
+      "author": "Virginia Berbece",
+      "profile": "https://unsplash.com/@virginiaberbece",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-red-frame-gloss": {
+    "name": "editorial-red-frame-gloss",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "빨간 안경을 쓰고 글로스 립을 바른 얼굴 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#f8e8e8",
+    "original": {
+      "width": 2560,
+      "height": 2905
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-red-frame-gloss-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-red-frame-gloss-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-red-frame-gloss-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-red-frame-gloss-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-red-frame-gloss-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-red-frame-gloss-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/9200268/",
+      "author": "Kristina Polianskaia",
+      "profile": "https://www.pexels.com/@kristina-polianskaia-2617447",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "editorial-mac-brushes": {
+    "name": "editorial-mac-brushes",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "MAC 로고가 새겨진 검은 통에 꽂힌 메이크업 브러시",
+    "decorative": false,
+    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
+    "placeholder": "#080808",
+    "original": {
+      "width": 4000,
+      "height": 2667
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-mac-brushes-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-mac-brushes-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-mac-brushes-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-mac-brushes-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-mac-brushes-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-mac-brushes-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/xQSim-3LgCQ",
+      "author": "@rosarafael",
+      "profile": "https://unsplash.com/@rosarafael",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  },
+  "editorial-red-gloss-wing": {
+    "name": "editorial-red-gloss-wing",
+    "folder": "editorial",
+    "category": "Makeup Editorial",
+    "pages": [
+      "Home"
+    ],
+    "slot": "기사 커버",
+    "alt": "블랙 아이라인과 윤기 나는 레드 립을 한 얼굴 클로즈업",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#180808",
+    "original": {
+      "width": 2369,
+      "height": 2961
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-red-gloss-wing-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-red-gloss-wing-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-red-gloss-wing-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-red-gloss-wing-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-red-gloss-wing-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-red-gloss-wing-square-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/12124499/",
+      "author": "Anahita mehrparvar",
+      "profile": "https://www.pexels.com/@anahita-mehrparvar-208340628",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "model-true-red-nails": {
+    "name": "model-true-red-nails",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "TREND 01",
+    "alt": "레드 립과 레드 네일을 맞춘 긴 웨이브 머리 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#180808",
+    "original": {
+      "width": 2560,
+      "height": 3840
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-true-red-nails-tall-480.avif",
+            "webp": "/assets/images/models/model-true-red-nails-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-true-red-nails-tall-800.avif",
+            "webp": "/assets/images/models/model-true-red-nails-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-true-red-nails-tall-1200.avif",
+            "webp": "/assets/images/models/model-true-red-nails-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/19959538/",
+      "author": "Ноями Noyami",
+      "profile": "https://www.pexels.com/@noyami-170979394",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "model-golden-glow": {
+    "name": "model-golden-glow",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "Intro 메인",
+    "alt": "골드 섀도와 글로시한 립을 하고 눈을 감은 채 웃는 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#c87848",
+    "original": {
+      "width": 1815,
+      "height": 2268
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-golden-glow-tall-480.avif",
+            "webp": "/assets/images/models/model-golden-glow-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-golden-glow-tall-800.avif",
+            "webp": "/assets/images/models/model-golden-glow-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-golden-glow-tall-1200.avif",
+            "webp": "/assets/images/models/model-golden-glow-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/12698451/",
+      "author": "AOG PIXELS",
+      "profile": "https://www.pexels.com/@aog-pixels-263452684",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "model-nude-gloss": {
+    "name": "model-nude-gloss",
+    "folder": "models",
+    "category": "Model Portrait",
+    "pages": [
+      "Home"
+    ],
+    "slot": "TREND 03",
+    "alt": "블랙 히잡을 두르고 누드 글로스를 바른 모델",
+    "decorative": false,
+    "caution": null,
+    "placeholder": "#080808",
+    "original": {
+      "width": 2560,
+      "height": 3200
+    },
+    "variants": {
+      "tall": {
+        "ratio": "2/3",
+        "files": [
+          {
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/models/model-nude-gloss-tall-480.avif",
+            "webp": "/assets/images/models/model-nude-gloss-tall-480.webp"
+          },
+          {
+            "w": 800,
+            "h": 1200,
+            "avif": "/assets/images/models/model-nude-gloss-tall-800.avif",
+            "webp": "/assets/images/models/model-nude-gloss-tall-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1800,
+            "avif": "/assets/images/models/model-nude-gloss-tall-1200.avif",
+            "webp": "/assets/images/models/model-nude-gloss-tall-1200.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Pexels",
+      "page": "https://www.pexels.com/photo/13186764/",
+      "author": "Helmy Zairy",
+      "profile": "https://www.pexels.com/@7lat",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "bg-red-gloss-paint": {
+    "name": "bg-red-gloss-paint",
+    "folder": "backgrounds",
+    "category": "Abstract Background",
+    "pages": [
+      "Home"
+    ],
+    "slot": "Statement 배경",
+    "alt": "",
+    "decorative": true,
+    "caution": null,
+    "placeholder": "#e81828",
+    "original": {
+      "width": 2560,
+      "height": 1536
+    },
+    "variants": {
+      "wide": {
+        "ratio": "16/9",
+        "files": [
+          {
+            "w": 960,
+            "h": 540,
+            "avif": "/assets/images/backgrounds/bg-red-gloss-paint-wide-960.avif",
+            "webp": "/assets/images/backgrounds/bg-red-gloss-paint-wide-960.webp"
+          },
+          {
+            "w": 1600,
+            "h": 900,
+            "avif": "/assets/images/backgrounds/bg-red-gloss-paint-wide-1600.avif",
+            "webp": "/assets/images/backgrounds/bg-red-gloss-paint-wide-1600.webp"
+          },
+          {
+            "w": 2400,
+            "h": 1350,
+            "avif": "/assets/images/backgrounds/bg-red-gloss-paint-wide-2400.avif",
+            "webp": "/assets/images/backgrounds/bg-red-gloss-paint-wide-2400.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "Unsplash",
+      "page": "https://unsplash.com/photos/TVmzv9bogDk",
+      "author": "@youandigraphics",
+      "profile": "https://unsplash.com/@youandigraphics",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
     }
   }
 }

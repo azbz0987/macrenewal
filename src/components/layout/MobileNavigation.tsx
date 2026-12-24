@@ -77,7 +77,7 @@ function Panel({ id, onClose }: { id: string; onClose: () => void }) {
                 className={({ isActive }) =>
                   cn(
                     'group flex items-baseline gap-4 py-1 font-display text-[clamp(3.5rem,14vw,6.5rem)] uppercase leading-[0.95] transition-colors duration-150',
-                    isActive ? 'text-pink' : 'text-paper hover:text-pink',
+                    isActive ? 'text-red' : 'text-paper hover:text-red',
                   )
                 }
               >

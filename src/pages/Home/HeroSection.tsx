@@ -6,14 +6,14 @@ import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-mac-red-lip', 'hero-cutout', { focal: '78% 50%' })
+const CAMPAIGN = getImage('hero-gloss-red', 'hero-cutout', { focal: '100% 50%' })
 
 // 인물과 카피를 나란히 두는 폭 (그 아래는 세로로 쌓여 화면보다 길어지므로 고정하지 않음)
 const MOTION_SPLIT = `${MOTION_OK} and (min-width: 80rem)`
 
 /**
  * 캠페인 히어로
- * - 배경을 지운 인물이 오렌지→핫핑크 배경 위에 바로 섬 (사진 테두리 없음)
+ * - 배경을 지운 인물이 브랜드 레드 배경 위에 바로 섬 (사진 테두리 없음)
  * - 1280px 이상: 인물이 화면 높이를 가득 채우고 왼쪽 빈 곳에 카피와 MAC
  * - 그 이하: 인물 → 하단에 걸친 MAC → 카피 블록
  */
@@ -71,11 +71,11 @@ export function HeroSection() {
   }
 
   return (
-    <section ref={ref} data-surface="orange" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] min-[80rem]:h-[var(--hero-h)] min-[80rem]:[--hero-h:min(100svh,64vw)]">
-      {/* 오른쪽으로 조금 밀어 왼쪽 카피 자리를 비움 */}
+    <section ref={ref} data-surface="red" className="relative overflow-hidden bg-[image:var(--campaign-gradient)] min-[80rem]:h-[var(--hero-h)] min-[80rem]:[--hero-h:min(100svh,64vw)]">
+      {/* 사진 왼쪽은 투명하게 비어 있어 카피와 겹치지 않음 (어깨가 화면 오른쪽 끝에 붙음) */}
       <div
         data-hero-mask
-        className="relative aspect-square overflow-hidden md:aspect-[3/2] min-[80rem]:absolute min-[80rem]:-right-[11vw] min-[80rem]:top-0 min-[80rem]:h-full"
+        className="relative aspect-square overflow-hidden md:aspect-[3/2] min-[80rem]:absolute min-[80rem]:right-0 min-[80rem]:top-0 min-[80rem]:h-full"
       >
         <div data-hero-img className="size-full">
           <SmartImage image={CAMPAIGN} priority sizes="(max-width: 767px) 150vw, (max-width: 1023px) 100vw, 150svh" />
@@ -84,7 +84,7 @@ export function HeroSection() {
 
       <h1
         data-hero-title
-        className="relative z-[1] -mt-[0.36em] overflow-clip text-center font-display text-[72vw] lg:text-[52vw] leading-[0.86] text-paper min-[80rem]:absolute min-[80rem]:inset-x-0 min-[80rem]:-bottom-[0.08em] min-[80rem]:mt-0 min-[80rem]:pl-[max(var(--gutter-x),calc((100%-var(--content-max))/2))] min-[80rem]:text-left min-[80rem]:text-[calc(var(--hero-h)*0.57)]"
+        className="relative z-[1] -mt-[0.36em] md:-mt-[0.25em] overflow-clip text-center font-display text-[72vw] lg:text-[52vw] leading-[0.86] text-paper min-[80rem]:absolute min-[80rem]:inset-x-0 min-[80rem]:-bottom-[0.08em] min-[80rem]:mt-0 min-[80rem]:pl-[max(var(--gutter-x),calc((100%-var(--content-max))/2))] min-[80rem]:text-left min-[80rem]:text-[calc(var(--hero-h)*0.57)]"
       >
         <span className="sr-only">MAC</span>
         <span aria-hidden="true" className="inline-flex">

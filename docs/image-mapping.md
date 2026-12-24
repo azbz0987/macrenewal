@@ -3,15 +3,15 @@
 > 자동 생성 파일 — `node scripts/image-doc.mjs`. 원본 목록은 `scripts/image-sources.mjs`.
 > 시각 검수 페이지: `docs/image-library.html` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
-- 총 **134장** · 출력 파일 **972개** (AVIF + WebP, 크롭·폭별)
-- 출처: Unsplash 91장 · Pexels 43장 · Pinterest 0장
-- 라이선스 주의 7장
+- 총 **144장** · 출력 파일 **1038개** (AVIF + WebP, 크롭·폭별)
+- 출처: Unsplash 94장 · Pexels 50장 · Pinterest 0장
+- 라이선스 주의 9장
 
 ## 페이지별 사용 수
 
 | 페이지 | 이미지 수 |
 |---|---|
-| Home | 47 |
+| Home | 57 |
 | Collection | 57 |
 | Product Detail | 60 |
 | Editorial | 14 |
@@ -28,7 +28,7 @@
 | `hero/hero-editorial-pink-glitter-face` | Cover story 풀스크린 | hero-desktop 16/9<br>hero-mobile 4/5 | Editorial | 어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델 | [Unsplash](https://unsplash.com/photos/rLtI9xhA4KM) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-lab-violet-ring-light` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Beauty Lab | 보라색 원형 조명 앞에 앉은 모델 | [Unsplash](https://unsplash.com/photos/RXKNSPLrYFk) · NIKITA SHIROKOV | ✅ Unsplash License |
 | `hero/hero-about-pink-eye-mesh` | Hero · Campaign 풀블리드 | hero-desktop 16/9<br>hero-mobile 4/5 | About | 회색 메시 천으로 얼굴 아래를 가린 채 핑크 아이 메이크업을 드러낸 모델 | [Unsplash](https://unsplash.com/photos/QkFz4YmMpT0) · Yash mevawala | ✅ Unsplash License |
-| `hero/hero-mac-red-lip` | Hero 메인 | hero-cutout 3/2 | Home | 굵은 블랙 윙 아이라인과 레드 립을 한 채 턱을 괸 모델 | [Pexels](https://www.pexels.com/photo/8005301/) · SHVETS production | ✅ Pexels License |
+| `hero/hero-gloss-red` | Hero 메인 | hero-cutout 3/2 | Home | 블랙 터번을 두르고 글로시한 레드 립을 바른 채 옆을 보는 모델 | [Pexels](https://www.pexels.com/photo/29003418/) · Gabriel Skibo | ✅ Pexels License |
 
 ## Brand Visual (3)
 
@@ -90,12 +90,12 @@
 | `products/mac-lipstick-petals` | LIP 제품 메인 | tall 2/3 | Home, Product Detail | 꽃잎 사이에 선 MAC 레드 립스틱과 검은 뚜껑 | [Unsplash](https://unsplash.com/photos/1PF9nc1KZ9k) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
 | `products/mac-lipstick-closeup` | LIP 제품 호버 | square 1/1 | Home, Product Detail | MAC 레드 립스틱 클로즈업 | [Unsplash](https://unsplash.com/photos/y6440BymShk) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
 | `products/mac-lipstick-diagonal` | LIP 제품 메인 | product 3/4 | Home, Product Detail | 검정과 빨강 배경 위에 선 MAC 레드 립스틱 | [Unsplash](https://unsplash.com/photos/Dm8Wm8IgNDk) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
-| `products/mac-powder-compact` | FACE 제품 메인 | product 3/4 | Home, Product Detail | 핑크 배경 위에 열어 둔 파우더 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
+| `products/mac-powder-compact` | FACE 제품 메인 | product 3/4 | Home, Product Detail | 빨간 배경 위에 열어 둔 파우더 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
 | `products/mac-studio-fix-lid` | FACE 제품 호버 | product 3/4 | Home, Product Detail | Studio Fix 로고가 보이는 MAC 콤팩트와 브러시 | [Unsplash](https://unsplash.com/photos/EsnIpeoIU1U) · @luwadlinbosman | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
-| `products/mac-foundation-bottle` | FACE 제품 메인 | square 1/1 | Home, Product Detail | 핑크 배경 위에 놓인 MAC Studio Fix Fluid 병 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
+| `products/mac-foundation-bottle` | FACE 제품 메인 | square 1/1 | Home, Product Detail | 빨간 배경 위에 놓인 MAC Studio Fix Fluid 병 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
 | `products/mac-skinfinish-pink` | FACE 제품 메인 | square 1/1 | Home, Product Detail | 핑크 마블 펄이 담긴 MAC 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
 
-## Makeup Editorial (19)
+## Makeup Editorial (23)
 
 | 파일명 | 용도·사용 위치 | 비율(크롭) | 적용 페이지 | Alt | 출처 | 라이선스 |
 |---|---|---|---|---|---|---|
@@ -118,8 +118,12 @@
 | `editorial/editorial-wet-pink-lips` | 기사 커버 | square 1/1 | Home | 물방울이 맺힌 피부와 글로시한 핑크 립 | [Pexels](https://www.pexels.com/photo/15579990/) · Mohammadreza Babaei | ✅ Pexels License |
 | `editorial/editorial-pink-lid-open` | 기사 커버 | square 1/1 | Home | 눈꼬리까지 올린 핫핑크 섀도 클로즈업 | [Pexels](https://www.pexels.com/photo/15579991/) · Mohammadreza Babaei | ✅ Pexels License |
 | `editorial/editorial-red-lip-black-wing` | 기사 커버 | square 1/1 | Home | 블랙 아이라인과 레드 립을 한 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/8005246/) · SHVETS production | ✅ Pexels License |
+| `editorial/editorial-mac-mirror` | 커버 스토리 | landscape 3/2<br>portrait 4/5 | Home | 머리에 수건을 두르고 거울 앞에서 MAC 레드 립스틱을 바르는 모델 | [Unsplash](https://unsplash.com/photos/eiwS39Poteg) · Virginia Berbece | ⚠ M·A·C 제품이 보이는 사진 |
+| `editorial/editorial-red-frame-gloss` | 기사 커버 | square 1/1 | Home | 빨간 안경을 쓰고 글로스 립을 바른 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/9200268/) · Kristina Polianskaia | ✅ Pexels License |
+| `editorial/editorial-mac-brushes` | 기사 커버 | square 1/1 | Home | MAC 로고가 새겨진 검은 통에 꽂힌 메이크업 브러시 | [Unsplash](https://unsplash.com/photos/xQSim-3LgCQ) · @rosarafael | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
+| `editorial/editorial-red-gloss-wing` | 기사 커버 | square 1/1 | Home | 블랙 아이라인과 윤기 나는 레드 립을 한 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/12124499/) · Anahita mehrparvar | ✅ Pexels License |
 
-## Model Portrait (13)
+## Model Portrait (18)
 
 | 파일명 | 용도·사용 위치 | 비율(크롭) | 적용 페이지 | Alt | 출처 | 라이선스 |
 |---|---|---|---|---|---|---|
@@ -136,6 +140,11 @@
 | `models/model-red-lip-duo` | TREND 01 | tall 2/3 | Home | 빨간 배경 앞에서 얼굴을 맞댄 레드 립 모델 두 명 | [Pexels](https://www.pexels.com/photo/8005305/) · SHVETS production | ✅ Pexels License |
 | `models/model-magenta-satin` | TREND 02 | tall 2/3 | Home | 분홍 새틴 리본을 묶고 마젠타 립을 바른 모델 | [Unsplash](https://unsplash.com/photos/A7bg7xS5m_0) · Aurela Redenica | ✅ Unsplash License |
 | `models/model-wet-pink-lid` | TREND 03 | tall 2/3 | Home | 핫핑크 섀도에 물방울이 맺힌 피부 클로즈업 | [Pexels](https://www.pexels.com/photo/15579990/) · Mohammadreza Babaei | ✅ Pexels License |
+| `models/model-pink-lid-red-lip` | Intro 보조 | tall 2/3 | Home | 핑크 섀도를 눈두덩까지 바르고 턱에 손을 댄 모델 | [Pexels](https://www.pexels.com/photo/17022637/) · Tatan Zuleta | ✅ Pexels License |
+| `models/model-red-lip-pearl` | TREND 02 | tall 2/3 | Home | 레드 립에 진주 귀걸이를 한 모델 | [Pexels](https://www.pexels.com/photo/5034048/) · Mark John Ajero | ✅ Pexels License |
+| `models/model-true-red-nails` | TREND 01 | tall 2/3 | Home | 레드 립과 레드 네일을 맞춘 긴 웨이브 머리 모델 | [Pexels](https://www.pexels.com/photo/19959538/) · Ноями Noyami | ✅ Pexels License |
+| `models/model-golden-glow` | Intro 메인 | tall 2/3 | Home | 골드 섀도와 글로시한 립을 하고 눈을 감은 채 웃는 모델 | [Pexels](https://www.pexels.com/photo/12698451/) · AOG PIXELS | ✅ Pexels License |
+| `models/model-nude-gloss` | TREND 03 | tall 2/3 | Home | 블랙 히잡을 두르고 누드 글로스를 바른 모델 | [Pexels](https://www.pexels.com/photo/13186764/) · Helmy Zairy | ✅ Pexels License |
 
 ## Beauty Texture (16)
 
@@ -158,7 +167,7 @@
 | `textures/texture-pink-gloss-lips` | 기사 커버 | square 1/1 | Home | 물기 어린 핑크 글로스를 바른 입술 매크로 | [Pexels](https://www.pexels.com/photo/12829921/) · Julija Šileikaitė | ✅ Pexels License |
 | `textures/texture-pink-red-discs` | 제품 호버 | square 1/1 | Home | 빛이 비치는 핑크·레드 투명 디스크 여러 장 | [Unsplash](https://unsplash.com/photos/h97UEoe3kqc) · Willy the Wizard | ✅ Unsplash License |
 
-## Abstract Background (10)
+## Abstract Background (11)
 
 | 파일명 | 용도·사용 위치 | 비율(크롭) | 적용 페이지 | Alt | 출처 | 라이선스 |
 |---|---|---|---|---|---|---|
@@ -172,6 +181,7 @@
 | `backgrounds/bg-orange-bubbles` | Heat Wave 컬렉션 배너 | wide 16/9 | Collection | (장식, alt 없음) | [Unsplash](https://unsplash.com/photos/4_hFxTsmaO4) · Sharon Pittaway | ✅ Unsplash License |
 | `backgrounds/bg-orange-liquid` | 오렌지 섹션 배경 | wide 16/9 | Home | (장식, alt 없음) | [Unsplash](https://unsplash.com/photos/Hk-YgKzxYhY) · FlyD | ✅ Unsplash License |
 | `backgrounds/bg-violet-gold-glass` | Pink Noise 컬렉션 배너 | wide 16/9 | Collection | (장식, alt 없음) | [Unsplash](https://unsplash.com/photos/JbmpWY41rLg) · Ferhat Deniz Fors | ✅ Unsplash License |
+| `backgrounds/bg-red-gloss-paint` | Statement 배경 | wide 16/9 | Home | (장식, alt 없음) | [Unsplash](https://unsplash.com/photos/TVmzv9bogDk) · @youandigraphics | ✅ Unsplash License |
 
 ## Campaign Gallery (11)
 

@@ -11,6 +11,7 @@
 
 /* Tailwind 테마 = CSS 변수 참조 (단일 출처). inline → 섹션 surface 변경을 그대로 따라감 */
 @theme inline {
+  --color-red: var(--gl-red);
   --color-pink: var(--gl-pink);
   --color-orange: var(--gl-orange);
   --color-chrome: var(--gl-chrome);

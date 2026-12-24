@@ -46,7 +46,7 @@ export function Footer() {
         aria-hidden="true"
         className="mt-[var(--section-y-sm)] select-none text-center font-display text-[46vw] leading-[0.78] tracking-[-0.01em] text-paper"
       >
-        M<span className="text-pink">A</span>C
+        M<span className="text-red">A</span>C
       </p>
 
       <div className="container-gl flex flex-wrap justify-between gap-3 border-t border-line py-6">

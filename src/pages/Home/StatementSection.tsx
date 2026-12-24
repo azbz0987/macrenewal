@@ -3,7 +3,7 @@ import { gsap, MOTION_OK, useGSAP } from '@/lib/gsap'
 import { getImage } from '@/lib/images'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const BACKGROUND = getImage('bg-orange-liquid', 'wide')
+const BACKGROUND = getImage('bg-red-gloss-paint', 'wide')
 
 /** 풀스크린 슬로건: 좁은 창에서 화면 전체로 열리고, 세 줄이 서로 다른 방향으로 흐름 */
 export function StatementSection() {

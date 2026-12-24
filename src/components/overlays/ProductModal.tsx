@@ -124,7 +124,7 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
                   />
                   <span
                     className={cn(
-                      'block size-11 rounded-full ring-offset-2 transition-[box-shadow,transform] duration-150 peer-focus-visible:ring-3 peer-focus-visible:ring-pink peer-checked:ring-2 peer-checked:ring-ink hover:scale-105',
+                      'block size-11 rounded-full ring-offset-2 transition-[box-shadow,transform] duration-150 peer-focus-visible:ring-3 peer-focus-visible:ring-red peer-checked:ring-2 peer-checked:ring-ink hover:scale-105',
                     )}
                     style={{ background: s.hex }}
                   />

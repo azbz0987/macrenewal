@@ -24,7 +24,7 @@ export function ComingSoon({ page, notFound }: ComingSoonProps) {
         </p>
         <h1 className="t-display break-words text-balance">
           {page}
-          {!notFound && <span className="text-pink">.</span>}
+          {!notFound && <span className="text-red">.</span>}
         </h1>
         <p className="t-body-lg max-w-[44ch] text-fg-muted">
           {notFound

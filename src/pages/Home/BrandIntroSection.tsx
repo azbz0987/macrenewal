@@ -3,8 +3,8 @@ import { ParallaxImage } from '@/components/ui/ParallaxImage'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { TextLink } from '@/components/ui/TextLink'
 
-const MAIN = getImage('model-orange-sunlight', 'tall')
-const SUB = getImage('model-hot-pink-wing', 'tall')
+const MAIN = getImage('model-golden-glow', 'tall')
+const SUB = getImage('model-pink-lid-red-lip', 'tall')
 
 /** 브랜드 소개: 대형 타이틀이 세로 화보를 가로질러 겹치는 에디토리얼 레이아웃 */
 export function BrandIntroSection() {

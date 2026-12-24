@@ -11,8 +11,8 @@ import { Navigation } from './Navigation'
 import { MobileNavigation } from './MobileNavigation'
 
 type HeaderProps = {
-  /** 페이지 최상단 배경 톤: dark → 히어로가 검정일 때 흰 글자로 시작 */
-  tone?: 'light' | 'dark'
+  /** 페이지 최상단 배경 톤: dark·red → 히어로가 검정·레드일 때 흰 글자로 시작 */
+  tone?: 'light' | 'dark' | 'red'
 }
 
 /**

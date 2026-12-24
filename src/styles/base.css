@@ -20,7 +20,7 @@
   button, input, select, textarea { font: inherit; color: inherit; }
   button { cursor: pointer; background: none; border: 0; padding: 0; }
   a { color: inherit; text-decoration: none; }
-  ::selection { background: var(--gl-pink); color: var(--gl-black); }
+  ::selection { background: var(--gl-red); color: var(--gl-white); }
 
   /* 포커스: 키보드 사용자에게만, 모든 인터랙티브 요소 공통 */
   :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }

@@ -32,7 +32,7 @@ export const FEATURED_PRODUCTS = {
     description: '파우더와 파운데이션을 하나로 합친 콤팩트\n가방에 넣어 다니며 수정 화장하기 좋아요',
     texture: 'Pressed powder',
     image: getImage('mac-powder-compact', 'product'),
-    hoverImage: getImage('product-brush-hot-pink', 'product'),
+    hoverImage: getImage('mac-studio-fix-lid', 'product'),
     shades: [
       { id: 'pp-nc15', code: '01', name: 'NC15', hex: '#DABB96', finish: 'matte' },
       { id: 'pp-nc20', code: '02', name: 'NC20', hex: '#CEA778', finish: 'matte' },
@@ -58,7 +58,7 @@ export const FEATURED_PRODUCTS = {
     description: '마블 무늬로 구운 펄 하이라이터\n광대와 콧대에 쓸어 주면 은은하게 빛나요',
     texture: 'Baked pearl powder',
     image: getImage('mac-skinfinish-pink', 'square'),
-    hoverImage: getImage('texture-pink-iridescent-glitter', 'square'),
+    hoverImage: getImage('texture-silver-glitter', 'square'),
     shades: [
       { id: 'soft-gentle', code: '01', name: 'Soft & Gentle', hex: '#E3BFB3', finish: 'shimmer' },
       { id: 'global-glow', code: '02', name: 'Global Glow', hex: '#D69E79', finish: 'shimmer' },
@@ -82,10 +82,10 @@ export const FEATURED_PRODUCTS = {
 } satisfies Record<string, ProductDetail>
 
 export const COVER_STORY: ArticleSummary = {
-  id: 'a-eyelid', slug: 'color-outside-the-lid', title: 'Color Outside the Lid',
-  dek: '눈두덩을 넘어 눈썹뼈까지 올린 핫핑크 섀도, 경계 없이 블렌딩하는 방법',
-  topic: 'lookbook', issue: 'Issue 01', readMinutes: 7, publishedAt: '2026-12-18',
-  cover: getImage('editorial-hot-pink-wing-macro', 'landscape', { mobile: 'portrait' }),
+  id: 'a-five-minute-red', slug: 'five-minutes-to-red', title: 'Five Minutes to Red',
+  dek: '씻고 나와 거울 앞에서 5분, 레드 립 하나로 끝내는 외출 준비',
+  topic: 'lookbook', issue: 'Issue 01', readMinutes: 5, publishedAt: '2026-12-18',
+  cover: getImage('editorial-mac-mirror', 'landscape', { mobile: 'portrait' }),
 }
 
 export const LATEST_ARTICLES: ArticleSummary[] = [
@@ -93,28 +93,28 @@ export const LATEST_ARTICLES: ArticleSummary[] = [
     id: 'a-wet-look', slug: 'the-return-of-wet-look', title: 'The Return of Wet Look',
     dek: '다시 유행하는 촉촉한 글로스 립',
     topic: 'trend', issue: 'Issue 01', readMinutes: 6, publishedAt: '2026-12-01',
-    cover: getImage('editorial-wet-pink-lips', 'square'),
+    cover: getImage('editorial-red-frame-gloss', 'square'),
   },
   {
-    id: 'a-hot-pink-lids', slug: 'hot-pink-lids-field-guide', title: 'Hot Pink Lids: A Field Guide',
-    dek: '눈꼬리까지 번지는 핫핑크 섀도, 뭉침 없이 올리는 3단계',
+    id: 'a-brush-edit', slug: 'the-brush-edit', title: 'The Brush Edit',
+    dek: '눈, 볼, 입술에 하나씩만 갖춰도 충분한 브러시',
     topic: 'how-to', issue: 'Issue 01', readMinutes: 5, publishedAt: '2026-12-12',
-    cover: getImage('editorial-pink-lid-open', 'square'),
+    cover: getImage('editorial-mac-brushes', 'square'),
   },
   {
     id: 'a-red-black', slug: 'red-lip-black-wing', title: 'Red Lip, Black Wing',
     dek: '레드 립과 블랙 아이라인만으로 끝내는 메이크업',
     topic: 'how-to', issue: 'Issue 01', readMinutes: 4, publishedAt: '2026-12-08',
-    cover: getImage('editorial-red-lip-black-wing', 'square'),
+    cover: getImage('editorial-red-gloss-wing', 'square'),
   },
 ]
 
 export type Trend = { id: string; name: string; note: string; image: ImageAsset }
 
 export const TRENDS: Trend[] = [
-  { id: 'true-red', name: 'True Red', note: '군더더기 없이 레드 립 하나로 승부', image: getImage('model-red-lip-duo', 'tall') },
-  { id: 'satin-magenta', name: 'Satin Magenta', note: '새틴처럼 매끈하게 채운 마젠타 립', image: getImage('model-magenta-satin', 'tall') },
-  { id: 'wet-pink', name: 'Wet Pink', note: '핫핑크 섀도 위에 얹은 촉촉한 광', image: getImage('model-wet-pink-lid', 'tall') },
+  { id: 'true-red', name: 'True Red', note: '입술과 손끝을 같은 레드로', image: getImage('model-true-red-nails', 'tall') },
+  { id: 'deep-wine', name: 'Deep Wine', note: '한 톤 눌러 더 깊어진 와인 레드', image: getImage('model-red-lip-pearl', 'tall') },
+  { id: 'nude-gloss', name: 'Nude Gloss', note: '내 입술 색에 윤기만 더한 글로스', image: getImage('model-nude-gloss', 'tall') },
 ]
 
 export type LabShade = { id: string; name: string; hex: string }

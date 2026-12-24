@@ -37,7 +37,7 @@ export function EditorialCard({ article, variant = 'standard', className }: Edit
         <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" aria-hidden="true" />
         <div className="absolute inset-x-0 bottom-0 grid gap-4 p-5 md:p-10">
           <Meta article={article} className="text-chrome" />
-          <h3 className="t-h2 max-w-[14ch] text-balance transition-colors duration-300 group-hover:text-pink">{article.title}</h3>
+          <h3 className="t-h2 max-w-[14ch] text-balance transition-colors duration-300 group-hover:text-red">{article.title}</h3>
           <p className="t-body hidden max-w-[48ch] text-paper/85 md:block">{article.dek}</p>
         </div>
       </Link>

@@ -1,15 +1,18 @@
 /* ==========================================================================
-   GLOSSY — Design Tokens
+   MAC Redesign — Design Tokens
    원시 토큰(--gl-*) → 시맨틱 토큰(--bg, --fg …) 2단계 구조
    컴포넌트는 시맨틱 토큰만 사용 → data-surface로 섹션 배경을 바꾸면 자동 대응
    ========================================================================== */
 
 :root {
   /* ---------- Primitive: brand ---------- */
-  --gl-pink: #ff2d8d;          /* Primary · Hot Pink */
-  --gl-orange: #ff5b35;        /* Primary · Electric Orange */
+  --gl-red: #d6001c;           /* Primary · Vivid Red (흰 글자 5.4:1) */
+  --gl-red-deep: #a80016;      /* 레드 호버·눌림 */
+  --gl-red-light: #ff5560;     /* A11y · 검정 배경 위 작은 레드 텍스트 (5.9:1) */
+  --gl-pink: #ff2d8d;          /* 이전 색 · 스타일 가이드 예시용 */
+  --gl-orange: #ff5b35;        /* 이전 색 · 스타일 가이드 예시용 */
   --gl-chrome: #c8c8d0;        /* Secondary · Chrome Silver */
-  --gl-black: #111111;         /* Secondary · Deep Black */
+  --gl-black: #111111;         /* Primary · Deep Black */
   --gl-white: #ffffff;         /* Secondary · Pure White */
   --gl-soft-pink: #ffd6e7;     /* Support · 섹션 리듬용 */
   --gl-light-gray: #f2f2f2;    /* Support · 구획 */
@@ -28,31 +31,31 @@
   --fg: var(--gl-black);                 /* Text Primary */
   --fg-muted: var(--gl-gray-ink);        /* Text Secondary */
   --fg-inverse: var(--gl-white);
-  --accent: var(--gl-pink);              /* 면·장식·큰 제목 */
-  --accent-fg: var(--gl-pink-ink);       /* 작은 강조 텍스트 */
+  --accent: var(--gl-red);               /* 면·장식·큰 제목 */
+  --accent-fg: var(--gl-red);       /* 작은 강조 텍스트 */
   --border: var(--gl-line);
   --border-strong: var(--gl-black);
-  --hover: var(--gl-orange);             /* 인터랙티브 요소 호버 */
-  --hover-surface: var(--gl-soft-pink);  /* 리스트·고스트 호버 면 */
-  --active: var(--gl-orange-deep);       /* 눌림 */
+  --hover: var(--gl-red-deep);             /* 인터랙티브 요소 호버 */
+  --hover-surface: var(--gl-light-gray);  /* 리스트·고스트 호버 면 */
+  --active: var(--gl-red-deep);       /* 눌림 */
   --disabled: #e4e4e8;
   --disabled-fg: #9c9ca6;
   --success: #007a4d;                    /* 5.3:1 on white */
   --success-soft: #dff5ea;
   --error: #d92d20;                      /* 4.9:1 on white */
   --error-soft: #ffe4e0;
-  --focus: var(--gl-pink);
+  --focus: var(--gl-red);
   --overlay: rgb(17 17 17 / 0.72);
 
   /* Primary button (surface별로 재정의) */
-  --btn-bg: var(--gl-pink-button);
+  --btn-bg: var(--gl-red);
   --btn-fg: var(--gl-white);
   --btn-hover-bg: var(--gl-black);
   --btn-hover-fg: var(--gl-white);
-  --btn-active-bg: var(--gl-pink-ink);
+  --btn-active-bg: var(--gl-red-deep);
 
   /* ---------- Campaign gradient (홈 히어로 배경) ---------- */
-  --campaign-gradient: linear-gradient(115deg, #ff6a2b 0%, #ff2f6e 45%, #ff2d8d 100%);
+  --campaign-gradient: linear-gradient(115deg, #e4001f 0%, #d6001c 50%, #b90018 100%);
 
   /* ---------- Chrome material ---------- */
   --chrome-gradient: linear-gradient(135deg, #f6f6f9 0%, #a7a7b2 42%, #eeeef2 58%, #8d8d99 100%);
@@ -123,10 +126,18 @@
 [data-surface='dark'] {
   --bg: var(--gl-black); --surface: var(--gl-graphite); --surface-raised: var(--gl-graphite);
   --fg: var(--gl-white); --fg-muted: #f2f2f5; --fg-inverse: var(--gl-black);
-  --accent: var(--gl-pink); --accent-fg: var(--gl-pink);
+  --accent: var(--gl-red); --accent-fg: var(--gl-red-light); --focus: var(--gl-red-light);
   --border: var(--gl-line-dark); --border-strong: var(--gl-white);
   --hover-surface: var(--gl-graphite); --disabled: #2a2a2e; --disabled-fg: #6b6b73;
   --btn-hover-bg: var(--gl-white); --btn-hover-fg: var(--gl-black);
+}
+[data-surface='red'] {
+  --bg: var(--gl-red); --surface: var(--gl-white); --surface-raised: var(--gl-white);
+  --fg: var(--gl-white); --fg-muted: var(--gl-white); --fg-inverse: var(--gl-black);
+  --accent: var(--gl-white); --accent-fg: var(--gl-white);
+  --border: rgb(255 255 255 / 0.35); --border-strong: var(--gl-white);
+  --hover: var(--gl-white); --hover-surface: rgb(255 255 255 / 0.18); --focus: var(--gl-white);
+  --btn-bg: var(--gl-black); --btn-fg: var(--gl-white); --btn-hover-bg: var(--gl-white); --btn-hover-fg: var(--gl-black); --btn-active-bg: #2a2a2e;
 }
 [data-surface='pink'] {
   --bg: var(--gl-pink); --surface: var(--gl-white); --surface-raised: var(--gl-white);
