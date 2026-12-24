@@ -3,17 +3,17 @@
 > 자동 생성 파일 — `node scripts/image-doc.mjs`. 원본 목록은 `scripts/image-sources.mjs`.
 > 시각 검수 페이지: `docs/image-library.html` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
-- 총 **156장** · 출력 파일 **1110개** (AVIF + WebP, 크롭·폭별)
-- 출처: Unsplash 106장 · Pexels 50장 · Pinterest 0장
-- 라이선스 주의 21장
+- 총 **176장** · 출력 파일 **1228개** (AVIF + WebP, 크롭·폭별)
+- 출처: Unsplash 87장 · Pexels 50장 · Pinterest 0장
+- 라이선스 주의 41장
 
 ## 페이지별 사용 수
 
 | 페이지 | 이미지 수 |
 |---|---|
-| Home | 69 |
+| Home | 89 |
 | Collection | 57 |
-| Product Detail | 72 |
+| Product Detail | 92 |
 | Editorial | 14 |
 | Editorial Detail | 13 |
 | Beauty Lab | 21 |
@@ -36,9 +36,9 @@
 |---|---|---|---|---|---|---|
 | `hero/brand-intro-violet-portrait` | Brand intro 겹침 이미지 | portrait 4/5 | Home | 보라색 배경 앞, 짧은 머리의 모델이 손으로 머리를 쓸어 올리는 모습 | [Unsplash](https://unsplash.com/photos/1uXhZoXSRFQ) · Lera Kogan | ✅ Unsplash License |
 | `hero/brand-statement-silver-eye` | Brand statement 배경 · About 철학 | wide 16/9<br>portrait 4/5 | Home, About | 눈가에 은색 글리터를 얹고 정면을 응시하는 모델 | [Unsplash](https://unsplash.com/photos/k6lG2844f7M) · DIEGO SÁNCHEZ | ✅ Unsplash License |
-| `hero/brand-chrome-lips` | 브랜드 무드 컷 | portrait 4/5 | About | 은색 립과 반지, 진주 장식을 한 모델이 손을 입가에 댄 모습 | [Unsplash](https://unsplash.com/photos/pgtdFFcdYuE) · Ben Iwara | ✅ Unsplash License |
+| `hero/brand-chrome-lips` | 브랜드 무드 컷 | portrait 4/5<br>square 1/1 | About | 은색 립과 반지, 진주 장식을 한 모델이 손을 입가에 댄 모습 | [Unsplash](https://unsplash.com/photos/pgtdFFcdYuE) · Ben Iwara | ✅ Unsplash License |
 
-## Product Photography (64)
+## Product Photography (84)
 
 | 파일명 | 용도·사용 위치 | 비율(크롭) | 적용 페이지 | Alt | 출처 | 라이선스 |
 |---|---|---|---|---|---|---|
@@ -87,25 +87,45 @@
 | `products/product-nail-black-duo` | NAIL 제품 메인 | product 3/4 | Collection, Product Detail | 흰 큐브 위 브러시가 열린 검은 매니큐어 병 | [Pexels](https://www.pexels.com/photo/15850945/) · Iryna Velychko | ✅ Pexels License |
 | `products/product-glass-neon-grid` | 패키지 디테일 · Lab 결과 배경 | product 3/4<br>wide 16/9 | Product Detail, Beauty Lab | 네온 격자 앞의 투명 유리 오브제 | [Unsplash](https://unsplash.com/photos/aMmQ0H6d08I) · Logan Voss | ✅ Unsplash License |
 | `products/product-brush-hot-pink` | FACE 제품 메인 | product 3/4 | Home | 핫핑크 배경 앞에 세운 파우더 브러시 | [Pexels](https://www.pexels.com/photo/7712447/) · Maria Camila Castaño | ✅ Pexels License |
-| `products/mac-lipstick-petals-red-rock` | M·A·Cximal · Red Rock | tall 2/3 | Home, Product Detail | MAC 립스틱 Red Rock 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑 | [Unsplash](https://unsplash.com/photos/1PF9nc1KZ9k) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-lipstick-petals-lady-danger` | M·A·Cximal · Lady Danger | tall 2/3 | Home, Product Detail | MAC 립스틱 Lady Danger 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑 | [Unsplash](https://unsplash.com/photos/1PF9nc1KZ9k) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-lipstick-petals-candy-yum-yum` | M·A·Cximal · Candy Yum-Yum | tall 2/3 | Home, Product Detail | MAC 립스틱 Candy Yum-Yum 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑 | [Unsplash](https://unsplash.com/photos/1PF9nc1KZ9k) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-lipstick-petals-morange` | M·A·Cximal · Morange | tall 2/3 | Home, Product Detail | MAC 립스틱 Morange 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑 | [Unsplash](https://unsplash.com/photos/1PF9nc1KZ9k) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-lipstick-closeup` | LIP 제품 호버 | square 1/1 | Home, Product Detail | MAC 레드 립스틱 클로즈업 | [Unsplash](https://unsplash.com/photos/y6440BymShk) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
-| `products/mac-lipstick-diagonal-ruby-woo` | Retro Matte · Ruby Woo | product 3/4 | Home, Product Detail | MAC 립스틱 Ruby Woo 컬러, 검정과 빨강 배경 위에 선 립스틱 | [Unsplash](https://unsplash.com/photos/Dm8Wm8IgNDk) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-lipstick-diagonal-dangerous` | Retro Matte · Dangerous | product 3/4 | Home, Product Detail | MAC 립스틱 Dangerous 컬러, 검정과 빨강 배경 위에 선 립스틱 | [Unsplash](https://unsplash.com/photos/Dm8Wm8IgNDk) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-lipstick-diagonal-all-fired-up` | Retro Matte · All Fired Up | product 3/4 | Home, Product Detail | MAC 립스틱 All Fired Up 컬러, 검정과 빨강 배경 위에 선 립스틱 | [Unsplash](https://unsplash.com/photos/Dm8Wm8IgNDk) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-lipstick-diagonal-flat-out-fabulous` | Retro Matte · Flat Out Fabulous | product 3/4 | Home, Product Detail | MAC 립스틱 Flat Out Fabulous 컬러, 검정과 빨강 배경 위에 선 립스틱 | [Unsplash](https://unsplash.com/photos/Dm8Wm8IgNDk) · Virginia Berbece | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-powder-compact-nc15` | Studio Fix Powder · NC15 | product 3/4 | Home, Product Detail | MAC 파우더 NC15 컬러, 빨간 배경 위에 열어 둔 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-powder-compact-nc20` | Studio Fix Powder · NC20 | product 3/4 | Home, Product Detail | MAC 파우더 NC20 컬러, 빨간 배경 위에 열어 둔 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-powder-compact-n18` | Studio Fix Powder · N18 | product 3/4 | Home, Product Detail | MAC 파우더 N18 컬러, 빨간 배경 위에 열어 둔 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-studio-fix-lid` | FACE 제품 호버 | product 3/4 | Home, Product Detail | Studio Fix 로고가 보이는 MAC 콤팩트와 브러시 | [Unsplash](https://unsplash.com/photos/EsnIpeoIU1U) · @luwadlinbosman | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
-| `products/mac-foundation-studio-nc15` | Studio Fix Fluid · NC15 | square 1/1 | Home, Product Detail | MAC 파운데이션 NC15 컬러, 검은 배경과 빨간 파우치 앞에 세운 병 | [Unsplash](https://unsplash.com/photos/vOg8U-JK4Rw) · @zahrinlukman | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-foundation-studio-nc25` | Studio Fix Fluid · NC25 | square 1/1 | Home, Product Detail | MAC 파운데이션 NC25 컬러, 검은 배경과 빨간 파우치 앞에 세운 병 | [Unsplash](https://unsplash.com/photos/vOg8U-JK4Rw) · @zahrinlukman | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-foundation-studio-nc35` | Studio Fix Fluid · NC35 | square 1/1 | Home, Product Detail | MAC 파운데이션 NC35 컬러, 검은 배경과 빨간 파우치 앞에 세운 병 | [Unsplash](https://unsplash.com/photos/vOg8U-JK4Rw) · @zahrinlukman | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-skinfinish-pink-soft-gentle` | Mineralize Skinfinish · Soft & Gentle | square 1/1 | Home, Product Detail | MAC 하이라이터 Soft & Gentle 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-skinfinish-pink-global-glow` | Mineralize Skinfinish · Global Glow | square 1/1 | Home, Product Detail | MAC 하이라이터 Global Glow 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
-| `products/mac-skinfinish-pink-lightscapade` | Mineralize Skinfinish · Lightscapade | square 1/1 | Home, Product Detail | MAC 하이라이터 Lightscapade 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트 | [Unsplash](https://unsplash.com/photos/Q1y0UdZdNAI) · @nickelinanoel | ⚠ M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정 |
+| `products/mac-tint-943` | Stainglass Lip Tint | product 3/4 | Home, Product Detail | MAC 스테인글래스 립 틴트 XOXO, 열린 병과 어플리케이터 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-tint-941` | Stainglass Lip Tint | product 3/4 | Home, Product Detail | MAC 스테인글래스 립 틴트 Grape Vinyl, 열린 병과 어플리케이터 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-tint-945` | Stainglass Lip Tint | product 3/4 | Home, Product Detail | MAC 스테인글래스 립 틴트 Sneaky Pink, 열린 병과 어플리케이터 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-tint-946` | Stainglass Lip Tint | product 3/4 | Home, Product Detail | MAC 스테인글래스 립 틴트 Business Casual, 열린 병과 어플리케이터 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-tint-947` | Stainglass Lip Tint | product 3/4 | Home, Product Detail | MAC 스테인글래스 립 틴트 Soda Poppy, 열린 병과 어플리케이터 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-502` | Lustreglass Lipstick | tall 2/3 | Home, Product Detail | MAC 러스터글래스 립스틱 Cockney, 뚜껑을 연 립스틱 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-502-texture` | Lustreglass Lipstick 질감 | square 1/1 | Home, Product Detail | MAC 러스터글래스 립스틱 Cockney 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-505` | Lustreglass Lipstick | tall 2/3 | Home, Product Detail | MAC 러스터글래스 립스틱 Figgy, 뚜껑을 연 립스틱 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-505-texture` | Lustreglass Lipstick 질감 | square 1/1 | Home, Product Detail | MAC 러스터글래스 립스틱 Figgy 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-568` | Lustreglass Lipstick | tall 2/3 | Home, Product Detail | MAC 러스터글래스 립스틱 Well, Well, Well, 뚜껑을 연 립스틱 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-568-texture` | Lustreglass Lipstick 질감 | square 1/1 | Home, Product Detail | MAC 러스터글래스 립스틱 Well, Well, Well 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-571` | Lustreglass Lipstick | tall 2/3 | Home, Product Detail | MAC 러스터글래스 립스틱 Uncensored, 뚜껑을 연 립스틱 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-571-texture` | Lustreglass Lipstick 질감 | square 1/1 | Home, Product Detail | MAC 러스터글래스 립스틱 Uncensored 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-511` | Lustreglass Lipstick | tall 2/3 | Home, Product Detail | MAC 러스터글래스 립스틱 Surprise, 뚜껑을 연 립스틱 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-lipstick-511-texture` | Lustreglass Lipstick 질감 | square 1/1 | Home, Product Detail | MAC 러스터글래스 립스틱 Surprise 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-foundation-nc7` | Studio Fix Fluid | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 플루이드 NC7, 파운데이션 병 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-foundation-nc7-texture` | Studio Fix Fluid 질감 | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 플루이드 NC7 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-foundation-nc11` | Studio Fix Fluid | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 플루이드 NC11, 파운데이션 병 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-foundation-nc11-texture` | Studio Fix Fluid 질감 | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 플루이드 NC11 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-foundation-nc30` | Studio Fix Fluid | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 플루이드 NC30, 파운데이션 병 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-foundation-nc30-texture` | Studio Fix Fluid 질감 | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 플루이드 NC30 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-light` | Studio Fix Loose Powder | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Light, 파우더 통과 퍼프 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-light-texture` | Studio Fix Loose Powder 질감 | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Light 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-medium-deep` | Studio Fix Loose Powder | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Medium Deep, 파우더 통과 퍼프 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-medium-deep-texture` | Studio Fix Loose Powder 질감 | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Medium Deep 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-lavender` | Studio Fix Loose Powder | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Lavender, 파우더 통과 퍼프 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-lavender-texture` | Studio Fix Loose Powder 질감 | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Lavender 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-rosy-pink` | Studio Fix Loose Powder | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Rosy Pink, 파우더 통과 퍼프 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-powder-rosy-pink-texture` | Studio Fix Loose Powder 질감 | square 1/1 | Home, Product Detail | MAC 스튜디오 픽스 루스 파우더 Rosy Pink 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-after-party` | Metallic Eye Shadow | product 3/4 | Home, Product Detail | MAC 메탈릭 아이섀도우 After Party, 열린 싱글 콤팩트 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-after-party-texture` | Metallic Eye Shadow 질감 | square 1/1 | Home, Product Detail | MAC 메탈릭 아이섀도우 After Party 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-blueprint` | Metallic Eye Shadow | product 3/4 | Home, Product Detail | MAC 메탈릭 아이섀도우 Blueprint, 열린 싱글 콤팩트 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-blueprint-texture` | Metallic Eye Shadow 질감 | square 1/1 | Home, Product Detail | MAC 메탈릭 아이섀도우 Blueprint 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-cash-in` | Metallic Eye Shadow | product 3/4 | Home, Product Detail | MAC 메탈릭 아이섀도우 Cash In, 열린 싱글 콤팩트 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-cash-in-texture` | Metallic Eye Shadow 질감 | square 1/1 | Home, Product Detail | MAC 메탈릭 아이섀도우 Cash In 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-objet-dart` | Metallic Eye Shadow | product 3/4 | Home, Product Detail | MAC 메탈릭 아이섀도우 Objet D'Art, 열린 싱글 콤팩트 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-objet-dart-texture` | Metallic Eye Shadow 질감 | square 1/1 | Home, Product Detail | MAC 메탈릭 아이섀도우 Objet D'Art 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-yes-to-sequins` | Metallic Eye Shadow | product 3/4 | Home, Product Detail | MAC 메탈릭 아이섀도우 Yes to Sequins, 열린 싱글 콤팩트 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
+| `products/mac-eyeshadow-yes-to-sequins-texture` | Metallic Eye Shadow 질감 | square 1/1 | Home, Product Detail | MAC 메탈릭 아이섀도우 Yes to Sequins 질감 | [M·A·C 공식몰](https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g) · M·A·C Cosmetics | ⚠ 저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용) |
 
 ## Makeup Editorial (23)
 
@@ -125,7 +145,7 @@
 | `editorial/editorial-silver-jewel-eye` | 본문 · Chrome Eye 룩 | portrait 4/5<br>square 1/1 | Editorial Detail, Beauty Lab | 눈가에 은색 페인트와 주얼을 얹은 모델 | [Unsplash](https://unsplash.com/photos/kW2TCB6pkxY) · Shane Devlin | ✅ Unsplash License |
 | `editorial/editorial-color-wash-eye` | 본문 image 블록 | portrait 4/5 | Editorial Detail | 핑크·블루 컬러 아이 메이크업에 핑크 립, 푸른 빛이 번진 얼굴 클로즈업 | [Unsplash](https://unsplash.com/photos/kwoAigKnlfo) · Chalo Garcia | ✅ Unsplash License |
 | `editorial/editorial-hot-pink-wing-macro` | 커버 스토리 | landscape 3/2<br>portrait 4/5 | Home, Editorial | 눈꼬리를 날렵하게 뺀 핫핑크 섀도와 핑크 립 클로즈업 | [Pexels](https://www.pexels.com/photo/27521010/) · Shahin Mren | ✅ Pexels License |
-| `editorial/editorial-red-gloss-apply` | 트렌드 | tall 2/3 | Home | 오렌지 배경 앞, 입술에 레드 글로스를 바르는 클로즈업 | [Pexels](https://www.pexels.com/photo/33469398/) · Twinkles_Photos | ✅ Pexels License |
+| `editorial/editorial-red-gloss-apply` | 트렌드 | tall 2/3<br>square 1/1 | Home | 오렌지 배경 앞, 입술에 레드 글로스를 바르는 클로즈업 | [Pexels](https://www.pexels.com/photo/33469398/) · Twinkles_Photos | ✅ Pexels License |
 | `editorial/editorial-orange-lip-tint` | 기사 커버 | square 1/1 | Home | 오렌지 립 틴트를 바르는 입술 옆모습 | [Pexels](https://www.pexels.com/photo/32272839/) · Evilin silva | ✅ Pexels License |
 | `editorial/editorial-wet-pink-lips` | 기사 커버 | square 1/1 | Home | 물방울이 맺힌 피부와 글로시한 핑크 립 | [Pexels](https://www.pexels.com/photo/15579990/) · Mohammadreza Babaei | ✅ Pexels License |
 | `editorial/editorial-pink-lid-open` | 기사 커버 | square 1/1 | Home | 눈꼬리까지 올린 핫핑크 섀도 클로즈업 | [Pexels](https://www.pexels.com/photo/15579991/) · Mohammadreza Babaei | ✅ Pexels License |

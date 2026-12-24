@@ -10,3 +10,6 @@ dist
 .claude/
 claude_prompr.txt
 docs/step01-*.html
+
+# 직접 저장한 공식 제품 사진 원본
+product-photos/

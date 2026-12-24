@@ -20,7 +20,7 @@ type ProductModalProps = {
  * 제품 퀵뷰 모달
  * - Desktop: 중앙 스플릿 다이얼로그 / Mobile: 하단에서 올라오는 시트
  * - 포커스 트랩 · ESC · 배경 클릭 닫기 · 스크롤 잠금 · 닫으면 카드로 포커스 복귀
- * - 셰이드 선택 → 그 색의 제품 사진으로 부드럽게 전환. 모든 사진을 겹쳐 미리 불러와 깜빡임이 없음
+ * - 셰이드 선택 → 그 색의 제품 사진으로 전환, 작은 사진을 누르면 제품 컷 ↔ 질감 컷
  */
 export function ProductModal({ product, onClose }: ProductModalProps) {
   // 페이지 섹션의 쌓임 맥락에 갇히지 않도록 body에 렌더링 (헤더보다 위)
@@ -37,7 +37,15 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
   const titleId = useId()
   const descId = useId()
   const [shadeId, setShadeId] = useState(product.shades[0]?.id)
+  const [showTexture, setShowTexture] = useState(false)
   const shade = product.shades.find((s) => s.id === shadeId) ?? product.shades[0]
+
+  // 색상별 제품 컷과 질감 컷을 모두 겹쳐 두고 고른 것만 보여줌
+  const views = product.shades.flatMap((s) => [
+    { key: s.id, image: s.image ?? product.image },
+    ...(s.texture ? [{ key: `${s.id}-texture`, image: s.texture }] : []),
+  ])
+  const activeView = showTexture && shade?.texture ? `${shade.id}-texture` : shade?.id
 
   useFocusTrap(panelRef, true, onClose)
   useLockBodyScroll(true)
@@ -76,40 +84,49 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
         transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
       >
         {/* Visual */}
-        <div className="relative ratio-square md:aspect-auto md:h-full" style={{ background: shade?.hex }}>
-          {shade?.image ? (
-            product.shades.map(
-              (s) =>
-                s.image && (
-                  <div
-                    key={s.id}
-                    aria-hidden={s.id !== shade.id}
-                    className={cn(
-                      'absolute inset-0 transition-opacity',
-                      // 새 사진이 위에서 나타난 뒤에 이전 사진을 치움 → 전환 중 배경색이 비치지 않음
-                      s.id === shade.id ? 'z-[1] opacity-100 duration-300 ease-out' : 'opacity-0 delay-300 duration-0',
-                    )}
-                  >
-                    <SmartImage image={s.image} priority={s.id === shade.id} sizes="(min-width:1024px) 512px, (min-width:768px) 50vw, 100vw" />
-                  </div>
-                ),
-            )
-          ) : (
-            <SmartImage image={product.image} className="absolute inset-0" />
-          )}
+        <div className="relative ratio-square bg-surface md:aspect-auto md:h-full md:min-h-[32rem]">
+          {views.map((v) => (
+            <div
+              key={v.key}
+              aria-hidden={v.key !== activeView}
+              className={cn(
+                'absolute inset-0 transition-opacity',
+                // 새 사진이 위에서 나타난 뒤에 이전 사진을 치움 → 전환 중 빈 배경이 비치지 않음
+                v.key === activeView ? 'z-[1] opacity-100 duration-300 ease-out' : 'opacity-0 delay-300 duration-0',
+              )}
+            >
+              <SmartImage
+                image={v.image}
+                priority={v.key === activeView}
+                sizes="(min-width:1024px) 512px, (min-width:768px) 50vw, 100vw"
+                className="object-contain!"
+              />
+            </div>
+          ))}
           <ChromeBadge className="absolute left-4 top-4 z-[2]">{product.collection}</ChromeBadge>
           {shade && (
             <motion.div
               key={shade.id}
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
-              className="absolute bottom-4 left-4 z-[2] flex items-center gap-3 bg-paper px-3 py-2"
+              className="absolute bottom-4 left-4 z-[2] flex max-w-[calc(100%-8.5rem)] items-center gap-3 bg-paper px-3 py-2"
             >
-              <span className="size-6 rounded-full" style={{ background: shade.hex }} aria-hidden="true" />
+              <span className="size-6 shrink-0 rounded-full" style={{ background: shade.hex }} aria-hidden="true" />
               <span className="t-label">
-                <span className="t-num">{shade.code}</span> {shade.name} · {shade.finish}
+                <span className="t-num">{shade.code}</span> {shade.name}
               </span>
             </motion.div>
+          )}
+          {shade?.texture && (
+            <button
+              type="button"
+              aria-pressed={showTexture}
+              onClick={() => setShowTexture((on) => !on)}
+              className="pressable absolute bottom-4 right-4 z-[2] size-20 overflow-hidden border-2 border-paper bg-paper md:size-24"
+            >
+              <SmartImage image={{ ...((showTexture ? shade.image : shade.texture) ?? product.image), alt: '' }} sizes="96px" className="object-contain!" />
+              <span className="sr-only">{showTexture ? '제품 사진 보기' : '질감 사진 보기'}</span>
+            </button>
           )}
         </div>
 
@@ -117,7 +134,7 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
         <div className="grid content-start gap-6 p-6 md:overflow-y-auto md:p-10">
           <div className="grid gap-3 pr-10">
             <p className="t-label text-gray-ink">{product.categoryId}</p>
-            <h2 id={titleId} className="t-h2">
+            <h2 id={titleId} className={product.name.length > 40 ? 't-h3 uppercase' : 't-h2'}>
               {product.name}
             </h2>
             <p className="font-heading text-lg font-semibold">{product.tagline}</p>
@@ -143,7 +160,7 @@ function ModalContent({ product, onClose }: { product: ProductDetail; onClose: (
                   />
                   <span
                     className={cn(
-                      'block size-11 rounded-full ring-offset-2 transition-[box-shadow,transform] duration-150 peer-focus-visible:ring-3 peer-focus-visible:ring-red peer-checked:ring-2 peer-checked:ring-ink hover:scale-105',
+                      'block size-11 rounded-full ring-offset-2 border border-line transition-[box-shadow,transform] duration-150 peer-focus-visible:ring-3 peer-focus-visible:ring-red peer-checked:ring-2 peer-checked:ring-ink hover:scale-105',
                     )}
                     style={{ background: s.hex }}
                   />

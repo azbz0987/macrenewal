@@ -510,6 +510,29 @@
             "webp": "/assets/images/hero/brand-chrome-lips-portrait-1200.webp"
           }
         ]
+      },
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/hero/brand-chrome-lips-square-400.avif",
+            "webp": "/assets/images/hero/brand-chrome-lips-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/hero/brand-chrome-lips-square-800.avif",
+            "webp": "/assets/images/hero/brand-chrome-lips-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/hero/brand-chrome-lips-square-1200.avif",
+            "webp": "/assets/images/hero/brand-chrome-lips-square-1200.webp"
+          }
+        ]
       }
     },
     "source": {
@@ -6514,6 +6537,29 @@
             "webp": "/assets/images/editorial/editorial-red-gloss-apply-tall-1200.webp"
           }
         ]
+      },
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/editorial/editorial-red-gloss-apply-square-400.avif",
+            "webp": "/assets/images/editorial/editorial-red-gloss-apply-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/editorial/editorial-red-gloss-apply-square-800.avif",
+            "webp": "/assets/images/editorial/editorial-red-gloss-apply-square-800.webp"
+          },
+          {
+            "w": 1200,
+            "h": 1200,
+            "avif": "/assets/images/editorial/editorial-red-gloss-apply-square-1200.avif",
+            "webp": "/assets/images/editorial/editorial-red-gloss-apply-square-1200.webp"
+          }
+        ]
       }
     },
     "source": {
@@ -6725,22 +6771,277 @@
       "licenseUrl": "https://unsplash.com/license"
     }
   },
-  "mac-lipstick-petals-red-rock": {
-    "name": "mac-lipstick-petals-red-rock",
+  "mac-tint-943": {
+    "name": "mac-tint-943",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "M·A·Cximal · Red Rock",
-    "alt": "MAC 립스틱 Red Rock 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
+    "slot": "Stainglass Lip Tint",
+    "alt": "MAC 스테인글래스 립 틴트 XOXO, 열린 병과 어플리케이터",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 3647,
-      "height": 2431
+      "width": 839,
+      "height": 1119
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-tint-943-product-400.avif",
+            "webp": "/assets/images/products/mac-tint-943-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-tint-943-product-720.avif",
+            "webp": "/assets/images/products/mac-tint-943-product-720.webp"
+          },
+          {
+            "w": 839,
+            "h": 1119,
+            "avif": "/assets/images/products/mac-tint-943-product-839.avif",
+            "webp": "/assets/images/products/mac-tint-943-product-839.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-tint-941": {
+    "name": "mac-tint-941",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Stainglass Lip Tint",
+    "alt": "MAC 스테인글래스 립 틴트 Grape Vinyl, 열린 병과 어플리케이터",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 839,
+      "height": 1119
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-tint-941-product-400.avif",
+            "webp": "/assets/images/products/mac-tint-941-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-tint-941-product-720.avif",
+            "webp": "/assets/images/products/mac-tint-941-product-720.webp"
+          },
+          {
+            "w": 839,
+            "h": 1119,
+            "avif": "/assets/images/products/mac-tint-941-product-839.avif",
+            "webp": "/assets/images/products/mac-tint-941-product-839.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-tint-945": {
+    "name": "mac-tint-945",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Stainglass Lip Tint",
+    "alt": "MAC 스테인글래스 립 틴트 Sneaky Pink, 열린 병과 어플리케이터",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 839,
+      "height": 1119
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-tint-945-product-400.avif",
+            "webp": "/assets/images/products/mac-tint-945-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-tint-945-product-720.avif",
+            "webp": "/assets/images/products/mac-tint-945-product-720.webp"
+          },
+          {
+            "w": 839,
+            "h": 1119,
+            "avif": "/assets/images/products/mac-tint-945-product-839.avif",
+            "webp": "/assets/images/products/mac-tint-945-product-839.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-tint-946": {
+    "name": "mac-tint-946",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Stainglass Lip Tint",
+    "alt": "MAC 스테인글래스 립 틴트 Business Casual, 열린 병과 어플리케이터",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 836,
+      "height": 1115
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-tint-946-product-400.avif",
+            "webp": "/assets/images/products/mac-tint-946-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-tint-946-product-720.avif",
+            "webp": "/assets/images/products/mac-tint-946-product-720.webp"
+          },
+          {
+            "w": 836,
+            "h": 1115,
+            "avif": "/assets/images/products/mac-tint-946-product-836.avif",
+            "webp": "/assets/images/products/mac-tint-946-product-836.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-tint-947": {
+    "name": "mac-tint-947",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Stainglass Lip Tint",
+    "alt": "MAC 스테인글래스 립 틴트 Soda Poppy, 열린 병과 어플리케이터",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 839,
+      "height": 1119
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-tint-947-product-400.avif",
+            "webp": "/assets/images/products/mac-tint-947-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-tint-947-product-720.avif",
+            "webp": "/assets/images/products/mac-tint-947-product-720.webp"
+          },
+          {
+            "w": 839,
+            "h": 1119,
+            "avif": "/assets/images/products/mac-tint-947-product-839.avif",
+            "webp": "/assets/images/products/mac-tint-947-product-839.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13853/147440/makeup/lustreglass-stainglass-lip-tint",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-lipstick-502": {
+    "name": "mac-lipstick-502",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Lustreglass Lipstick",
+    "alt": "MAC 러스터글래스 립스틱 Cockney, 뚜껑을 연 립스틱",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 743,
+      "height": 1114
     },
     "variants": {
       "tall": {
@@ -6749,49 +7050,94 @@
           {
             "w": 480,
             "h": 720,
-            "avif": "/assets/images/products/mac-lipstick-petals-red-rock-tall-480.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-red-rock-tall-480.webp"
+            "avif": "/assets/images/products/mac-lipstick-502-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-502-tall-480.webp"
           },
           {
-            "w": 800,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-lipstick-petals-red-rock-tall-800.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-red-rock-tall-800.webp"
-          },
-          {
-            "w": 1200,
-            "h": 1800,
-            "avif": "/assets/images/products/mac-lipstick-petals-red-rock-tall-1200.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-red-rock-tall-1200.webp"
+            "w": 742,
+            "h": 1113,
+            "avif": "/assets/images/products/mac-lipstick-502-tall-742.avif",
+            "webp": "/assets/images/products/mac-lipstick-502-tall-742.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-lipstick-petals-lady-danger": {
-    "name": "mac-lipstick-petals-lady-danger",
+  "mac-lipstick-502-texture": {
+    "name": "mac-lipstick-502-texture",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "M·A·Cximal · Lady Danger",
-    "alt": "MAC 립스틱 Lady Danger 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
+    "slot": "Lustreglass Lipstick 질감",
+    "alt": "MAC 러스터글래스 립스틱 Cockney 질감",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 3647,
-      "height": 2431
+      "width": 1017,
+      "height": 1017
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-lipstick-502-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-502-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-lipstick-502-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-502-texture-square-800.webp"
+          },
+          {
+            "w": 1017,
+            "h": 1017,
+            "avif": "/assets/images/products/mac-lipstick-502-texture-square-1017.avif",
+            "webp": "/assets/images/products/mac-lipstick-502-texture-square-1017.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-lipstick-505": {
+    "name": "mac-lipstick-505",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Lustreglass Lipstick",
+    "alt": "MAC 러스터글래스 립스틱 Figgy, 뚜껑을 연 립스틱",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 743,
+      "height": 1114
     },
     "variants": {
       "tall": {
@@ -6800,49 +7146,94 @@
           {
             "w": 480,
             "h": 720,
-            "avif": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-480.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-480.webp"
+            "avif": "/assets/images/products/mac-lipstick-505-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-505-tall-480.webp"
           },
           {
-            "w": 800,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-800.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-800.webp"
-          },
-          {
-            "w": 1200,
-            "h": 1800,
-            "avif": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-1200.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-lady-danger-tall-1200.webp"
+            "w": 742,
+            "h": 1113,
+            "avif": "/assets/images/products/mac-lipstick-505-tall-742.avif",
+            "webp": "/assets/images/products/mac-lipstick-505-tall-742.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-lipstick-petals-candy-yum-yum": {
-    "name": "mac-lipstick-petals-candy-yum-yum",
+  "mac-lipstick-505-texture": {
+    "name": "mac-lipstick-505-texture",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "M·A·Cximal · Candy Yum-Yum",
-    "alt": "MAC 립스틱 Candy Yum-Yum 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
+    "slot": "Lustreglass Lipstick 질감",
+    "alt": "MAC 러스터글래스 립스틱 Figgy 질감",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 3647,
-      "height": 2431
+      "width": 1001,
+      "height": 1001
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-lipstick-505-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-505-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-lipstick-505-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-505-texture-square-800.webp"
+          },
+          {
+            "w": 1001,
+            "h": 1001,
+            "avif": "/assets/images/products/mac-lipstick-505-texture-square-1001.avif",
+            "webp": "/assets/images/products/mac-lipstick-505-texture-square-1001.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-lipstick-568": {
+    "name": "mac-lipstick-568",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Lustreglass Lipstick",
+    "alt": "MAC 러스터글래스 립스틱 Well, Well, Well, 뚜껑을 연 립스틱",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 743,
+      "height": 1114
     },
     "variants": {
       "tall": {
@@ -6851,49 +7242,94 @@
           {
             "w": 480,
             "h": 720,
-            "avif": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-480.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-480.webp"
+            "avif": "/assets/images/products/mac-lipstick-568-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-568-tall-480.webp"
           },
           {
-            "w": 800,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-800.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-800.webp"
-          },
-          {
-            "w": 1200,
-            "h": 1800,
-            "avif": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-1200.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-candy-yum-yum-tall-1200.webp"
+            "w": 742,
+            "h": 1113,
+            "avif": "/assets/images/products/mac-lipstick-568-tall-742.avif",
+            "webp": "/assets/images/products/mac-lipstick-568-tall-742.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-lipstick-petals-morange": {
-    "name": "mac-lipstick-petals-morange",
+  "mac-lipstick-568-texture": {
+    "name": "mac-lipstick-568-texture",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "M·A·Cximal · Morange",
-    "alt": "MAC 립스틱 Morange 컬러, 붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑",
+    "slot": "Lustreglass Lipstick 질감",
+    "alt": "MAC 러스터글래스 립스틱 Well, Well, Well 질감",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 3647,
-      "height": 2431
+      "width": 999,
+      "height": 999
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-lipstick-568-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-568-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-lipstick-568-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-568-texture-square-800.webp"
+          },
+          {
+            "w": 999,
+            "h": 999,
+            "avif": "/assets/images/products/mac-lipstick-568-texture-square-999.avif",
+            "webp": "/assets/images/products/mac-lipstick-568-texture-square-999.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-lipstick-571": {
+    "name": "mac-lipstick-571",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Lustreglass Lipstick",
+    "alt": "MAC 러스터글래스 립스틱 Uncensored, 뚜껑을 연 립스틱",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 743,
+      "height": 1114
     },
     "variants": {
       "tall": {
@@ -6902,49 +7338,43 @@
           {
             "w": 480,
             "h": 720,
-            "avif": "/assets/images/products/mac-lipstick-petals-morange-tall-480.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-morange-tall-480.webp"
+            "avif": "/assets/images/products/mac-lipstick-571-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-571-tall-480.webp"
           },
           {
-            "w": 800,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-lipstick-petals-morange-tall-800.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-morange-tall-800.webp"
-          },
-          {
-            "w": 1200,
-            "h": 1800,
-            "avif": "/assets/images/products/mac-lipstick-petals-morange-tall-1200.avif",
-            "webp": "/assets/images/products/mac-lipstick-petals-morange-tall-1200.webp"
+            "w": 742,
+            "h": 1113,
+            "avif": "/assets/images/products/mac-lipstick-571-tall-742.avif",
+            "webp": "/assets/images/products/mac-lipstick-571-tall-742.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/1PF9nc1KZ9k",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-lipstick-closeup": {
-    "name": "mac-lipstick-closeup",
+  "mac-lipstick-571-texture": {
+    "name": "mac-lipstick-571-texture",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "LIP 제품 호버",
-    "alt": "MAC 레드 립스틱 클로즈업",
+    "slot": "Lustreglass Lipstick 질감",
+    "alt": "MAC 러스터글래스 립스틱 Uncensored 질감",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#180808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 5000,
-      "height": 3334
+      "width": 1006,
+      "height": 1006
     },
     "variants": {
       "square": {
@@ -6953,457 +7383,94 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-lipstick-closeup-square-400.avif",
-            "webp": "/assets/images/products/mac-lipstick-closeup-square-400.webp"
+            "avif": "/assets/images/products/mac-lipstick-571-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-571-texture-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-lipstick-closeup-square-800.avif",
-            "webp": "/assets/images/products/mac-lipstick-closeup-square-800.webp"
+            "avif": "/assets/images/products/mac-lipstick-571-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-571-texture-square-800.webp"
           },
           {
-            "w": 1200,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-lipstick-closeup-square-1200.avif",
-            "webp": "/assets/images/products/mac-lipstick-closeup-square-1200.webp"
+            "w": 1006,
+            "h": 1006,
+            "avif": "/assets/images/products/mac-lipstick-571-texture-square-1006.avif",
+            "webp": "/assets/images/products/mac-lipstick-571-texture-square-1006.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/y6440BymShk",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-lipstick-diagonal-ruby-woo": {
-    "name": "mac-lipstick-diagonal-ruby-woo",
+  "mac-lipstick-511": {
+    "name": "mac-lipstick-511",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "Retro Matte · Ruby Woo",
-    "alt": "MAC 립스틱 Ruby Woo 컬러, 검정과 빨강 배경 위에 선 립스틱",
+    "slot": "Lustreglass Lipstick",
+    "alt": "MAC 러스터글래스 립스틱 Surprise, 뚜껑을 연 립스틱",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 4875,
-      "height": 3250
+      "width": 742,
+      "height": 1113
     },
     "variants": {
-      "product": {
-        "ratio": "3/4",
+      "tall": {
+        "ratio": "2/3",
         "files": [
           {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-400.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-400.webp"
+            "w": 480,
+            "h": 720,
+            "avif": "/assets/images/products/mac-lipstick-511-tall-480.avif",
+            "webp": "/assets/images/products/mac-lipstick-511-tall-480.webp"
           },
           {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-720.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-1080.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-ruby-woo-product-1080.webp"
+            "w": 742,
+            "h": 1113,
+            "avif": "/assets/images/products/mac-lipstick-511-tall-742.avif",
+            "webp": "/assets/images/products/mac-lipstick-511-tall-742.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-lipstick-diagonal-dangerous": {
-    "name": "mac-lipstick-diagonal-dangerous",
+  "mac-lipstick-511-texture": {
+    "name": "mac-lipstick-511-texture",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "Retro Matte · Dangerous",
-    "alt": "MAC 립스틱 Dangerous 컬러, 검정과 빨강 배경 위에 선 립스틱",
+    "slot": "Lustreglass Lipstick 질감",
+    "alt": "MAC 러스터글래스 립스틱 Surprise 질감",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 4875,
-      "height": 3250
-    },
-    "variants": {
-      "product": {
-        "ratio": "3/4",
-        "files": [
-          {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-400.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-400.webp"
-          },
-          {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-720.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-1080.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-dangerous-product-1080.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "mac-lipstick-diagonal-all-fired-up": {
-    "name": "mac-lipstick-diagonal-all-fired-up",
-    "folder": "products",
-    "category": "Product Photography",
-    "pages": [
-      "Home",
-      "Product Detail"
-    ],
-    "slot": "Retro Matte · All Fired Up",
-    "alt": "MAC 립스틱 All Fired Up 컬러, 검정과 빨강 배경 위에 선 립스틱",
-    "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
-    "original": {
-      "width": 4875,
-      "height": 3250
-    },
-    "variants": {
-      "product": {
-        "ratio": "3/4",
-        "files": [
-          {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-400.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-400.webp"
-          },
-          {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-720.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-1080.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-all-fired-up-product-1080.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "mac-lipstick-diagonal-flat-out-fabulous": {
-    "name": "mac-lipstick-diagonal-flat-out-fabulous",
-    "folder": "products",
-    "category": "Product Photography",
-    "pages": [
-      "Home",
-      "Product Detail"
-    ],
-    "slot": "Retro Matte · Flat Out Fabulous",
-    "alt": "MAC 립스틱 Flat Out Fabulous 컬러, 검정과 빨강 배경 위에 선 립스틱",
-    "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
-    "original": {
-      "width": 4875,
-      "height": 3250
-    },
-    "variants": {
-      "product": {
-        "ratio": "3/4",
-        "files": [
-          {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-400.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-400.webp"
-          },
-          {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-720.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-1080.avif",
-            "webp": "/assets/images/products/mac-lipstick-diagonal-flat-out-fabulous-product-1080.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Dm8Wm8IgNDk",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "mac-powder-compact-nc15": {
-    "name": "mac-powder-compact-nc15",
-    "folder": "products",
-    "category": "Product Photography",
-    "pages": [
-      "Home",
-      "Product Detail"
-    ],
-    "slot": "Studio Fix Powder · NC15",
-    "alt": "MAC 파우더 NC15 컬러, 빨간 배경 위에 열어 둔 콤팩트",
-    "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#d80818",
-    "original": {
-      "width": 1497,
-      "height": 1997
-    },
-    "variants": {
-      "product": {
-        "ratio": "3/4",
-        "files": [
-          {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-powder-compact-nc15-product-400.avif",
-            "webp": "/assets/images/products/mac-powder-compact-nc15-product-400.webp"
-          },
-          {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-powder-compact-nc15-product-720.avif",
-            "webp": "/assets/images/products/mac-powder-compact-nc15-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-powder-compact-nc15-product-1080.avif",
-            "webp": "/assets/images/products/mac-powder-compact-nc15-product-1080.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
-      "author": "@nickelinanoel",
-      "profile": "https://unsplash.com/@nickelinanoel",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "mac-powder-compact-nc20": {
-    "name": "mac-powder-compact-nc20",
-    "folder": "products",
-    "category": "Product Photography",
-    "pages": [
-      "Home",
-      "Product Detail"
-    ],
-    "slot": "Studio Fix Powder · NC20",
-    "alt": "MAC 파우더 NC20 컬러, 빨간 배경 위에 열어 둔 콤팩트",
-    "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#d80818",
-    "original": {
-      "width": 1497,
-      "height": 1997
-    },
-    "variants": {
-      "product": {
-        "ratio": "3/4",
-        "files": [
-          {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-powder-compact-nc20-product-400.avif",
-            "webp": "/assets/images/products/mac-powder-compact-nc20-product-400.webp"
-          },
-          {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-powder-compact-nc20-product-720.avif",
-            "webp": "/assets/images/products/mac-powder-compact-nc20-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-powder-compact-nc20-product-1080.avif",
-            "webp": "/assets/images/products/mac-powder-compact-nc20-product-1080.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
-      "author": "@nickelinanoel",
-      "profile": "https://unsplash.com/@nickelinanoel",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "mac-powder-compact-n18": {
-    "name": "mac-powder-compact-n18",
-    "folder": "products",
-    "category": "Product Photography",
-    "pages": [
-      "Home",
-      "Product Detail"
-    ],
-    "slot": "Studio Fix Powder · N18",
-    "alt": "MAC 파우더 N18 컬러, 빨간 배경 위에 열어 둔 콤팩트",
-    "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#d80818",
-    "original": {
-      "width": 1497,
-      "height": 1997
-    },
-    "variants": {
-      "product": {
-        "ratio": "3/4",
-        "files": [
-          {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-powder-compact-n18-product-400.avif",
-            "webp": "/assets/images/products/mac-powder-compact-n18-product-400.webp"
-          },
-          {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-powder-compact-n18-product-720.avif",
-            "webp": "/assets/images/products/mac-powder-compact-n18-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-powder-compact-n18-product-1080.avif",
-            "webp": "/assets/images/products/mac-powder-compact-n18-product-1080.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
-      "author": "@nickelinanoel",
-      "profile": "https://unsplash.com/@nickelinanoel",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "mac-studio-fix-lid": {
-    "name": "mac-studio-fix-lid",
-    "folder": "products",
-    "category": "Product Photography",
-    "pages": [
-      "Home",
-      "Product Detail"
-    ],
-    "slot": "FACE 제품 호버",
-    "alt": "Studio Fix 로고가 보이는 MAC 콤팩트와 브러시",
-    "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진",
-    "placeholder": "#181818",
-    "original": {
-      "width": 4000,
-      "height": 6000
-    },
-    "variants": {
-      "product": {
-        "ratio": "3/4",
-        "files": [
-          {
-            "w": 400,
-            "h": 533,
-            "avif": "/assets/images/products/mac-studio-fix-lid-product-400.avif",
-            "webp": "/assets/images/products/mac-studio-fix-lid-product-400.webp"
-          },
-          {
-            "w": 720,
-            "h": 960,
-            "avif": "/assets/images/products/mac-studio-fix-lid-product-720.avif",
-            "webp": "/assets/images/products/mac-studio-fix-lid-product-720.webp"
-          },
-          {
-            "w": 1080,
-            "h": 1440,
-            "avif": "/assets/images/products/mac-studio-fix-lid-product-1080.avif",
-            "webp": "/assets/images/products/mac-studio-fix-lid-product-1080.webp"
-          }
-        ]
-      }
-    },
-    "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/EsnIpeoIU1U",
-      "author": "@luwadlinbosman",
-      "profile": "https://unsplash.com/@luwadlinbosman",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
-    }
-  },
-  "mac-foundation-studio-nc15": {
-    "name": "mac-foundation-studio-nc15",
-    "folder": "products",
-    "category": "Product Photography",
-    "pages": [
-      "Home",
-      "Product Detail"
-    ],
-    "slot": "Studio Fix Fluid · NC15",
-    "alt": "MAC 파운데이션 NC15 컬러, 검은 배경과 빨간 파우치 앞에 세운 병",
-    "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
-    "original": {
-      "width": 5000,
-      "height": 3340
+      "width": 1034,
+      "height": 1034
     },
     "variants": {
       "square": {
@@ -7412,49 +7479,49 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-foundation-studio-nc15-square-400.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc15-square-400.webp"
+            "avif": "/assets/images/products/mac-lipstick-511-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-lipstick-511-texture-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-foundation-studio-nc15-square-800.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc15-square-800.webp"
+            "avif": "/assets/images/products/mac-lipstick-511-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-lipstick-511-texture-square-800.webp"
           },
           {
-            "w": 1120,
-            "h": 1120,
-            "avif": "/assets/images/products/mac-foundation-studio-nc15-square-1120.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc15-square-1120.webp"
+            "w": 1034,
+            "h": 1034,
+            "avif": "/assets/images/products/mac-lipstick-511-texture-square-1034.avif",
+            "webp": "/assets/images/products/mac-lipstick-511-texture-square-1034.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/vOg8U-JK4Rw",
-      "author": "@zahrinlukman",
-      "profile": "https://unsplash.com/@zahrinlukman",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13854/146511/makeup/lustreglass-sheer-shine-lipstick",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-foundation-studio-nc25": {
-    "name": "mac-foundation-studio-nc25",
+  "mac-foundation-nc7": {
+    "name": "mac-foundation-nc7",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "Studio Fix Fluid · NC25",
-    "alt": "MAC 파운데이션 NC25 컬러, 검은 배경과 빨간 파우치 앞에 세운 병",
+    "slot": "Studio Fix Fluid",
+    "alt": "MAC 스튜디오 픽스 플루이드 NC7, 파운데이션 병",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 5000,
-      "height": 3340
+      "width": 1112,
+      "height": 1112
     },
     "variants": {
       "square": {
@@ -7463,49 +7530,49 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-foundation-studio-nc25-square-400.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc25-square-400.webp"
+            "avif": "/assets/images/products/mac-foundation-nc7-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-nc7-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-foundation-studio-nc25-square-800.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc25-square-800.webp"
+            "avif": "/assets/images/products/mac-foundation-nc7-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-nc7-square-800.webp"
           },
           {
-            "w": 1120,
-            "h": 1120,
-            "avif": "/assets/images/products/mac-foundation-studio-nc25-square-1120.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc25-square-1120.webp"
+            "w": 1112,
+            "h": 1112,
+            "avif": "/assets/images/products/mac-foundation-nc7-square-1112.avif",
+            "webp": "/assets/images/products/mac-foundation-nc7-square-1112.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/vOg8U-JK4Rw",
-      "author": "@zahrinlukman",
-      "profile": "https://unsplash.com/@zahrinlukman",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-foundation-studio-nc35": {
-    "name": "mac-foundation-studio-nc35",
+  "mac-foundation-nc7-texture": {
+    "name": "mac-foundation-nc7-texture",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "Studio Fix Fluid · NC35",
-    "alt": "MAC 파운데이션 NC35 컬러, 검은 배경과 빨간 파우치 앞에 세운 병",
+    "slot": "Studio Fix Fluid 질감",
+    "alt": "MAC 스튜디오 픽스 플루이드 NC7 질감",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#080808",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 5000,
-      "height": 3340
+      "width": 894,
+      "height": 894
     },
     "variants": {
       "square": {
@@ -7514,49 +7581,49 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-foundation-studio-nc35-square-400.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc35-square-400.webp"
+            "avif": "/assets/images/products/mac-foundation-nc7-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-nc7-texture-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-foundation-studio-nc35-square-800.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc35-square-800.webp"
+            "avif": "/assets/images/products/mac-foundation-nc7-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-nc7-texture-square-800.webp"
           },
           {
-            "w": 1120,
-            "h": 1120,
-            "avif": "/assets/images/products/mac-foundation-studio-nc35-square-1120.avif",
-            "webp": "/assets/images/products/mac-foundation-studio-nc35-square-1120.webp"
+            "w": 894,
+            "h": 894,
+            "avif": "/assets/images/products/mac-foundation-nc7-texture-square-894.avif",
+            "webp": "/assets/images/products/mac-foundation-nc7-texture-square-894.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/vOg8U-JK4Rw",
-      "author": "@zahrinlukman",
-      "profile": "https://unsplash.com/@zahrinlukman",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-skinfinish-pink-soft-gentle": {
-    "name": "mac-skinfinish-pink-soft-gentle",
+  "mac-foundation-nc11": {
+    "name": "mac-foundation-nc11",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "Mineralize Skinfinish · Soft & Gentle",
-    "alt": "MAC 하이라이터 Soft & Gentle 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트",
+    "slot": "Studio Fix Fluid",
+    "alt": "MAC 스튜디오 픽스 플루이드 NC11, 파운데이션 병",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#c80818",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 1212,
-      "height": 1212
+      "width": 1114,
+      "height": 1114
     },
     "variants": {
       "square": {
@@ -7565,49 +7632,49 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-400.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-400.webp"
+            "avif": "/assets/images/products/mac-foundation-nc11-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-nc11-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-800.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-800.webp"
+            "avif": "/assets/images/products/mac-foundation-nc11-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-nc11-square-800.webp"
           },
           {
-            "w": 1200,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-1200.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-soft-gentle-square-1200.webp"
+            "w": 1114,
+            "h": 1114,
+            "avif": "/assets/images/products/mac-foundation-nc11-square-1114.avif",
+            "webp": "/assets/images/products/mac-foundation-nc11-square-1114.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
-      "author": "@nickelinanoel",
-      "profile": "https://unsplash.com/@nickelinanoel",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-skinfinish-pink-global-glow": {
-    "name": "mac-skinfinish-pink-global-glow",
+  "mac-foundation-nc11-texture": {
+    "name": "mac-foundation-nc11-texture",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "Mineralize Skinfinish · Global Glow",
-    "alt": "MAC 하이라이터 Global Glow 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트",
+    "slot": "Studio Fix Fluid 질감",
+    "alt": "MAC 스튜디오 픽스 플루이드 NC11 질감",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#c80818",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 1212,
-      "height": 1212
+      "width": 972,
+      "height": 972
     },
     "variants": {
       "square": {
@@ -7616,49 +7683,49 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-skinfinish-pink-global-glow-square-400.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-global-glow-square-400.webp"
+            "avif": "/assets/images/products/mac-foundation-nc11-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-nc11-texture-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-skinfinish-pink-global-glow-square-800.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-global-glow-square-800.webp"
+            "avif": "/assets/images/products/mac-foundation-nc11-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-nc11-texture-square-800.webp"
           },
           {
-            "w": 1200,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-skinfinish-pink-global-glow-square-1200.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-global-glow-square-1200.webp"
+            "w": 972,
+            "h": 972,
+            "avif": "/assets/images/products/mac-foundation-nc11-texture-square-972.avif",
+            "webp": "/assets/images/products/mac-foundation-nc11-texture-square-972.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
-      "author": "@nickelinanoel",
-      "profile": "https://unsplash.com/@nickelinanoel",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
-  "mac-skinfinish-pink-lightscapade": {
-    "name": "mac-skinfinish-pink-lightscapade",
+  "mac-foundation-nc30": {
+    "name": "mac-foundation-nc30",
     "folder": "products",
     "category": "Product Photography",
     "pages": [
       "Home",
       "Product Detail"
     ],
-    "slot": "Mineralize Skinfinish · Lightscapade",
-    "alt": "MAC 하이라이터 Lightscapade 컬러, 빨간 배경 위에 열어 둔 마블 콤팩트",
+    "slot": "Studio Fix Fluid",
+    "alt": "MAC 스튜디오 픽스 플루이드 NC30, 파운데이션 병",
     "decorative": false,
-    "caution": "M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정",
-    "placeholder": "#c80818",
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
     "original": {
-      "width": 1212,
-      "height": 1212
+      "width": 1114,
+      "height": 1114
     },
     "variants": {
       "square": {
@@ -7667,31 +7734,988 @@
           {
             "w": 400,
             "h": 400,
-            "avif": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-400.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-400.webp"
+            "avif": "/assets/images/products/mac-foundation-nc30-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-nc30-square-400.webp"
           },
           {
             "w": 800,
             "h": 800,
-            "avif": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-800.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-800.webp"
+            "avif": "/assets/images/products/mac-foundation-nc30-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-nc30-square-800.webp"
           },
           {
-            "w": 1200,
-            "h": 1200,
-            "avif": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-1200.avif",
-            "webp": "/assets/images/products/mac-skinfinish-pink-lightscapade-square-1200.webp"
+            "w": 1114,
+            "h": 1114,
+            "avif": "/assets/images/products/mac-foundation-nc30-square-1114.avif",
+            "webp": "/assets/images/products/mac-foundation-nc30-square-1114.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/Q1y0UdZdNAI",
-      "author": "@nickelinanoel",
-      "profile": "https://unsplash.com/@nickelinanoel",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-foundation-nc30-texture": {
+    "name": "mac-foundation-nc30-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Fluid 질감",
+    "alt": "MAC 스튜디오 픽스 플루이드 NC30 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 978,
+      "height": 978
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-foundation-nc30-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-foundation-nc30-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-foundation-nc30-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-foundation-nc30-texture-square-800.webp"
+          },
+          {
+            "w": 978,
+            "h": 978,
+            "avif": "/assets/images/products/mac-foundation-nc30-texture-square-978.avif",
+            "webp": "/assets/images/products/mac-foundation-nc30-texture-square-978.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-light": {
+    "name": "mac-powder-light",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Light, 파우더 통과 퍼프",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1155,
+      "height": 1155
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-light-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-light-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-powder-light-square-800.avif",
+            "webp": "/assets/images/products/mac-powder-light-square-800.webp"
+          },
+          {
+            "w": 1155,
+            "h": 1155,
+            "avif": "/assets/images/products/mac-powder-light-square-1155.avif",
+            "webp": "/assets/images/products/mac-powder-light-square-1155.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-light-texture": {
+    "name": "mac-powder-light-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder 질감",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Light 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 966,
+      "height": 966
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-light-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-light-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-powder-light-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-powder-light-texture-square-800.webp"
+          },
+          {
+            "w": 966,
+            "h": 966,
+            "avif": "/assets/images/products/mac-powder-light-texture-square-966.avif",
+            "webp": "/assets/images/products/mac-powder-light-texture-square-966.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-medium-deep": {
+    "name": "mac-powder-medium-deep",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Medium Deep, 파우더 통과 퍼프",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1155,
+      "height": 1155
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-medium-deep-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-medium-deep-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-powder-medium-deep-square-800.avif",
+            "webp": "/assets/images/products/mac-powder-medium-deep-square-800.webp"
+          },
+          {
+            "w": 1155,
+            "h": 1155,
+            "avif": "/assets/images/products/mac-powder-medium-deep-square-1155.avif",
+            "webp": "/assets/images/products/mac-powder-medium-deep-square-1155.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-medium-deep-texture": {
+    "name": "mac-powder-medium-deep-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder 질감",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Medium Deep 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 997,
+      "height": 997
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-medium-deep-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-medium-deep-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-powder-medium-deep-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-powder-medium-deep-texture-square-800.webp"
+          },
+          {
+            "w": 997,
+            "h": 997,
+            "avif": "/assets/images/products/mac-powder-medium-deep-texture-square-997.avif",
+            "webp": "/assets/images/products/mac-powder-medium-deep-texture-square-997.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-lavender": {
+    "name": "mac-powder-lavender",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Lavender, 파우더 통과 퍼프",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1155,
+      "height": 1155
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-lavender-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-lavender-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-powder-lavender-square-800.avif",
+            "webp": "/assets/images/products/mac-powder-lavender-square-800.webp"
+          },
+          {
+            "w": 1155,
+            "h": 1155,
+            "avif": "/assets/images/products/mac-powder-lavender-square-1155.avif",
+            "webp": "/assets/images/products/mac-powder-lavender-square-1155.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-lavender-texture": {
+    "name": "mac-powder-lavender-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder 질감",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Lavender 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 707,
+      "height": 707
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-lavender-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-lavender-texture-square-400.webp"
+          },
+          {
+            "w": 707,
+            "h": 707,
+            "avif": "/assets/images/products/mac-powder-lavender-texture-square-707.avif",
+            "webp": "/assets/images/products/mac-powder-lavender-texture-square-707.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-rosy-pink": {
+    "name": "mac-powder-rosy-pink",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Rosy Pink, 파우더 통과 퍼프",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1155,
+      "height": 1155
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-rosy-pink-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-rosy-pink-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-powder-rosy-pink-square-800.avif",
+            "webp": "/assets/images/products/mac-powder-rosy-pink-square-800.webp"
+          },
+          {
+            "w": 1155,
+            "h": 1155,
+            "avif": "/assets/images/products/mac-powder-rosy-pink-square-1155.avif",
+            "webp": "/assets/images/products/mac-powder-rosy-pink-square-1155.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-powder-rosy-pink-texture": {
+    "name": "mac-powder-rosy-pink-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Studio Fix Loose Powder 질감",
+    "alt": "MAC 스튜디오 픽스 루스 파우더 Rosy Pink 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 622,
+      "height": 622
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-powder-rosy-pink-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-powder-rosy-pink-texture-square-400.webp"
+          },
+          {
+            "w": 622,
+            "h": 622,
+            "avif": "/assets/images/products/mac-powder-rosy-pink-texture-square-622.avif",
+            "webp": "/assets/images/products/mac-powder-rosy-pink-texture-square-622.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-after-party": {
+    "name": "mac-eyeshadow-after-party",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow",
+    "alt": "MAC 메탈릭 아이섀도우 After Party, 열린 싱글 콤팩트",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 994,
+      "height": 1325
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-eyeshadow-after-party-product-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-after-party-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-eyeshadow-after-party-product-720.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-after-party-product-720.webp"
+          },
+          {
+            "w": 993,
+            "h": 1324,
+            "avif": "/assets/images/products/mac-eyeshadow-after-party-product-993.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-after-party-product-993.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-after-party-texture": {
+    "name": "mac-eyeshadow-after-party-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow 질감",
+    "alt": "MAC 메탈릭 아이섀도우 After Party 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1008,
+      "height": 1008
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-eyeshadow-after-party-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-after-party-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-eyeshadow-after-party-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-after-party-texture-square-800.webp"
+          },
+          {
+            "w": 1008,
+            "h": 1008,
+            "avif": "/assets/images/products/mac-eyeshadow-after-party-texture-square-1008.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-after-party-texture-square-1008.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-blueprint": {
+    "name": "mac-eyeshadow-blueprint",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow",
+    "alt": "MAC 메탈릭 아이섀도우 Blueprint, 열린 싱글 콤팩트",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 994,
+      "height": 1325
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-eyeshadow-blueprint-product-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-blueprint-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-eyeshadow-blueprint-product-720.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-blueprint-product-720.webp"
+          },
+          {
+            "w": 993,
+            "h": 1324,
+            "avif": "/assets/images/products/mac-eyeshadow-blueprint-product-993.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-blueprint-product-993.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-blueprint-texture": {
+    "name": "mac-eyeshadow-blueprint-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow 질감",
+    "alt": "MAC 메탈릭 아이섀도우 Blueprint 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1013,
+      "height": 1013
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-eyeshadow-blueprint-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-blueprint-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-eyeshadow-blueprint-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-blueprint-texture-square-800.webp"
+          },
+          {
+            "w": 1013,
+            "h": 1013,
+            "avif": "/assets/images/products/mac-eyeshadow-blueprint-texture-square-1013.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-blueprint-texture-square-1013.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-cash-in": {
+    "name": "mac-eyeshadow-cash-in",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow",
+    "alt": "MAC 메탈릭 아이섀도우 Cash In, 열린 싱글 콤팩트",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 994,
+      "height": 1325
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-eyeshadow-cash-in-product-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-cash-in-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-eyeshadow-cash-in-product-720.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-cash-in-product-720.webp"
+          },
+          {
+            "w": 993,
+            "h": 1324,
+            "avif": "/assets/images/products/mac-eyeshadow-cash-in-product-993.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-cash-in-product-993.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-cash-in-texture": {
+    "name": "mac-eyeshadow-cash-in-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow 질감",
+    "alt": "MAC 메탈릭 아이섀도우 Cash In 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1005,
+      "height": 1005
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-eyeshadow-cash-in-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-cash-in-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-eyeshadow-cash-in-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-cash-in-texture-square-800.webp"
+          },
+          {
+            "w": 1005,
+            "h": 1005,
+            "avif": "/assets/images/products/mac-eyeshadow-cash-in-texture-square-1005.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-cash-in-texture-square-1005.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-objet-dart": {
+    "name": "mac-eyeshadow-objet-dart",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow",
+    "alt": "MAC 메탈릭 아이섀도우 Objet D'Art, 열린 싱글 콤팩트",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 994,
+      "height": 1325
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-eyeshadow-objet-dart-product-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-objet-dart-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-eyeshadow-objet-dart-product-720.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-objet-dart-product-720.webp"
+          },
+          {
+            "w": 993,
+            "h": 1324,
+            "avif": "/assets/images/products/mac-eyeshadow-objet-dart-product-993.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-objet-dart-product-993.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-objet-dart-texture": {
+    "name": "mac-eyeshadow-objet-dart-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow 질감",
+    "alt": "MAC 메탈릭 아이섀도우 Objet D'Art 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1007,
+      "height": 1007
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-eyeshadow-objet-dart-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-objet-dart-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-eyeshadow-objet-dart-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-objet-dart-texture-square-800.webp"
+          },
+          {
+            "w": 1007,
+            "h": 1007,
+            "avif": "/assets/images/products/mac-eyeshadow-objet-dart-texture-square-1007.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-objet-dart-texture-square-1007.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-yes-to-sequins": {
+    "name": "mac-eyeshadow-yes-to-sequins",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow",
+    "alt": "MAC 메탈릭 아이섀도우 Yes to Sequins, 열린 싱글 콤팩트",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 994,
+      "height": 1325
+    },
+    "variants": {
+      "product": {
+        "ratio": "3/4",
+        "files": [
+          {
+            "w": 400,
+            "h": 533,
+            "avif": "/assets/images/products/mac-eyeshadow-yes-to-sequins-product-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-yes-to-sequins-product-400.webp"
+          },
+          {
+            "w": 720,
+            "h": 960,
+            "avif": "/assets/images/products/mac-eyeshadow-yes-to-sequins-product-720.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-yes-to-sequins-product-720.webp"
+          },
+          {
+            "w": 993,
+            "h": 1324,
+            "avif": "/assets/images/products/mac-eyeshadow-yes-to-sequins-product-993.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-yes-to-sequins-product-993.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
+    }
+  },
+  "mac-eyeshadow-yes-to-sequins-texture": {
+    "name": "mac-eyeshadow-yes-to-sequins-texture",
+    "folder": "products",
+    "category": "Product Photography",
+    "pages": [
+      "Home",
+      "Product Detail"
+    ],
+    "slot": "Metallic Eye Shadow 질감",
+    "alt": "MAC 메탈릭 아이섀도우 Yes to Sequins 질감",
+    "decorative": false,
+    "caution": "저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)",
+    "placeholder": "#f2f2f2",
+    "original": {
+      "width": 1014,
+      "height": 1014
+    },
+    "variants": {
+      "square": {
+        "ratio": "1/1",
+        "files": [
+          {
+            "w": 400,
+            "h": 400,
+            "avif": "/assets/images/products/mac-eyeshadow-yes-to-sequins-texture-square-400.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-yes-to-sequins-texture-square-400.webp"
+          },
+          {
+            "w": 800,
+            "h": 800,
+            "avif": "/assets/images/products/mac-eyeshadow-yes-to-sequins-texture-square-800.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-yes-to-sequins-texture-square-800.webp"
+          },
+          {
+            "w": 1014,
+            "h": 1014,
+            "avif": "/assets/images/products/mac-eyeshadow-yes-to-sequins-texture-square-1014.avif",
+            "webp": "/assets/images/products/mac-eyeshadow-yes-to-sequins-texture-square-1014.webp"
+          }
+        ]
+      }
+    },
+    "source": {
+      "provider": "M·A·C 공식몰",
+      "page": "https://www.maccosmetics.co.kr/product/13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g",
+      "author": "M·A·C Cosmetics",
+      "profile": null,
+      "license": "저작권 M·A·C",
+      "licenseUrl": null
     }
   },
   "editorial-wet-pink-lips": {

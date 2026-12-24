@@ -53,20 +53,21 @@ const P = (id, handle, name) => ({
 })
 
 /**
- * 사진 한 장으로 셰이드별 제품 사진 항목을 만듦
- * 케이스와 배경은 원본 그대로 두고 내용물 색만 셰이드 색(hex)으로 바꿈 → scripts/shade-tools.mjs
+ * M·A·C 공식 제품 컷: 직접 저장한 파일(product-photos/, git 제외)을 사용. 색은 보정하지 않음
+ * shades: [번호, 색상 이름, 제품 컷 파일, 질감 컷 파일(선택)]
  */
-const shadeSet = (base, { material, area, contrast, label }, shades) =>
-  Object.entries(shades).map(([id, [name, hex]]) => ({
-    folder: 'products', category: 'Product Photography', pages: ['Home', 'Product Detail'], width: 5000,
-    ...base,
-    name: `${base.name}-${id}`,
-    cache: base.name,
-    slot: `${base.slot} · ${name}`,
-    alt: `${label} ${name} 컬러, ${base.alt}`,
-    shade: { hex, material, area, contrast },
-    caution: 'M·A·C 상표가 보이는 실제 제품 사진 · 내용물 색은 셰이드에 맞춰 보정',
-  }))
+const official = ({ key, preset, label, alt, slot, page, badge }, shades) =>
+  shades.flatMap(([id, name, shot, texture]) => {
+    const base = {
+      folder: 'products', category: 'Product Photography', pages: ['Home', 'Product Detail'],
+      provider: 'M·A·C 공식몰', src: null, page: `https://www.maccosmetics.co.kr/product/${page}`, author: 'M·A·C Cosmetics', profile: null, license: '저작권 M·A·C', licenseUrl: null,
+      caution: '저작권이 M·A·C에 있는 공식 제품 사진 (비상업 포트폴리오용)',
+    }
+    return [
+      { ...base, name: `mac-${key}-${id}`, presets: [preset], slot, alt: `${label} ${name}, ${alt}`, local: `product-photos/${shot}.png`, packshot: { badge } },
+      ...(texture ? [{ ...base, name: `mac-${key}-${id}-texture`, presets: ['square'], slot: `${slot} 질감`, alt: `${label} ${name} 질감`, local: `product-photos/${texture}.png`, packshot: { fill: 0.86 } }] : []),
+    ]
+  })
 
 // Pinterest에서 저장한 파일. 원본은 .image-cache/<name>.jpg 에만 있고 작가·라이선스는 확인되지 않음
 const PINTEREST = {
@@ -85,7 +86,7 @@ const PINTEREST = {
  * flip: 좌우 반전 · saturate: 채도 배율 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
  * vividPink: 핑크 배경만 채도 배율 (제품 색은 유지)
  * vividKeep: vividPink를 적용하지 않을 영역(얼굴) · heroOnBlack: 인물 사진을 검은 히어로 배경에 이어 붙임
- * shade: shadeSet 참고 · studio: 제품을 오려 빨간 배경에 올림 · cache: 같은 원본을 여러 항목이 나눠 쓸 때의 원본 이름
+ * local: 내려받지 않고 쓰는 로컬 원본 · packshot: 흰 배경 제품 컷을 카드 배경색 위에 정렬
  * extend.smoothTop: 인물 머리 위 배경만 부드럽게 늘림 (원본 높이 대비 비율)
  * extend: { top, left, bottom } 단색에 가까운 배경을 이어 붙여(위는 가장자리 색, 나머지는 거울) 여백을 넓힘 (원본 대비 비율, 반전 후·crop 전)
  * crop: 프리셋별 (반전 후 기준) 구도 직접 지정 { x, y, w } (원본 대비 비율) · width: 내려받을 원본 폭 (기본 2560)
@@ -102,7 +103,7 @@ export const IMAGES = [
   // ───────── hero/ · Brand Visual
   { folder: 'hero', name: 'brand-intro-violet-portrait', category: 'Brand Visual', presets: ['portrait'], pages: ['Home'], slot: 'Brand intro 겹침 이미지', alt: '보라색 배경 앞, 짧은 머리의 모델이 손으로 머리를 쓸어 올리는 모습', ...U('1587506203809-93913996383d', '1uXhZoXSRFQ', 'Lera Kogan', 'newyork_creator') },
   { folder: 'hero', name: 'brand-statement-silver-eye', category: 'Brand Visual', presets: ['wide', 'portrait'], pages: ['Home', 'About'], slot: 'Brand statement 배경 · About 철학', alt: '눈가에 은색 글리터를 얹고 정면을 응시하는 모델', ...U('1742852720734-a45001692f45', 'k6lG2844f7M', 'DIEGO SÁNCHEZ', 'ediegosanchez') },
-  { folder: 'hero', name: 'brand-chrome-lips', category: 'Brand Visual', presets: ['portrait'], pages: ['About'], slot: '브랜드 무드 컷', alt: '은색 립과 반지, 진주 장식을 한 모델이 손을 입가에 댄 모습', ...U('1770777352282-2e1c5a5bdd01', 'pgtdFFcdYuE', 'Ben Iwara', '1hundredimages') },
+  { folder: 'hero', name: 'brand-chrome-lips', category: 'Brand Visual', presets: ['portrait', 'square'], pages: ['About'], slot: '브랜드 무드 컷', alt: '은색 립과 반지, 진주 장식을 한 모델이 손을 입가에 댄 모습', ...U('1770777352282-2e1c5a5bdd01', 'pgtdFFcdYuE', 'Ben Iwara', '1hundredimages') },
 
   // ───────── products/ · Product Photography (브랜드 로고 없는 컷 위주, 제품 메인/호버)
   { folder: 'products', name: 'product-lipstick-red-stage', category: 'Product Photography', presets: ['product'], pages: ['Collection', 'Product Detail'], slot: 'LIP 제품 메인', alt: '빨간 배경과 받침대 위에 선 빨간 립스틱', ...U('1626895872564-b691b6877b83', 'Yh9FrbN5Bts', 'Qasim Malick', 'qasimmalick') },
@@ -225,38 +226,58 @@ export const IMAGES = [
   { folder: 'models', name: 'model-orange-sunlight', category: 'Model Portrait', presets: ['tall','portrait'], pages: ['Home'], slot: 'Brand intro 메인', alt: '오렌지 배경 앞, 볼에 동그란 햇빛이 비치는 핑크 셔츠 차림의 모델', ...P(8206820, 'shkrabaanthony', 'Antoni Shkraba') },
   { folder: 'models', name: 'model-red-vinyl-pink-earring', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: '트렌드', alt: '오렌지 배경 앞, 핫핑크 귀걸이를 하고 레드 비닐 재킷을 입에 문 모델', ...P(31650297, 'innamykytas', 'Inna Mykytas') },
   { folder: 'models', name: 'model-fuchsia-blazer', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: '트렌드', alt: '핑크 아이라인을 그리고 푸시아 재킷을 입은 단발머리 모델', saturate: 1.25, ...P(5775972, 'anntarazevich', 'Anna Tarazevich') },
-  { folder: 'editorial', name: 'editorial-red-gloss-apply', category: 'Makeup Editorial', presets: ['tall'], pages: ['Home'], slot: '트렌드', alt: '오렌지 배경 앞, 입술에 레드 글로스를 바르는 클로즈업', ...P(33469398, 'twinkles_photos-414046518', 'Twinkles_Photos') },
+  { folder: 'editorial', name: 'editorial-red-gloss-apply', category: 'Makeup Editorial', presets: ['tall', 'square'], pages: ['Home'], slot: '트렌드', alt: '오렌지 배경 앞, 입술에 레드 글로스를 바르는 클로즈업', ...P(33469398, 'twinkles_photos-414046518', 'Twinkles_Photos') },
   { folder: 'textures', name: 'texture-pink-gloss-lips', category: 'Beauty Texture', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '물기 어린 핑크 글로스를 바른 입술 매크로', ...P(12829921, 'julija-sileikaite-271243221', 'Julija Šileikaitė') },
   { folder: 'editorial', name: 'editorial-orange-lip-tint', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '오렌지 립 틴트를 바르는 입술 옆모습', focal: 'north', saturate: 1.15, ...P(32272839, 'evilin-silva-2101620640', 'Evilin silva') },
   { folder: 'products', name: 'product-brush-hot-pink', category: 'Product Photography', presets: ['product'], pages: ['Home'], slot: 'FACE 제품 메인', alt: '핫핑크 배경 앞에 세운 파우더 브러시', focal: 'south', ...P(7712447, 'mariacamila', 'Maria Camila Castaño') },
   { folder: 'textures', name: 'texture-pink-red-discs', category: 'Beauty Texture', presets: ['square'], pages: ['Home'], slot: '제품 호버', alt: '빛이 비치는 핑크·레드 투명 디스크 여러 장', ...U('1791442106152-50634d8ac160', 'h97UEoe3kqc', 'Willy the Wizard', 'willythewizard') },
-  // MAC 리뉴얼: 실제 M·A·C 제품이 찍힌 무료 라이선스 사진 (공식몰 이미지는 사용하지 않음)
-  ...shadeSet(
-    { name: 'mac-lipstick-petals', presets: ['tall'], slot: 'M·A·Cximal', alt: '붉은 꽃잎 사이에 선 립스틱과 검은 뚜껑', crop: { tall: { x: 0.28, y: 0, w: 0.444 } }, ...U('1706821751436-d2684b6ca25d', '1PF9nc1KZ9k', 'Virginia Berbece', 'virginiaberbece') },
-    { label: 'MAC 립스틱', material: 'lipstick', area: { points: [[1905, 420], [2110, 330], [2215, 420], [2225, 735], [2190, 790], [2060, 815], [1945, 790], [1915, 735]] } },
-    { 'red-rock': ['Red Rock', '#AB1424'], 'lady-danger': ['Lady Danger', '#C8342A'], 'candy-yum-yum': ['Candy Yum-Yum', '#EC5697'], morange: ['Morange', '#E9513E'] },
+  // M·A·C 공식 제품 컷
+  ...official(
+    { key: 'tint', preset: 'product', label: 'MAC 스테인글래스 립 틴트', alt: '열린 병과 어플리케이터', slot: 'Stainglass Lip Tint', page: '13853/147440/makeup/lustreglass-stainglass-lip-tint', badge: true },
+    [
+      ['943', 'XOXO', '943_XOXO'],
+      ['941', 'Grape Vinyl', '941_GRAPE_VINYL'],
+      ['945', 'Sneaky Pink', '945_SNEAKY_PINK'],
+      ['946', 'Business Casual', '946_BUSINESS_CASUAL'],
+      ['947', 'Soda Poppy', '947_SODA_POPPY'],
+    ],
   ),
-  { folder: 'products', name: 'mac-lipstick-closeup', category: 'Product Photography', presets: ['square'], pages: ['Home', 'Product Detail'], slot: 'LIP 제품 호버', alt: 'MAC 레드 립스틱 클로즈업', crop: { square: { x: 0.2, y: 0, w: 0.666 } }, width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1706821750093-c32649b934ce', 'y6440BymShk', 'Virginia Berbece', 'virginiaberbece') },
-  ...shadeSet(
-    { name: 'mac-lipstick-diagonal', presets: ['product'], slot: 'Retro Matte', alt: '검정과 빨강 배경 위에 선 립스틱', crop: { product: { x: 0.13, y: 0, w: 0.4998 } }, ...U('1706821753638-70c7ddca341f', 'Dm8Wm8IgNDk', 'Virginia Berbece', 'virginiaberbece') },
-    { label: 'MAC 립스틱', material: 'lipstick', area: { points: [[1470, 300], [1950, 300], [1940, 850], [1890, 930], [1720, 985], [1560, 940], [1500, 850]] } },
-    { 'ruby-woo': ['Ruby Woo', '#AF0009'], dangerous: ['Dangerous', '#DD3D31'], 'all-fired-up': ['All Fired Up', '#DE0C56'], 'flat-out-fabulous': ['Flat Out Fabulous', '#C21E7C'] },
+  ...official(
+    { key: 'lipstick', preset: 'tall', label: 'MAC 러스터글래스 립스틱', alt: '뚜껑을 연 립스틱', slot: 'Lustreglass Lipstick', page: '13854/146511/makeup/lustreglass-sheer-shine-lipstick' },
+    [
+      ['502', 'Cockney', '502_COCKNEY', '502'],
+      ['505', 'Figgy', '505_FIGGY', '505'],
+      ['568', 'Well, Well, Well', '568_WELL_WELL_WELL', '568'],
+      ['571', 'Uncensored', '571_UNCENSORED', '571'],
+      ['511', 'Surprise', '511_SURPRISE', '511'],
+    ],
   ),
-  ...shadeSet(
-    { name: 'mac-powder-compact', presets: ['product'], slot: 'Studio Fix Powder', alt: '빨간 배경 위에 열어 둔 콤팩트', studio: { region: { left: 3576, top: 203, width: 998, height: 1331 }, scale: 1.5, outline: '<circle cx="453" cy="634" r="336"/><path d="M144,278 C165,205 330,170 590,170 C770,170 850,195 865,243 C740,262 620,270 500,278 C380,285 250,284 144,278Z"/><rect x="392" y="250" width="90" height="90"/><path d="M350,952 C400,976 500,976 560,954 L572,905 L350,905Z"/>' }, ...U('1602532381225-eec578361933', 'Q1y0UdZdNAI', '@nickelinanoel', 'nickelinanoel') },
-    { label: 'MAC 파우더', material: 'pan', area: { ellipse: [680, 947, 389, 385] } },
-    { nc15: ['NC15', '#DABB96'], nc20: ['NC20', '#CEA778'], n18: ['N18', '#D4AB87'] },
+  ...official(
+    { key: 'foundation', preset: 'square', label: 'MAC 스튜디오 픽스 플루이드', alt: '파운데이션 병', slot: 'Studio Fix Fluid', page: '13847/120653/makeup/studio-fix-fluid-spf-25pa-skin-balancing-complex-longwear-soft-matte-foundation' },
+    [
+      ['nc7', 'NC7', 'NC7', 'NC71'],
+      ['nc11', 'NC11', 'NC11', 'NC11 1'],
+      ['nc30', 'NC30', 'NC30', 'NC30 1'],
+    ],
   ),
-  { folder: 'products', name: 'mac-studio-fix-lid', category: 'Product Photography', presets: ['product'], pages: ['Home', 'Product Detail'], slot: 'FACE 제품 호버', alt: 'Studio Fix 로고가 보이는 MAC 콤팩트와 브러시', width: 5000, caution: 'M·A·C 상표가 보이는 실제 제품 사진', ...U('1637834700149-23d782334f8e', 'EsnIpeoIU1U', '@luwadlinbosman', 'luwadlinbosman') },
-  ...shadeSet(
-    { name: 'mac-foundation-studio', presets: ['square'], slot: 'Studio Fix Fluid', alt: '검은 배경과 빨간 파우치 앞에 세운 병', crop: { square: { x: 0.203, y: 0.3234, w: 0.224 } }, ...U('1616529484745-85f885b9889a', 'vOg8U-JK4Rw', '@zahrinlukman', 'zahrinlukman') },
-    { label: 'MAC 파운데이션', material: 'liquid', area: { points: [[1335, 1758], [1815, 1758], [1815, 2420], [1335, 2420]] } },
-    { nc15: ['NC15', '#DCC1A7'], nc25: ['NC25', '#DDB88A'], nc35: ['NC35', '#C18E64'] },
+  ...official(
+    { key: 'powder', preset: 'square', label: 'MAC 스튜디오 픽스 루스 파우더', alt: '파우더 통과 퍼프', slot: 'Studio Fix Loose Powder', page: '13849/106954/makeup/studio-fix-pro-set-blur-weightless-loose-powder' },
+    [
+      ['light', 'Light', 'LIGHT', 'LIGHT1'],
+      ['medium-deep', 'Medium Deep', 'MEDIUM_DEEP', 'MEDIUM_DEEP1'],
+      ['lavender', 'Lavender', 'LAVENDER', 'LAVENDER1'],
+      ['rosy-pink', 'Rosy Pink', 'ROSSY_PINK', 'ROSSY_PINK1'],
+    ],
   ),
-  ...shadeSet(
-    { name: 'mac-skinfinish-pink', presets: ['square'], slot: 'Mineralize Skinfinish', alt: '빨간 배경 위에 열어 둔 마블 콤팩트', studio: { region: { left: 1911, top: 2049, width: 808, height: 808 }, scale: 1.5, gamma: 1.35, outline: '<circle cx="404" cy="441" r="271"/><path d="M115,130 C140,108 220,92 290,80 C350,74 480,74 540,80 C640,98 684,122 684,150 L682,186 C600,200 500,202 400,200 C280,200 170,190 115,168Z"/><path d="M302,690 L312,708 C370,724 440,724 478,708 L488,690Z"/>' }, ...U('1602532381225-eec578361933', 'Q1y0UdZdNAI', '@nickelinanoel', 'nickelinanoel') },
-    { label: 'MAC 하이라이터', material: 'pan', contrast: 0.7, area: { ellipse: [600, 658, 280, 283] } },
-    { 'soft-gentle': ['Soft & Gentle', '#E3BFB3'], 'global-glow': ['Global Glow', '#D69E79'], lightscapade: ['Lightscapade', '#F5E7CD'] },
+  ...official(
+    { key: 'eyeshadow', preset: 'product', label: 'MAC 메탈릭 아이섀도우', alt: '열린 싱글 콤팩트', slot: 'Metallic Eye Shadow', page: '13840/140324/makeup/metallic-single-eye-shadow-compact--1g/-1g' },
+    [
+      ['after-party', 'After Party', 'AFTER_PARTY', 'AFTER_PARTY1'],
+      ['blueprint', 'Blueprint', 'BLUEPRINT', 'BLUEPRINT1'],
+      ['cash-in', 'Cash In', 'CASH_IN', 'CASH_IN1'],
+      ['objet-dart', "Objet D'Art", 'OBJEST_DART', 'OBJEST_DART1'],
+      ['yes-to-sequins', 'Yes to Sequins', 'YES_TO_SEQUINS', 'YES_TO_SEQUINS1'],
+    ],
   ),
   { folder: 'editorial', name: 'editorial-wet-pink-lips', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '물방울이 맺힌 피부와 글로시한 핑크 립', crop: { square: { x: 0.3, y: 0.56, w: 0.62 } }, ...P(15579990, 'mohammadrezababaei', 'Mohammadreza Babaei') },
   { folder: 'editorial', name: 'editorial-pink-lid-open', category: 'Makeup Editorial', presets: ['square'], pages: ['Home'], slot: '기사 커버', alt: '눈꼬리까지 올린 핫핑크 섀도 클로즈업', crop: { square: { x: 0.02, y: 0.03, w: 0.8 } }, ...P(15579991, 'mohammadrezababaei', 'Mohammadreza Babaei') },

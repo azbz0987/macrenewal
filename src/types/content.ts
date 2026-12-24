@@ -24,6 +24,8 @@ export type Shade = {
   finish: Finish
   /** 이 셰이드로 찍은 제품 사진. 없으면 제품 대표 사진을 사용 */
   image?: ImageAsset
+  /** 발색·질감 컷 */
+  texture?: ImageAsset
 }
 
 export type CategoryId = 'lip' | 'eye' | 'face' | 'nail'

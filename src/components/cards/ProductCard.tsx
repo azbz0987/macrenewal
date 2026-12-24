@@ -45,7 +45,7 @@ export function ProductCard({ product, size = 'md', onQuickView, className }: Pr
       </div>
 
       <div className="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-4 gap-y-1">
-        <h3 className="t-h4 transition-colors duration-150 group-hover:text-accent-fg">
+        <h3 className="t-h4 uppercase transition-colors duration-150 group-hover:text-accent-fg">
           <button
             type="button"
             onClick={() => onQuickView(product)}

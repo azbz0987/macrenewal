@@ -8,7 +8,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
 import { IMAGES, PRESETS } from './image-sources.mjs'
-import { heroOnBlack, recolorShade, studioBackdrop } from './shade-tools.mjs'
+import { heroOnBlack, packshot } from './shade-tools.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, '.image-cache')
@@ -28,6 +28,7 @@ function downloadUrl(img) {
 }
 
 async function fetchOriginal(img) {
+  if (img.local) return join(ROOT, img.local)
   const file = join(CACHE, `${img.cache ?? img.name}.jpg`)
   if ((!force || !img.src) && (await exists(file))) return file
   if (!img.src) throw new Error(`${img.name}: 직접 제공한 원본이 .image-cache에 없음`)
@@ -95,8 +96,7 @@ async function build(img) {
     original = await edit.jpeg({ quality: 95 }).toBuffer()
   }
   if (img.heroOnBlack) original = await heroOnBlack(original, img.heroOnBlack)
-  if (img.studio) original = await studioBackdrop(original, img.studio)
-  if (img.shade) original = await recolorShade(original, img.shade)
+  if (img.packshot) original = await packshot(original, { ...img.packshot, ratio: PRESETS[img.presets[0]].ratio })
   if (img.vividPink) original = await vividPink(original, img.vividPink, img.vividKeep)
   if (img.extend?.smoothTop) original = await extendTopSmooth(original, img.extend.smoothTop)
   else if (img.extend) {
@@ -115,7 +115,7 @@ async function build(img) {
   }
   const meta = await sharp(original).metadata()
   const { dominant } = await sharp(original).stats()
-  const placeholder = img.heroOnBlack ? 'transparent' : `#${[dominant.r, dominant.g, dominant.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
+  const placeholder = img.packshot ? '#f2f2f2' : img.heroOnBlack ? 'transparent' : `#${[dominant.r, dominant.g, dominant.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`
   const dir = join(OUT, img.folder)
   await mkdir(dir, { recursive: true })
 

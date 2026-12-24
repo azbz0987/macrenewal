@@ -4,80 +4,85 @@ import { getImage } from '@/lib/images'
 export type Collection = { id: string; name: string; color: string; note: string }
 
 export const COLLECTIONS: Collection[] = [
-  { id: 'retro-matte', name: 'Retro Matte', color: '#AF0009', note: '번들거림 없이 꽉 찬 레드' },
-  { id: 'macximal', name: 'M·A·Cximal', color: '#EC5697', note: '부드럽게 발리는 실키 매트' },
-  { id: 'studio-fix', name: 'Studio Fix', color: '#CEA778', note: '피부 톤에 맞춰 고르는 베이스' },
-  { id: 'mineralize', name: 'Mineralize', color: '#E3BFB3', note: '은은한 펄로 살리는 윤기' },
+  { id: 'lustreglass', name: 'Lustreglass', color: '#CB0D1A', note: '글로스처럼 빛나는 쉬어 립스틱' },
+  { id: 'stainglass', name: 'Stainglass', color: '#E1335A', note: '유리알처럼 맑은 립 틴트' },
+  { id: 'studio-fix', name: 'Studio Fix', color: '#CA9D6F', note: '피부 톤에 맞춰 고르는 베이스' },
+  { id: 'metallic-eye', name: 'Metallic Eye', color: '#485A6F', note: '녹인 금속처럼 반짝이는 섀도우' },
 ]
 
-// 제품명·가격·셰이드·색상 코드: maccosmetics.co.kr (2026-12-22 확인). 설명 문구는 직접 작성
-// 셰이드 사진은 실제 MAC 제품 사진의 내용물 색을 색상 코드에 맞춰 보정한 것 (scripts/shade-tools.mjs)
+// 제품명·가격·색상 이름: maccosmetics.co.kr (2026-12-24 확인). 설명 문구는 직접 작성
+// 색상 칩: 베이스는 공식몰 색상 코드, 립·아이는 공식 제품 사진에서 뽑은 색
 export const FEATURED_PRODUCTS = {
   lipstick: {
-    id: 'p-macximal', slug: 'macximal-silky-matte-lipstick', name: 'M·A·Cximal Silky Matte Lipstick', collection: 'M·A·Cximal', categoryId: 'lip', price: 39000,
-    tagline: 'Silky matte lipstick',
-    description: '맥 하면 떠오르는 총알 모양 립스틱\n실크처럼 발리고 매트하게 마무리돼요',
-    texture: 'Silky matte',
-    image: getImage('mac-lipstick-petals-red-rock', 'tall'),
-    hoverImage: getImage('mac-lipstick-closeup', 'square'),
+    id: 'p-lustreglass-sheer-shine-lipstick', slug: 'lustreglass-sheer-shine-lipstick', name: 'Lustreglass Sheer-Shine Lipstick', collection: 'Lustreglass', categoryId: 'lip', price: 39000,
+    tagline: 'Sheer shine lipstick',
+    description: '립스틱처럼 바르고 글로스처럼 빛나는 쉬어 립스틱\n투명한 레드부터 펄이 든 바닐라까지 색 폭이 넓어요',
+    texture: 'Sheer shine',
+    image: getImage('mac-lipstick-502', 'tall'),
+    hoverImage: getImage('mac-lipstick-502-texture', 'square'),
     shades: [
-      { id: 'red-rock', code: '01', name: 'Red Rock', hex: '#AB1424', finish: 'matte', image: getImage('mac-lipstick-petals-red-rock', 'tall') },
-      { id: 'lady-danger', code: '02', name: 'Lady Danger', hex: '#C8342A', finish: 'matte', image: getImage('mac-lipstick-petals-lady-danger', 'tall') },
-      { id: 'candy-yum-yum', code: '03', name: 'Candy Yum-Yum', hex: '#EC5697', finish: 'matte', image: getImage('mac-lipstick-petals-candy-yum-yum', 'tall') },
-      { id: 'morange', code: '04', name: 'Morange', hex: '#E9513E', finish: 'matte', image: getImage('mac-lipstick-petals-morange', 'tall') },
+      { id: 'lipstick-502', code: '502', name: 'Cockney', hex: '#CB0D1A', finish: 'gloss', image: getImage('mac-lipstick-502', 'tall'), texture: getImage('mac-lipstick-502-texture', 'square') },
+      { id: 'lipstick-505', code: '505', name: 'Figgy', hex: '#810653', finish: 'gloss', image: getImage('mac-lipstick-505', 'tall'), texture: getImage('mac-lipstick-505-texture', 'square') },
+      { id: 'lipstick-568', code: '568', name: 'Well, Well, Well', hex: '#CC6B65', finish: 'gloss', image: getImage('mac-lipstick-568', 'tall'), texture: getImage('mac-lipstick-568-texture', 'square') },
+      { id: 'lipstick-571', code: '571', name: 'Uncensored', hex: '#5D3A2B', finish: 'gloss', image: getImage('mac-lipstick-571', 'tall'), texture: getImage('mac-lipstick-571-texture', 'square') },
+      { id: 'lipstick-511', code: '511', name: 'Surprise', hex: '#E8E7DF', finish: 'gloss', image: getImage('mac-lipstick-511', 'tall'), texture: getImage('mac-lipstick-511-texture', 'square') },
     ],
   },
-  powder: {
-    id: 'p-powder-plus', slug: 'studio-fix-powder-plus-foundation', name: 'Studio Fix Powder Plus Foundation', collection: 'Studio Fix', categoryId: 'face', price: 73000,
-    tagline: 'Powder and foundation in one',
-    description: '파우더와 파운데이션을 하나로 합친 콤팩트\n가방에 넣어 다니며 수정 화장하기 좋아요',
-    texture: 'Pressed powder',
-    image: getImage('mac-powder-compact-nc15', 'product'),
-    hoverImage: getImage('mac-studio-fix-lid', 'product'),
+  tint: {
+    id: 'p-lustreglass-stainglass-lip-tint', slug: 'lustreglass-stainglass-lip-tint', name: 'New Lustreglass Stainglass Lip Tint', collection: 'Stainglass', categoryId: 'lip', price: 39000,
+    tagline: 'Glassy lip tint',
+    description: '유리알처럼 맑은 광택이 도는 립 틴트\n피치 누드부터 딥 베리까지 물들이듯 발려요',
+    texture: 'Glossy tint',
+    image: getImage('mac-tint-943', 'product'),
+    hoverImage: getImage('mac-tint-941', 'product'),
     shades: [
-      { id: 'pp-nc15', code: '01', name: 'NC15', hex: '#DABB96', finish: 'matte', image: getImage('mac-powder-compact-nc15', 'product') },
-      { id: 'pp-nc20', code: '02', name: 'NC20', hex: '#CEA778', finish: 'matte', image: getImage('mac-powder-compact-nc20', 'product') },
-      { id: 'pp-n18', code: '03', name: 'N18', hex: '#D4AB87', finish: 'matte', image: getImage('mac-powder-compact-n18', 'product') },
+      { id: 'tint-943', code: '943', name: 'XOXO', hex: '#B02531', finish: 'gloss', image: getImage('mac-tint-943', 'product') },
+      { id: 'tint-941', code: '941', name: 'Grape Vinyl', hex: '#571B27', finish: 'gloss', image: getImage('mac-tint-941', 'product') },
+      { id: 'tint-945', code: '945', name: 'Sneaky Pink', hex: '#E1335A', finish: 'gloss', image: getImage('mac-tint-945', 'product') },
+      { id: 'tint-946', code: '946', name: 'Business Casual', hex: '#BD2E2F', finish: 'gloss', image: getImage('mac-tint-946', 'product') },
+      { id: 'tint-947', code: '947', name: 'Soda Poppy', hex: '#781317', finish: 'gloss', image: getImage('mac-tint-947', 'product') },
     ],
   },
   foundation: {
-    id: 'p-studio-fix-fluid', slug: 'studio-fix-fluid', name: 'Studio Fix Fluid', collection: 'Studio Fix', categoryId: 'face', price: 73000,
+    id: 'p-studio-fix-fluid', slug: 'studio-fix-fluid', name: 'Studio Fix Fluid SPF 25/PA++ Skin Balancing Complex Longwear Soft Matte Foundation', collection: 'Studio Fix', categoryId: 'face', price: 73000,
     tagline: 'Soft matte foundation',
     description: '피부 결을 매끈하게 정리하는 리퀴드 파운데이션\n보송하지만 답답하지 않은 소프트 매트예요',
     texture: 'Soft matte fluid',
-    image: getImage('mac-foundation-studio-nc15', 'square'),
-    hoverImage: getImage('texture-cream-swatch-duo', 'square'),
+    image: getImage('mac-foundation-nc7', 'square'),
+    hoverImage: getImage('mac-foundation-nc7-texture', 'square'),
     shades: [
-      { id: 'sf-nc15', code: '01', name: 'NC15', hex: '#DCC1A7', finish: 'matte', image: getImage('mac-foundation-studio-nc15', 'square') },
-      { id: 'sf-nc25', code: '02', name: 'NC25', hex: '#DDB88A', finish: 'matte', image: getImage('mac-foundation-studio-nc25', 'square') },
-      { id: 'sf-nc35', code: '03', name: 'NC35', hex: '#C18E64', finish: 'matte', image: getImage('mac-foundation-studio-nc35', 'square') },
+      { id: 'foundation-nc7', code: '01', name: 'NC7', hex: '#F5CAA8', finish: 'matte', image: getImage('mac-foundation-nc7', 'square'), texture: getImage('mac-foundation-nc7-texture', 'square') },
+      { id: 'foundation-nc11', code: '02', name: 'NC11', hex: '#E7D1B2', finish: 'matte', image: getImage('mac-foundation-nc11', 'square'), texture: getImage('mac-foundation-nc11-texture', 'square') },
+      { id: 'foundation-nc30', code: '03', name: 'NC30', hex: '#CA9D6F', finish: 'matte', image: getImage('mac-foundation-nc30', 'square'), texture: getImage('mac-foundation-nc30-texture', 'square') },
     ],
   },
-  highlighter: {
-    id: 'p-mineralize-skinfinish', slug: 'mineralize-skinfinish', name: 'Mineralize Skinfinish', collection: 'Mineralize', categoryId: 'face', price: 73000,
-    tagline: 'Marbled glow powder',
-    description: '마블 무늬로 구운 펄 하이라이터\n광대와 콧대에 쓸어 주면 은은하게 빛나요',
-    texture: 'Baked pearl powder',
-    image: getImage('mac-skinfinish-pink-soft-gentle', 'square'),
-    hoverImage: getImage('texture-silver-glitter', 'square'),
+  powder: {
+    id: 'p-studio-fix-pro-set-blur-loose-powder', slug: 'studio-fix-pro-set-blur-loose-powder', name: 'Studio Fix Pro Set + Blur Weightless Loose Powder', collection: 'Studio Fix', categoryId: 'face', price: 60000,
+    tagline: 'Weightless setting powder',
+    description: '모공과 번들거림을 가볍게 눌러 주는 루스 파우더\n메이크업 마지막에 퍼프로 톡톡 두드려 주세요',
+    texture: 'Loose powder',
+    image: getImage('mac-powder-light', 'square'),
+    hoverImage: getImage('mac-powder-light-texture', 'square'),
     shades: [
-      { id: 'soft-gentle', code: '01', name: 'Soft & Gentle', hex: '#E3BFB3', finish: 'shimmer', image: getImage('mac-skinfinish-pink-soft-gentle', 'square') },
-      { id: 'global-glow', code: '02', name: 'Global Glow', hex: '#D69E79', finish: 'shimmer', image: getImage('mac-skinfinish-pink-global-glow', 'square') },
-      { id: 'lightscapade', code: '03', name: 'Lightscapade', hex: '#F5E7CD', finish: 'shimmer', image: getImage('mac-skinfinish-pink-lightscapade', 'square') },
+      { id: 'powder-light', code: '01', name: 'Light', hex: '#DAC6BB', finish: 'matte', image: getImage('mac-powder-light', 'square'), texture: getImage('mac-powder-light-texture', 'square') },
+      { id: 'powder-medium-deep', code: '02', name: 'Medium Deep', hex: '#B1876F', finish: 'matte', image: getImage('mac-powder-medium-deep', 'square'), texture: getImage('mac-powder-medium-deep-texture', 'square') },
+      { id: 'powder-lavender', code: '03', name: 'Lavender', hex: '#EBE0ED', finish: 'matte', image: getImage('mac-powder-lavender', 'square'), texture: getImage('mac-powder-lavender-texture', 'square') },
+      { id: 'powder-rosy-pink', code: '04', name: 'Rosy Pink', hex: '#E0D3D9', finish: 'matte', image: getImage('mac-powder-rosy-pink', 'square'), texture: getImage('mac-powder-rosy-pink-texture', 'square') },
     ],
   },
-  retroMatte: {
-    id: 'p-retro-matte', slug: 'retro-matte-lipstick', name: 'Retro Matte Lipstick', collection: 'Retro Matte', categoryId: 'lip', price: 38000,
-    tagline: 'Full matte lipstick',
-    description: '윤기를 완전히 걷어 낸 진한 매트 립스틱\n한 번만 발라도 색이 또렷하게 올라와요',
-    texture: 'Full matte',
-    image: getImage('mac-lipstick-diagonal-ruby-woo', 'product'),
-    hoverImage: getImage('texture-red-lipstick-smear', 'square'),
+  eyeshadow: {
+    id: 'p-metallic-single-eye-shadow-compact', slug: 'metallic-single-eye-shadow-compact', name: 'Metallic Single Eye Shadow Compact', collection: 'Metallic Eye', categoryId: 'eye', price: 45000,
+    tagline: 'Molten metal eye shadow',
+    description: '녹인 금속처럼 반짝이는 싱글 아이섀도우\n손끝으로 한 번만 눌러 발라도 색이 또렷해요',
+    texture: 'Metallic powder',
+    image: getImage('mac-eyeshadow-after-party', 'product'),
+    hoverImage: getImage('mac-eyeshadow-after-party-texture', 'square'),
     shades: [
-      { id: 'ruby-woo', code: '01', name: 'Ruby Woo', hex: '#AF0009', finish: 'matte', image: getImage('mac-lipstick-diagonal-ruby-woo', 'product') },
-      { id: 'dangerous', code: '02', name: 'Dangerous', hex: '#DD3D31', finish: 'matte', image: getImage('mac-lipstick-diagonal-dangerous', 'product') },
-      { id: 'all-fired-up', code: '03', name: 'All Fired Up', hex: '#DE0C56', finish: 'matte', image: getImage('mac-lipstick-diagonal-all-fired-up', 'product') },
-      { id: 'flat-out-fabulous', code: '04', name: 'Flat Out Fabulous', hex: '#C21E7C', finish: 'matte', image: getImage('mac-lipstick-diagonal-flat-out-fabulous', 'product') },
+      { id: 'eyeshadow-after-party', code: '01', name: 'After Party', hex: '#95264F', finish: 'metallic', image: getImage('mac-eyeshadow-after-party', 'product'), texture: getImage('mac-eyeshadow-after-party-texture', 'square') },
+      { id: 'eyeshadow-blueprint', code: '02', name: 'Blueprint', hex: '#485A6F', finish: 'metallic', image: getImage('mac-eyeshadow-blueprint', 'product'), texture: getImage('mac-eyeshadow-blueprint-texture', 'square') },
+      { id: 'eyeshadow-cash-in', code: '03', name: 'Cash In', hex: '#4D796B', finish: 'metallic', image: getImage('mac-eyeshadow-cash-in', 'product'), texture: getImage('mac-eyeshadow-cash-in-texture', 'square') },
+      { id: 'eyeshadow-objet-dart', code: '04', name: "Objet D'Art", hex: '#B5693B', finish: 'metallic', image: getImage('mac-eyeshadow-objet-dart', 'product'), texture: getImage('mac-eyeshadow-objet-dart-texture', 'square') },
+      { id: 'eyeshadow-yes-to-sequins', code: '05', name: 'Yes to Sequins', hex: '#D8A288', finish: 'metallic', image: getImage('mac-eyeshadow-yes-to-sequins', 'product'), texture: getImage('mac-eyeshadow-yes-to-sequins-texture', 'square') },
     ],
   },
 } satisfies Record<string, ProductDetail>
@@ -118,22 +123,40 @@ export const TRENDS: Trend[] = [
   { id: 'nude-gloss', name: 'Nude Gloss', note: '내 입술 색에 윤기만 더한 글로스', image: getImage('model-nude-gloss', 'tall') },
 ]
 
-export type LabShade = { id: string; name: string; hex: string }
-// 팔레트는 고르는 재미를 위해 사진 톤 기준과 별개로 여러 색을 사용
-export const LAB_SHADES: LabShade[] = [
-  { id: 'mirror-pink', name: 'Mirror Pink', hex: '#FF2D8D' },
-  { id: 'burn', name: 'Burn', hex: '#FF6A3D' },
-  { id: 'static-gold', name: 'Static Gold', hex: '#E0B04C' },
-  { id: 'teal-flood', name: 'Teal Flood', hex: '#19A7A8' },
-  { id: 'ultraviolet', name: 'Ultraviolet', hex: '#7B3FF2' },
-  { id: 'mercury', name: 'Mercury', hex: '#C8C8D0' },
-]
-
-/** gain: 무채색으로 바꾼 뒤 밝기 보정값. 원본 사진 톤이 달라도 선택한 컬러에 가깝게 보이도록 */
-export type LabFinish = { id: Finish; label: string; image: ImageAsset; gain: number }
+export type LabLook = { id: string; name: string; note: string; image: ImageAsset }
+export type LabFinish = { id: Finish; label: string; looks: LabLook[] }
+// 색을 덧입히지 않고 실제 텍스처·발색 사진을 그대로 보여줌
 export const LAB_FINISHES: LabFinish[] = [
-  { id: 'gloss', label: 'Gloss', image: getImage('texture-red-gloss-liquid', 'square'), gain: 2.6 },
-  { id: 'matte', label: 'Matte', image: getImage('texture-red-lipstick-smear', 'square'), gain: 4 },
-  { id: 'shimmer', label: 'Shimmer', image: getImage('texture-silver-glitter', 'square'), gain: 1.7 },
-  { id: 'metallic', label: 'Metallic', image: getImage('texture-chrome-flow', 'wide'), gain: 1.7 },
+  {
+    id: 'gloss', label: 'Gloss',
+    looks: [
+      { id: 'glass-red', name: 'Glass Red', note: '입술 위로 빛이 흐르는 투명한 레드', image: getImage('editorial-red-gloss-apply', 'square', { focal: '50% 8%' }) },
+      { id: 'liquid-red', name: 'Liquid Red', note: '물감처럼 진하고 매끈한 글로스', image: getImage('texture-red-gloss-liquid', 'square') },
+      { id: 'wet-pink', name: 'Wet Pink', note: '방금 바른 듯 촉촉한 핑크', image: getImage('texture-pink-gloss-lips', 'square') },
+    ],
+  },
+  {
+    id: 'matte', label: 'Matte',
+    looks: [
+      { id: 'pure-red', name: 'Pure Red', note: '결까지 보이는 꽉 찬 매트 레드', image: getImage('texture-red-lipstick-smear', 'square') },
+      { id: 'hot-orange', name: 'Hot Orange', note: '한 번만 그어도 선명한 오렌지', image: getImage('texture-orange-lipstick-smear', 'square') },
+      { id: 'nude-to-red', name: 'Nude to Red', note: '누드부터 레드까지 한눈에 보는 발색', image: getImage('texture-lip-swatch-pink', 'square') },
+    ],
+  },
+  {
+    id: 'shimmer', label: 'Shimmer',
+    looks: [
+      { id: 'gold-lip', name: 'Gold Lip', note: '입술 가운데만 톡톡 올린 금빛 펄', image: getImage('texture-glitter-lip', 'square') },
+      { id: 'gold-dust', name: 'Gold Dust', note: '촘촘하게 반짝이는 골드 글리터', image: getImage('texture-gold-glitter', 'square') },
+      { id: 'violet-ice', name: 'Violet Ice', note: '보는 각도마다 색이 바뀌는 펄', image: getImage('texture-pink-iridescent-glitter', 'square') },
+    ],
+  },
+  {
+    id: 'metallic', label: 'Metallic',
+    looks: [
+      { id: 'chrome-lip', name: 'Chrome Lip', note: '입술에 거울을 씌운 듯한 실버', image: getImage('brand-chrome-lips', 'square') },
+      { id: 'liquid-chrome', name: 'Liquid Chrome', note: '녹은 금속처럼 흐르는 크롬', image: getImage('texture-chrome-flow', 'wide') },
+      { id: 'oil-slick', name: 'Oil Slick', note: '블루와 골드가 번지는 오일 광택', image: getImage('texture-chrome-iridescent', 'square') },
+    ],
+  },
 ]
