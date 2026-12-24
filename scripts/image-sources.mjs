@@ -85,7 +85,7 @@ const PINTEREST = {
  * folder · name · category · presets(첫 번째가 기본) · pages · slot · alt · source · focal(선택)
  * flip: 좌우 반전 · saturate: 채도 배율 · hue: 색조 보정(도) — 브랜드 핑크·오렌지에 맞출 때만 사용
  * vividPink: 핑크 배경만 채도 배율 (제품 색은 유지)
- * vividKeep: vividPink를 적용하지 않을 영역(얼굴) · heroOnBlack: 인물 사진을 검은 히어로 배경에 이어 붙임
+ * vividKeep: vividPink를 적용하지 않을 영역(얼굴) · heroOnBlack: 흰 배경 인물 사진을 검은 히어로에 올림
  * local: 내려받지 않고 쓰는 로컬 원본 · packshot: 흰 배경 제품 컷을 카드 배경색 위에 정렬
  * extend.smoothTop: 인물 머리 위 배경만 부드럽게 늘림 (원본 높이 대비 비율)
  * extend: { top, left, bottom } 단색에 가까운 배경을 이어 붙여(위는 가장자리 색, 나머지는 거울) 여백을 넓힘 (원본 대비 비율, 반전 후·crop 전)
@@ -285,7 +285,7 @@ export const IMAGES = [
   { folder: 'models', name: 'model-red-lip-duo', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 01', alt: '빨간 배경 앞에서 얼굴을 맞댄 레드 립 모델 두 명', saturate: 1.15, ...P(8005305, 'shvets-production', 'SHVETS production') },
   { folder: 'models', name: 'model-magenta-satin', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 02', alt: '분홍 새틴 리본을 묶고 마젠타 립을 바른 모델', vividPink: 1.7, vividKeep: [0.3, 0.2, 0.72, 0.66], ...U('1651607259369-0c94c289e0b7', 'A7bg7xS5m_0', 'Aurela Redenica', 'aureler') },
   { folder: 'models', name: 'model-wet-pink-lid', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 03', alt: '핫핑크 섀도에 물방울이 맺힌 피부 클로즈업', ...P(15579990, 'mohammadrezababaei', 'Mohammadreza Babaei') },
-  { folder: 'hero', name: 'hero-red-lip-updo', category: 'Hero Campaign', presets: ['hero-cutout'], pages: ['Home'], slot: 'Hero 메인', alt: '올림머리에 레드 립을 바르고 턱에 손을 댄 모델', width: 3000, heroOnBlack: { top: 0.02, height: 0.72, black: 22, fade: 0.2, lip: [0.545, 0.425, 0.7, 0.5], canvas: 1.5 }, focal: 'right', ...P(22885538, 'ni-ch-n-1064095849', 'Ní Chần') },
+  { folder: 'hero', name: 'hero-spotlight-lips', category: 'Hero Campaign', presets: ['hero-cutout'], pages: ['Home'], slot: 'Hero 메인', alt: '그늘진 얼굴에서 레드 립과 빨간 손톱에만 조명이 떨어진 모델', heroOnBlack: { top: 0.052, height: 0.76, lift: 0.1, fade: 0.3, canvas: 1.5, holes: [[0.197, 0.64], [0.186, 0.597], [0.2, 0.61]] }, focal: 'right', ...PINTEREST },
   { folder: 'models', name: 'model-pink-lid-red-lip', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'Intro 보조', alt: '핑크 섀도를 눈두덩까지 바르고 턱에 손을 댄 모델', ...P(17022637, 'tatan-zuleta-454804389', 'Tatan Zuleta') },
   { folder: 'models', name: 'model-red-lip-pearl', category: 'Model Portrait', presets: ['tall'], pages: ['Home'], slot: 'TREND 02', alt: '레드 립에 진주 귀걸이를 한 모델', ...P(5034048, 'mark-john-ajero-3190879', 'Mark John Ajero') },
   { folder: 'editorial', name: 'editorial-mac-mirror', category: 'Makeup Editorial', presets: ['landscape', 'portrait'], pages: ['Home'], slot: '커버 스토리', alt: '머리에 수건을 두르고 거울 앞에서 MAC 레드 립스틱을 바르는 모델', width: 4000, caution: 'M·A·C 제품이 보이는 사진', ...U('1706821724724-228649ad1254', 'eiwS39Poteg', 'Virginia Berbece', 'virginiaberbece') },

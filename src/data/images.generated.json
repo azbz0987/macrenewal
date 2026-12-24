@@ -9018,21 +9018,21 @@
       "licenseUrl": "https://www.pexels.com/license/"
     }
   },
-  "hero-red-lip-updo": {
-    "name": "hero-red-lip-updo",
+  "hero-spotlight-lips": {
+    "name": "hero-spotlight-lips",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 메인",
-    "alt": "올림머리에 레드 립을 바르고 턱에 손을 댄 모델",
+    "alt": "그늘진 얼굴에서 레드 립과 빨간 손톱에만 조명이 떨어진 모델",
     "decorative": false,
-    "caution": null,
+    "caution": "원작자·라이선스 미확인",
     "placeholder": "transparent",
     "original": {
-      "width": 2400,
-      "height": 1600
+      "width": 2700,
+      "height": 1800
     },
     "variants": {
       "hero-cutout": {
@@ -9041,31 +9041,31 @@
           {
             "w": 960,
             "h": 640,
-            "avif": "/assets/images/hero/hero-red-lip-updo-hero-cutout-960.avif",
-            "webp": "/assets/images/hero/hero-red-lip-updo-hero-cutout-960.webp"
+            "avif": "/assets/images/hero/hero-spotlight-lips-hero-cutout-960.avif",
+            "webp": "/assets/images/hero/hero-spotlight-lips-hero-cutout-960.webp"
           },
           {
             "w": 1600,
             "h": 1067,
-            "avif": "/assets/images/hero/hero-red-lip-updo-hero-cutout-1600.avif",
-            "webp": "/assets/images/hero/hero-red-lip-updo-hero-cutout-1600.webp"
+            "avif": "/assets/images/hero/hero-spotlight-lips-hero-cutout-1600.avif",
+            "webp": "/assets/images/hero/hero-spotlight-lips-hero-cutout-1600.webp"
           },
           {
             "w": 2400,
             "h": 1600,
-            "avif": "/assets/images/hero/hero-red-lip-updo-hero-cutout-2400.avif",
-            "webp": "/assets/images/hero/hero-red-lip-updo-hero-cutout-2400.webp"
+            "avif": "/assets/images/hero/hero-spotlight-lips-hero-cutout-2400.avif",
+            "webp": "/assets/images/hero/hero-spotlight-lips-hero-cutout-2400.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Pexels",
-      "page": "https://www.pexels.com/photo/22885538/",
-      "author": "Ní Chần",
-      "profile": "https://www.pexels.com/@ni-ch-n-1064095849",
-      "license": "Pexels License",
-      "licenseUrl": "https://www.pexels.com/license/"
+      "provider": "Pinterest",
+      "page": null,
+      "author": "미확인",
+      "profile": null,
+      "license": "미확인",
+      "licenseUrl": null
     }
   },
   "model-pink-lid-red-lip": {

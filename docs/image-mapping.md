@@ -4,8 +4,8 @@
 > 시각 검수 페이지: `docs/image-library.html` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
 - 총 **176장** · 출력 파일 **1228개** (AVIF + WebP, 크롭·폭별)
-- 출처: Unsplash 87장 · Pexels 50장 · Pinterest 0장
-- 라이선스 주의 41장
+- 출처: Unsplash 87장 · Pexels 49장 · Pinterest 1장
+- 라이선스 주의 42장
 
 ## 페이지별 사용 수
 
@@ -28,7 +28,7 @@
 | `hero/hero-editorial-pink-glitter-face` | Cover story 풀스크린 | hero-desktop 16/9<br>hero-mobile 4/5 | Editorial | 어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델 | [Unsplash](https://unsplash.com/photos/rLtI9xhA4KM) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-lab-violet-ring-light` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Beauty Lab | 보라색 원형 조명 앞에 앉은 모델 | [Unsplash](https://unsplash.com/photos/RXKNSPLrYFk) · NIKITA SHIROKOV | ✅ Unsplash License |
 | `hero/hero-about-pink-eye-mesh` | Hero · Campaign 풀블리드 | hero-desktop 16/9<br>hero-mobile 4/5 | About | 회색 메시 천으로 얼굴 아래를 가린 채 핑크 아이 메이크업을 드러낸 모델 | [Unsplash](https://unsplash.com/photos/QkFz4YmMpT0) · Yash mevawala | ✅ Unsplash License |
-| `hero/hero-red-lip-updo` | Hero 메인 | hero-cutout 3/2 | Home | 올림머리에 레드 립을 바르고 턱에 손을 댄 모델 | [Pexels](https://www.pexels.com/photo/22885538/) · Ní Chần | ✅ Pexels License |
+| `hero/hero-spotlight-lips` | Hero 메인 | hero-cutout 3/2 | Home | 그늘진 얼굴에서 레드 립과 빨간 손톱에만 조명이 떨어진 모델 | Pinterest (원작자 미확인) | ⚠ 원작자·라이선스 미확인 |
 
 ## Brand Visual (3)
 
