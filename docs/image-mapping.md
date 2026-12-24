@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `node scripts/image-doc.mjs`. 원본 목록은 `scripts/image-sources.mjs`.
 > 시각 검수 페이지: `docs/image-library.html` (glossy 폴더를 루트로 정적 서버 실행 후 열기)
 
-- 총 **176장** · 출력 파일 **1222개** (AVIF + WebP, 크롭·폭별)
-- 출처: Unsplash 87장 · Pexels 47장 · Pinterest 3장
+- 총 **176장** · 출력 파일 **1220개** (AVIF + WebP, 크롭·폭별)
+- 출처: Unsplash 86장 · Pexels 47장 · Pinterest 4장
 - 라이선스 주의 44장
 
 ## 페이지별 사용 수
@@ -28,7 +28,7 @@
 | `hero/hero-editorial-pink-glitter-face` | Cover story 풀스크린 | hero-desktop 16/9<br>hero-mobile 4/5 | Editorial | 어두운 배경, 얼굴 전체를 핑크 페인트로 덮고 은색 목걸이를 한 모델 | [Unsplash](https://unsplash.com/photos/rLtI9xhA4KM) · IRIS AVI | ✅ Unsplash License |
 | `hero/hero-lab-violet-ring-light` | Hero 배경 | hero-desktop 16/9<br>hero-mobile 4/5 | Beauty Lab | 보라색 원형 조명 앞에 앉은 모델 | [Unsplash](https://unsplash.com/photos/RXKNSPLrYFk) · NIKITA SHIROKOV | ✅ Unsplash License |
 | `hero/hero-about-pink-eye-mesh` | Hero · Campaign 풀블리드 | hero-desktop 16/9<br>hero-mobile 4/5 | About | 회색 메시 천으로 얼굴 아래를 가린 채 핑크 아이 메이크업을 드러낸 모델 | [Unsplash](https://unsplash.com/photos/QkFz4YmMpT0) · Yash mevawala | ✅ Unsplash License |
-| `hero/hero-mac-lipstick-apply` | Hero 메인 | hero-cutout 3/2 | Home | 햇빛 아래 MAC 립스틱을 입술에 바르는 금발 곱슬머리 모델 | 직접 제공 (원작자 미확인) | ⚠ 사용자가 제공한 파일. 원작자·라이선스 미확인 |
+| `hero/hero-mac-lipstick-sunlit` | Hero 메인 | hero-cutout 3/2 | Home | 어두운 배경 앞, 햇빛을 받으며 MAC 립스틱을 입술에 바르는 금발 곱슬머리 모델 | 직접 제공 (원작자 미확인) | ⚠ 사용자가 제공한 파일. 원작자·라이선스 미확인 |
 
 ## Brand Visual (3)
 
@@ -150,7 +150,7 @@
 | `editorial/editorial-wet-pink-lips` | 기사 커버 | square 1/1 | Home | 물방울이 맺힌 피부와 글로시한 핑크 립 | [Pexels](https://www.pexels.com/photo/15579990/) · Mohammadreza Babaei | ✅ Pexels License |
 | `editorial/editorial-pink-lid-open` | 기사 커버 | square 1/1 | Home | 눈꼬리까지 올린 핫핑크 섀도 클로즈업 | [Pexels](https://www.pexels.com/photo/15579991/) · Mohammadreza Babaei | ✅ Pexels License |
 | `editorial/editorial-red-lip-black-wing` | 기사 커버 | square 1/1 | Home | 블랙 아이라인과 레드 립을 한 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/8005246/) · SHVETS production | ✅ Pexels License |
-| `editorial/editorial-mac-mirror` | 커버 스토리 | landscape 3/2<br>portrait 4/5 | Home | 머리에 수건을 두르고 거울 앞에서 MAC 레드 립스틱을 바르는 모델 | [Unsplash](https://unsplash.com/photos/eiwS39Poteg) · Virginia Berbece | ⚠ M·A·C 제품이 보이는 사진 |
+| `editorial/editorial-wing-blue` | 커버 스토리 | landscape 3/2<br>portrait 4/5 | Home | 하늘색 배경 앞, 블랙 윙 아이라인을 그린 짧은 금발의 모델 | 직접 제공 (원작자 미확인) | ⚠ 사용자가 제공한 파일. 원작자·라이선스 미확인 |
 | `editorial/editorial-red-frame-gloss` | 기사 커버 | square 1/1 | Home | 빨간 안경을 쓰고 글로스 립을 바른 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/9200268/) · Kristina Polianskaia | ✅ Pexels License |
 | `editorial/editorial-mac-brushes` | 기사 커버 | square 1/1 | Home | MAC 로고가 새겨진 검은 통에 꽂힌 메이크업 브러시 | [Unsplash](https://unsplash.com/photos/xQSim-3LgCQ) · @rosarafael | ⚠ M·A·C 상표가 보이는 실제 제품 사진 |
 | `editorial/editorial-red-gloss-wing` | 기사 커버 | square 1/1 | Home | 블랙 아이라인과 윤기 나는 레드 립을 한 얼굴 클로즈업 | [Pexels](https://www.pexels.com/photo/12124499/) · Anahita mehrparvar | ✅ Pexels License |

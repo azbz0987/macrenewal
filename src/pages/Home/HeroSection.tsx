@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/Button'
 import { RevealLines } from '@/components/ui/RevealLines'
 import { SmartImage } from '@/components/ui/SmartImage'
 
-const CAMPAIGN = getImage('hero-mac-lipstick-apply', 'hero-cutout', { focal: '100% 50%' })
+const CAMPAIGN = getImage('hero-mac-lipstick-sunlit', 'hero-cutout', { focal: '100% 50%' })
 
 // 인물과 카피를 나란히 두는 폭 (그 아래는 세로로 쌓여 화면보다 길어지므로 고정하지 않음)
 const MOTION_SPLIT = `${MOTION_OK} and (min-width: 80rem)`

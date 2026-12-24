@@ -88,10 +88,10 @@ export const FEATURED_PRODUCTS = {
 } satisfies Record<string, ProductDetail>
 
 export const COVER_STORY: ArticleSummary = {
-  id: 'a-five-minute-red', slug: 'five-minutes-to-red', title: 'Five Minutes to Red',
-  dek: '씻고 나와 거울 앞에서 5분, 레드 립 하나로 끝내는 외출 준비',
+  id: 'a-five-minute-wing', slug: 'five-minutes-to-wing', title: 'Five Minutes to Wing',
+  dek: '거울 앞에서 5분, 블랙 아이라인 하나로 끝내는 외출 준비',
   topic: 'lookbook', issue: 'Issue 01', readMinutes: 5, publishedAt: '2026-12-18',
-  cover: getImage('editorial-mac-mirror', 'landscape', { mobile: 'portrait' }),
+  cover: getImage('editorial-wing-blue', 'landscape', { mobile: 'portrait' }),
 }
 
 export const LATEST_ARTICLES: ArticleSummary[] = [

@@ -37,15 +37,15 @@ export async function packshot(input, { ratio, fill = 0.78, badge = false }) {
 
 /**
  * 가로 인물 사진의 왼쪽을 검은 히어로 배경에 서서히 이어지게 함 (얼굴과 색은 보정하지 않음)
- * width: 왼쪽부터 사용할 폭(원본 비율) · fade: 왼쪽에서 어두워지는 구간 [시작, 끝] · canvas: 결과 가로/세로 비율
+ * left·width: 사용할 가로 범위(원본 비율) · fade: 왼쪽에서 어두워지는 구간 [시작, 끝] · canvas: 결과 가로/세로 비율
  */
-export async function heroOnBlack(input, { width, fade, canvas }) {
+export async function heroOnBlack(input, { left, width, fade, canvas }) {
   const PAGE = 17
   const smooth = (v) => clamp(v) ** 2 * (3 - 2 * clamp(v))
   const meta = await sharp(input).metadata()
   const H = Math.min(1600, meta.height)
   const { data, info } = await sharp(input)
-    .extract({ left: 0, top: 0, width: Math.round(meta.width * width), height: meta.height })
+    .extract({ left: Math.round(meta.width * left), top: 0, width: Math.round(meta.width * width), height: meta.height })
     .resize({ height: H }).removeAlpha().raw().toBuffer({ resolveWithObject: true })
   const W = info.width
   const out = Buffer.alloc(W * H * 4)
@@ -53,8 +53,8 @@ export async function heroOnBlack(input, { width, fade, canvas }) {
     const x = (p % W) / W
     const y = Math.floor(p / W) / H
     // 메뉴 아이콘이 놓이는 위쪽과 큰 글자 뒤(왼쪽 아래)만 어둡게
-    const shade = (0.42 + 0.58 * smooth(y / 0.2)) * (1 - 0.6 * smooth((y - 0.5) / 0.25) * smooth((0.42 - x) / 0.2))
-    for (let c = 0; c < 3; c++) out[p * 4 + c] = Math.round(PAGE + (data[p * 3 + c] - PAGE) * shade)
+    const shade = (0.42 + 0.58 * smooth(y / 0.2)) * (1 - 0.7 * smooth((y - 0.5) / 0.25) * smooth((0.5 - x) / 0.24))
+    for (let c = 0; c < 3; c++) out[p * 4 + c] = Math.round(PAGE + ((data[p * 3 + c] * (255 - PAGE)) / 255) * shade)
     out[p * 4 + 3] = Math.round(255 * smooth((x - fade[0]) / (fade[1] - fade[0])))
   }
   return sharp(out, { raw: { width: W, height: H, channels: 4 } })

@@ -9018,21 +9018,21 @@
       "licenseUrl": "https://www.pexels.com/license/"
     }
   },
-  "hero-mac-lipstick-apply": {
-    "name": "hero-mac-lipstick-apply",
+  "hero-mac-lipstick-sunlit": {
+    "name": "hero-mac-lipstick-sunlit",
     "folder": "hero",
     "category": "Hero Campaign",
     "pages": [
       "Home"
     ],
     "slot": "Hero 메인",
-    "alt": "햇빛 아래 MAC 립스틱을 입술에 바르는 금발 곱슬머리 모델",
+    "alt": "어두운 배경 앞, 햇빛을 받으며 MAC 립스틱을 입술에 바르는 금발 곱슬머리 모델",
     "decorative": false,
     "caution": "사용자가 제공한 파일. 원작자·라이선스 미확인",
     "placeholder": "transparent",
     "original": {
-      "width": 1224,
-      "height": 816
+      "width": 1174,
+      "height": 782
     },
     "variants": {
       "hero-cutout": {
@@ -9041,14 +9041,14 @@
           {
             "w": 960,
             "h": 640,
-            "avif": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-960.avif",
-            "webp": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-960.webp"
+            "avif": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-960.avif",
+            "webp": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-960.webp"
           },
           {
-            "w": 1224,
-            "h": 816,
-            "avif": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-1224.avif",
-            "webp": "/assets/images/hero/hero-mac-lipstick-apply-hero-cutout-1224.webp"
+            "w": 1173,
+            "h": 782,
+            "avif": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-1173.avif",
+            "webp": "/assets/images/hero/hero-mac-lipstick-sunlit-hero-cutout-1173.webp"
           }
         ]
       }
@@ -9156,21 +9156,21 @@
       "licenseUrl": "https://www.pexels.com/license/"
     }
   },
-  "editorial-mac-mirror": {
-    "name": "editorial-mac-mirror",
+  "editorial-wing-blue": {
+    "name": "editorial-wing-blue",
     "folder": "editorial",
     "category": "Makeup Editorial",
     "pages": [
       "Home"
     ],
     "slot": "커버 스토리",
-    "alt": "머리에 수건을 두르고 거울 앞에서 MAC 레드 립스틱을 바르는 모델",
+    "alt": "하늘색 배경 앞, 블랙 윙 아이라인을 그린 짧은 금발의 모델",
     "decorative": false,
-    "caution": "M·A·C 제품이 보이는 사진",
-    "placeholder": "#383838",
+    "caution": "사용자가 제공한 파일. 원작자·라이선스 미확인",
+    "placeholder": "#b8c8d8",
     "original": {
-      "width": 4000,
-      "height": 2667
+      "width": 1456,
+      "height": 816
     },
     "variants": {
       "landscape": {
@@ -9179,20 +9179,20 @@
           {
             "w": 640,
             "h": 427,
-            "avif": "/assets/images/editorial/editorial-mac-mirror-landscape-640.avif",
-            "webp": "/assets/images/editorial/editorial-mac-mirror-landscape-640.webp"
+            "avif": "/assets/images/editorial/editorial-wing-blue-landscape-640.avif",
+            "webp": "/assets/images/editorial/editorial-wing-blue-landscape-640.webp"
           },
           {
             "w": 1200,
             "h": 800,
-            "avif": "/assets/images/editorial/editorial-mac-mirror-landscape-1200.avif",
-            "webp": "/assets/images/editorial/editorial-mac-mirror-landscape-1200.webp"
+            "avif": "/assets/images/editorial/editorial-wing-blue-landscape-1200.avif",
+            "webp": "/assets/images/editorial/editorial-wing-blue-landscape-1200.webp"
           },
           {
-            "w": 1800,
-            "h": 1200,
-            "avif": "/assets/images/editorial/editorial-mac-mirror-landscape-1800.avif",
-            "webp": "/assets/images/editorial/editorial-mac-mirror-landscape-1800.webp"
+            "w": 1224,
+            "h": 816,
+            "avif": "/assets/images/editorial/editorial-wing-blue-landscape-1224.avif",
+            "webp": "/assets/images/editorial/editorial-wing-blue-landscape-1224.webp"
           }
         ]
       },
@@ -9202,31 +9202,25 @@
           {
             "w": 480,
             "h": 600,
-            "avif": "/assets/images/editorial/editorial-mac-mirror-portrait-480.avif",
-            "webp": "/assets/images/editorial/editorial-mac-mirror-portrait-480.webp"
+            "avif": "/assets/images/editorial/editorial-wing-blue-portrait-480.avif",
+            "webp": "/assets/images/editorial/editorial-wing-blue-portrait-480.webp"
           },
           {
-            "w": 800,
-            "h": 1000,
-            "avif": "/assets/images/editorial/editorial-mac-mirror-portrait-800.avif",
-            "webp": "/assets/images/editorial/editorial-mac-mirror-portrait-800.webp"
-          },
-          {
-            "w": 1200,
-            "h": 1500,
-            "avif": "/assets/images/editorial/editorial-mac-mirror-portrait-1200.avif",
-            "webp": "/assets/images/editorial/editorial-mac-mirror-portrait-1200.webp"
+            "w": 652,
+            "h": 815,
+            "avif": "/assets/images/editorial/editorial-wing-blue-portrait-652.avif",
+            "webp": "/assets/images/editorial/editorial-wing-blue-portrait-652.webp"
           }
         ]
       }
     },
     "source": {
-      "provider": "Unsplash",
-      "page": "https://unsplash.com/photos/eiwS39Poteg",
-      "author": "Virginia Berbece",
-      "profile": "https://unsplash.com/@virginiaberbece",
-      "license": "Unsplash License",
-      "licenseUrl": "https://unsplash.com/license"
+      "provider": "직접 제공",
+      "page": null,
+      "author": "미확인",
+      "profile": null,
+      "license": "미확인",
+      "licenseUrl": null
     }
   },
   "editorial-red-frame-gloss": {
